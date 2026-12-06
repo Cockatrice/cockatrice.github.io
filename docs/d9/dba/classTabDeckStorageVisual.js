@@ -8,6 +8,7 @@ var classTabDeckStorageVisual =
     [ "exitShareMode", "d9/dba/classTabDeckStorageVisual.html#a781beb9959f5a6b347714de8458afd82", null ],
     [ "getTabText", "d9/dba/classTabDeckStorageVisual.html#a97b6f52b3b54302c6bd440a7c18eeaf6", null ],
     [ "handleConnectionChanged", "d9/dba/classTabDeckStorageVisual.html#a17f3376cab0938eae13ed13fae5c554b", null ],
+    [ "introSurface", "d9/dba/classTabDeckStorageVisual.html#aae973b27ff825cf0d955dbf082456540", null ],
     [ "isShareModeActive", "d9/dba/classTabDeckStorageVisual.html#a1d1a6969894267407e41c83667dd4d18", null ],
     [ "onShareSelectionChanged", "d9/dba/classTabDeckStorageVisual.html#a46f8fd3b2973c90594849bdeb37d41e0", null ],
     [ "onShareTimeout", "d9/dba/classTabDeckStorageVisual.html#a3a82f351b47680f96d0736ee5185d361", null ],

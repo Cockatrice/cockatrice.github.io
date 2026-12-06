@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -136,6 +136,12 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a27c2a8b883c6e69faffc357c9794cdac" id="r_a27c2a8b883c6e69faffc357c9794cdac"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a27c2a8b883c6e69faffc357c9794cdac">bannerCardProvider</a></td></tr>
 <tr class="memitem:ae305c4eaf539b47f1faaec23b8ffe22f" id="r_ae305c4eaf539b47f1faaec23b8ffe22f"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#ae305c4eaf539b47f1faaec23b8ffe22f">colorIdentity</a></td></tr>
 <tr class="memitem:a461eac435bbe6d308df9ddc642679afe" id="r_a461eac435bbe6d308df9ddc642679afe"><td class="memItemLeft">QStringList&#160;</td><td class="memItemRight"><a class="el" href="#a461eac435bbe6d308df9ddc642679afe">tags</a></td></tr>
+<tr class="memitem:a2ac7951289cf36066f14b2697d4d3b08" id="r_a2ac7951289cf36066f14b2697d4d3b08"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a2ac7951289cf36066f14b2697d4d3b08">guid</a></td></tr>
+<tr class="memdesc:a2ac7951289cf36066f14b2697d4d3b08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stable per-deck identity. Empty when the row has no sync data.  <br /></td></tr>
+<tr class="memitem:a1a560d4f9215400f8a4c6792ef0102a8" id="r_a1a560d4f9215400f8a4c6792ef0102a8"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a1a560d4f9215400f8a4c6792ef0102a8">hash</a></td></tr>
+<tr class="memdesc:a1a560d4f9215400f8a4c6792ef0102a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Content hash. Empty when the row has no sync data.  <br /></td></tr>
+<tr class="memitem:ad32f94035341b905f6bd1e8eb4bdb5b9" id="r_ad32f94035341b905f6bd1e8eb4bdb5b9"><td class="memItemLeft">qint64&#160;</td><td class="memItemRight"><a class="el" href="#ad32f94035341b905f6bd1e8eb4bdb5b9">lastModified</a> = 0</td></tr>
+<tr class="memdesc:ad32f94035341b905f6bd1e8eb4bdb5b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Seconds since epoch, 0 when the row predates the sync migration.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>One deck file row of a user's deck storage tree. </p>
@@ -182,6 +188,38 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a2ac7951289cf36066f14b2697d4d3b08" name="a2ac7951289cf36066f14b2697d4d3b08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ac7951289cf36066f14b2697d4d3b08">&#9670;&#160;</a></span>guid</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString Server_DatabaseInterface::DeckListFileRecord::guid</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Stable per-deck identity. Empty when the row has no sync data. </p>
+
+</div>
+</div>
+<a id="a1a560d4f9215400f8a4c6792ef0102a8" name="a1a560d4f9215400f8a4c6792ef0102a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a560d4f9215400f8a4c6792ef0102a8">&#9670;&#160;</a></span>hash</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString Server_DatabaseInterface::DeckListFileRecord::hash</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Content hash. Empty when the row has no sync data. </p>
+
+</div>
+</div>
 <a id="af3c6b3e5cda0e4ebfb04970a91bc131c" name="af3c6b3e5cda0e4ebfb04970a91bc131c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af3c6b3e5cda0e4ebfb04970a91bc131c">&#9670;&#160;</a></span>id</h2>
 
@@ -207,6 +245,22 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad32f94035341b905f6bd1e8eb4bdb5b9" name="ad32f94035341b905f6bd1e8eb4bdb5b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad32f94035341b905f6bd1e8eb4bdb5b9">&#9670;&#160;</a></span>lastModified</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">qint64 Server_DatabaseInterface::DeckListFileRecord::lastModified = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Seconds since epoch, 0 when the row predates the sync migration. </p>
 
 </div>
 </div>

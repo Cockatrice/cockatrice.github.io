@@ -11,8 +11,8 @@ var classPaletteGridWidget =
     [ "appColorButtons", "da/de9/classPaletteGridWidget.html#affb8341288b384396a2c224a12e8646b", null ],
     [ "colorButtons", "da/de9/classPaletteGridWidget.html#a614751e573a3d643b1feaab3f966904c", null ],
     [ "gridHost", "da/de9/classPaletteGridWidget.html#a1a78bf054d4d2068cfeb99389a53c984", null ],
-    [ "headerLabels", "da/de9/classPaletteGridWidget.html#a45858bfdfeb057c3414a6d4baec1c6dc", null ],
+    [ "headerLabels", "da/de9/classPaletteGridWidget.html#a2705e70fa33d90f71668a9f910a0e249", null ],
     [ "layout", "da/de9/classPaletteGridWidget.html#a8f58d67d5c8a0fc16e2a4c62b9f55358", null ],
-    [ "rowShadeWidgets", "da/de9/classPaletteGridWidget.html#a4dfa515b91c2733f3cbd480944a4e1d6", null ],
+    [ "rowShadeWidgets", "da/de9/classPaletteGridWidget.html#aadd9645b3ff12c4581b854c69ea29489", null ],
     [ "scroll", "da/de9/classPaletteGridWidget.html#a963875b7028af932136ce1ce11b7a885", null ]
 ];

@@ -21,6 +21,7 @@ var classPlayerDialogs =
     [ "onViewBottomCardsDialogRequested", "df/da8/classPlayerDialogs.html#a743cc25bc410bb44497b8f514e1aea7e", null ],
     [ "onViewTopCardsDialogRequested", "df/da8/classPlayerDialogs.html#a8297bf98e27451b04ed3cf23f483560a", null ],
     [ "requestDialogSemaphore", "df/da8/classPlayerDialogs.html#a0ca08deabcb5f2a8a6448c29cc3bf0fe", null ],
+    [ "survivedDialog", "df/da8/classPlayerDialogs.html#a9c9333c70e8b557a211e6c4cb1a115c1", null ],
     [ "player", "df/da8/classPlayerDialogs.html#a2e6ea180bccb6f21bdd896a4e6ee15ca", null ],
-    [ "playerActions", "df/da8/classPlayerDialogs.html#a9e451f086b67fc7c572fd055debd8ece", null ]
+    [ "playerActions", "df/da8/classPlayerDialogs.html#a646ab86143f78ff1f7eb5c6f69c2f20d", null ]
 ];

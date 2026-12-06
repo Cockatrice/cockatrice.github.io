@@ -19,6 +19,6 @@ var searchData=
   ['goals_16',['Design Goals',['../db/d15/game_event_handler.html#design-goals',1,'']]],
   ['groups_20of_20cards_17',['Groups of Cards',['../dc/d8a/displaying_cards.html#groups-of-cards',1,'']]],
   ['guessing_20cards_18',['Guessing Cards',['../da/d66/querying_the_card_database.html#guessing-cards',1,'']]],
-  ['gui_20tests_19',['GUI tests',['../dir_52baaaedca03977d67375a3431bf5277.html#gui-tests',1,'']]],
+  ['gui_20tests_19',['GUI tests',['../dir_f0a5c21ac4bfbf816442c5f56f9383f7.html#gui-tests',1,'']]],
   ['guide_20',['Code Style Guide',['../d1/d5a/contributing.html#code-style-guide',1,'']]]
 ];

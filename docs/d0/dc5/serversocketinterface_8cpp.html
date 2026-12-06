@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -170,6 +170,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d0/dc5/servers
 <code>#include &lt;QString&gt;</code><br />
 <code>#include &lt;QStringLiteral&gt;</code><br />
 <code>#include &lt;QTextStream&gt;</code><br />
+<code>#include &lt;QUuid&gt;</code><br />
 <code>#include &lt;QVariant&gt;</code><br />
 <code>#include &lt;QtGlobal&gt;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
@@ -186,6 +187,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d0/dc5/servers
 <code>#include &lt;libcockatrice/protocol/pb/command_deck_del_dir.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/command_deck_download.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/command_deck_download_public.pb.h&gt;</code><br />
+<code>#include &lt;libcockatrice/protocol/pb/command_deck_history_list.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/command_deck_list.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/command_deck_list_other_user.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/command_deck_new_dir.pb.h&gt;</code><br />
@@ -195,6 +197,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d0/dc5/servers
 <code>#include &lt;libcockatrice/protocol/pb/command_deck_share_list.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/command_deck_share_list_mine.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/command_deck_share_remove.pb.h&gt;</code><br />
+<code>#include &lt;libcockatrice/protocol/pb/command_deck_sync_check.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/command_deck_upload.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/command_get_private_chat_history.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/command_get_server_stats.pb.h&gt;</code><br />
@@ -227,11 +230,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d0/dc5/servers
 <code>#include &lt;libcockatrice/protocol/pb/response_card_art_rule_entry.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/response_clear_blacklisted_banners.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/response_deck_download.pb.h&gt;</code><br />
+<code>#include &lt;libcockatrice/protocol/pb/response_deck_history_list.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/response_deck_list.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/response_deck_share_create.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/response_deck_share_download.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/response_deck_share_list.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/response_deck_share_list_mine.pb.h&gt;</code><br />
+<code>#include &lt;libcockatrice/protocol/pb/response_deck_sync_status.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/response_deck_upload.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/response_forgotpasswordrequest.pb.h&gt;</code><br />
 <code>#include &lt;libcockatrice/protocol/pb/response_get_admin_notes.pb.h&gt;</code><br />

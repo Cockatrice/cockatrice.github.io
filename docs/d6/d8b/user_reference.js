@@ -53,6 +53,6 @@ var user_reference =
       [ "Which categories are available?", "d2/d8f/enabling_debug_logs.html#which-categories-are-available", null ],
       [ "When you are done", "d2/d8f/enabling_debug_logs.html#when-you-are-done", null ]
     ] ],
-    [ "Search Syntax Help", "dc/dcd/search_syntax_help.html", null ],
+    [ "Card Search Syntax Help", "d0/dfc/card_search_syntax_help.html", null ],
     [ "Deck Search Syntax Help", "de/dec/deck_search_syntax_help.html", null ]
 ];

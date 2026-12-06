@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -203,6 +203,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0393329a283cd1ef0de35d054eeb9a49" id="r_a0393329a283cd1ef0de35d054eeb9a49"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0393329a283cd1ef0de35d054eeb9a49">getDeckShareCleanupInterval</a> () const</td></tr>
 <tr class="memitem:aee00d6a39d567ae7f1ada131cb7d116d" id="r_aee00d6a39d567ae7f1ada131cb7d116d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aee00d6a39d567ae7f1ada131cb7d116d">getDeckShareMaxDecksPerShare</a> () const</td></tr>
 <tr class="memitem:a9e67eb698343b79d88049a9d5a6d78a1" id="r_a9e67eb698343b79d88049a9d5a6d78a1"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a9e67eb698343b79d88049a9d5a6d78a1">getDeckShareMaxSharesPerDay</a> () const</td></tr>
+<tr class="memitem:a26cb3d8f2906487422b7753760bb7529" id="r_a26cb3d8f2906487422b7753760bb7529"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a26cb3d8f2906487422b7753760bb7529">getDeckSyncMaxVersions</a> () const</td></tr>
+<tr class="memitem:a4d9ff385956c85c9c50dc5bf7ce6f4c6" id="r_a4d9ff385956c85c9c50dc5bf7ce6f4c6"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a4d9ff385956c85c9c50dc5bf7ce6f4c6">getDeckSyncTombstoneDays</a> () const</td></tr>
+<tr class="memitem:a4acff29eb5ecc4b13a569a445405e9df" id="r_a4acff29eb5ecc4b13a569a445405e9df"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a4acff29eb5ecc4b13a569a445405e9df">getDeckSyncPurgeInterval</a> () const</td></tr>
 <tr class="memitem:a1f3e139f4a7f15fa3e590c952e705e93" id="r_a1f3e139f4a7f15fa3e590c952e705e93"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a1f3e139f4a7f15fa3e590c952e705e93">getMaxUsersPerAddress</a> () const</td></tr>
 <tr class="memitem:aec12a3463f55965b38b54e7d7f944b24" id="r_aec12a3463f55965b38b54e7d7f944b24"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#aec12a3463f55965b38b54e7d7f944b24">getTrustedSources</a> () const</td></tr>
 <tr class="memdesc:aec12a3463f55965b38b54e7d7f944b24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Raw security/trusted_sources list; match addresses against it with <a class="el" href="../../dc/deb/trusted__sources_8cpp.html#ace5a31174a9a9f4e38e17a1c628ba1c5" title="True if address is listed in the comma-separated trustedSources (security/trusted_sources).">isTrustedSource()</a>.  <br /></td></tr>
@@ -318,6 +321,7 @@ Private Slots</h2></td></tr>
 <tr class="memitem:a017e4a5114f59f1f91b07c72d6603989" id="r_a017e4a5114f59f1f91b07c72d6603989"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a017e4a5114f59f1f91b07c72d6603989">sweepLegacyBackups</a> ()</td></tr>
 <tr class="memitem:a284967101fe62a3eaf29dd99f9f084da" id="r_a284967101fe62a3eaf29dd99f9f084da"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a284967101fe62a3eaf29dd99f9f084da">shutdownTimeout</a> ()</td></tr>
 <tr class="memitem:a541ca5f116fbded03d5c0b54fefdd8e9" id="r_a541ca5f116fbded03d5c0b54fefdd8e9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a541ca5f116fbded03d5c0b54fefdd8e9">cleanupExpiredDeckShares</a> ()</td></tr>
+<tr class="memitem:aaceaac57bcfbd5d1b20da88c7ee587fa" id="r_aaceaac57bcfbd5d1b20da88c7ee587fa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaceaac57bcfbd5d1b20da88c7ee587fa">purgeDeckTombstones</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -350,6 +354,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:ad63ae85829a4e7e8bf20702157e43530" id="r_ad63ae85829a4e7e8bf20702157e43530"><td class="memItemLeft">QTimer *&#160;</td><td class="memItemRight"><a class="el" href="#ad63ae85829a4e7e8bf20702157e43530">statusUpdateClock</a></td></tr>
 <tr class="memitem:aedb91aef9ceb3be18ed46f0686e4fdf9" id="r_aedb91aef9ceb3be18ed46f0686e4fdf9"><td class="memItemLeft">QTimer *&#160;</td><td class="memItemRight"><a class="el" href="#aedb91aef9ceb3be18ed46f0686e4fdf9">deckShareCleanupClock</a></td></tr>
 <tr class="memitem:aa235d8e2283ac367e68b3b60e61eb7a2" id="r_aa235d8e2283ac367e68b3b60e61eb7a2"><td class="memItemLeft">QTimer *&#160;</td><td class="memItemRight"><a class="el" href="#aa235d8e2283ac367e68b3b60e61eb7a2">legacyBackupSweepClock</a></td></tr>
+<tr class="memitem:ad99479841038f1ad7dfce52c7090980f" id="r_ad99479841038f1ad7dfce52c7090980f"><td class="memItemLeft">QTimer *&#160;</td><td class="memItemRight"><a class="el" href="#ad99479841038f1ad7dfce52c7090980f">deckTombstoneClock</a></td></tr>
 <tr class="memitem:aef1eed2de0478d142ce4d26850f59773" id="r_aef1eed2de0478d142ce4d26850f59773"><td class="memItemLeft"><a class="el" href="../../d2/dcd/classServatrice__GameServer.html">Servatrice_GameServer</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aef1eed2de0478d142ce4d26850f59773">gameServer</a></td></tr>
 <tr class="memitem:ac098e504ae78d781a6832a98fb4e32a2" id="r_ac098e504ae78d781a6832a98fb4e32a2"><td class="memItemLeft"><a class="el" href="../../df/daa/classServatrice__WebsocketGameServer.html">Servatrice_WebsocketGameServer</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ac098e504ae78d781a6832a98fb4e32a2">websocketGameServer</a></td></tr>
 <tr class="memitem:aaec8c775029e907aa6cbaded1f66466a" id="r_aaec8c775029e907aa6cbaded1f66466a"><td class="memItemLeft"><a class="el" href="../../df/d52/classServatrice__IslServer.html">Servatrice_IslServer</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aaec8c775029e907aa6cbaded1f66466a">islServer</a></td></tr>
@@ -1395,6 +1400,87 @@ Here is the call graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d5/d0e/classServatrice_a9e67eb698343b79d88049a9d5a6d78a1_icgraph.svg" width="100%" height="364"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a26cb3d8f2906487422b7753760bb7529" name="a26cb3d8f2906487422b7753760bb7529"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26cb3d8f2906487422b7753760bb7529">&#9670;&#160;</a></span>getDeckSyncMaxVersions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Servatrice::getDeckSyncMaxVersions </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d5/d0e/classServatrice_a26cb3d8f2906487422b7753760bb7529_cgraph.svg" width="426" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d5/d0e/classServatrice_a26cb3d8f2906487422b7753760bb7529_icgraph.svg" width="100%" height="394"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a4acff29eb5ecc4b13a569a445405e9df" name="a4acff29eb5ecc4b13a569a445405e9df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4acff29eb5ecc4b13a569a445405e9df">&#9670;&#160;</a></span>getDeckSyncPurgeInterval()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Servatrice::getDeckSyncPurgeInterval </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d5/d0e/classServatrice_a4acff29eb5ecc4b13a569a445405e9df_cgraph.svg" width="435" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d5/d0e/classServatrice_a4acff29eb5ecc4b13a569a445405e9df_icgraph.svg" width="538" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a4d9ff385956c85c9c50dc5bf7ce6f4c6" name="a4d9ff385956c85c9c50dc5bf7ce6f4c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d9ff385956c85c9c50dc5bf7ce6f4c6">&#9670;&#160;</a></span>getDeckSyncTombstoneDays()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Servatrice::getDeckSyncTombstoneDays </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d5/d0e/classServatrice_a4d9ff385956c85c9c50dc5bf7ce6f4c6_cgraph.svg" width="502" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d5/d0e/classServatrice_a4d9ff385956c85c9c50dc5bf7ce6f4c6_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -3936,6 +4022,41 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
+<a id="aaceaac57bcfbd5d1b20da88c7ee587fa" name="aaceaac57bcfbd5d1b20da88c7ee587fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaceaac57bcfbd5d1b20da88c7ee587fa">&#9670;&#160;</a></span>purgeDeckTombstones</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Servatrice::purgeDeckTombstones </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d5/d0e/classServatrice_aaceaac57bcfbd5d1b20da88c7ee587fa_cgraph.svg" width="100%" height="380"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d5/d0e/classServatrice_aaceaac57bcfbd5d1b20da88c7ee587fa_icgraph.svg" width="563" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
 <a id="a94cadc3a74bac26412443025cc7baf56" name="a94cadc3a74bac26412443025cc7baf56"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a94cadc3a74bac26412443025cc7baf56">&#9670;&#160;</a></span>recordFailedLogin()</h2>
 
@@ -4435,6 +4556,28 @@ Here is the caller graph for this function:</div>
       <table class="memname">
         <tr>
           <td class="memname">QTimer* Servatrice::deckShareCleanupClock</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad99479841038f1ad7dfce52c7090980f" name="ad99479841038f1ad7dfce52c7090980f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad99479841038f1ad7dfce52c7090980f">&#9670;&#160;</a></span>deckTombstoneClock</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QTimer* Servatrice::deckTombstoneClock</td>
         </tr>
       </table>
   </td>

@@ -1,6 +1,7 @@
 var classDlgUpdate =
 [
     [ "DlgUpdate", "d8/d3f/classDlgUpdate.html#a3c9a8d62781d25e290d1d58716097298", null ],
+    [ "~DlgUpdate", "d8/d3f/classDlgUpdate.html#a7a336f54fff33658bcdec69485ad2fc7", null ],
     [ "beginUpdateCheck", "d8/d3f/classDlgUpdate.html#a5d28575d3b961cef91baa643b29e88f7", null ],
     [ "cancelDownload", "d8/d3f/classDlgUpdate.html#a144b789f911dde36b509d6a2e2f8c560", null ],
     [ "checkFinished", "d8/d3f/classDlgUpdate.html#a1a3369611ce7074dd3b9784928ae5bbc", null ],
@@ -9,6 +10,7 @@ var classDlgUpdate =
     [ "downloadProgressMade", "d8/d3f/classDlgUpdate.html#a6312e1364e1541e47fe7e5f4b907b270", null ],
     [ "downloadSuccessful", "d8/d3f/classDlgUpdate.html#a1a46f8e619785a18c50d37fbfe024866", null ],
     [ "finishedUpdateCheck", "d8/d3f/classDlgUpdate.html#aef3065f53fc248681083846ba58ff56d", null ],
+    [ "fitToContent", "d8/d3f/classDlgUpdate.html#a98382215f22c7b1329e927aec040b8da", null ],
     [ "gotoDownloadPage", "d8/d3f/classDlgUpdate.html#a81a429a6f11a638ad73114491379952b", null ],
     [ "localizedChannelName", "d8/d3f/classDlgUpdate.html#a6ee5b89d4783f1a1aa703b890fb17530", null ],
     [ "markNotesShown", "d8/d3f/classDlgUpdate.html#accf8db57d0149cba04d50c618aa1c247", null ],
@@ -34,6 +36,9 @@ var classDlgUpdate =
     [ "stopDownload", "d8/d3f/classDlgUpdate.html#a9832577c76e96effb867640946c62f16", null ],
     [ "titleLabel", "d8/d3f/classDlgUpdate.html#a106e1daada8ea0b210aa15f859ff601b", null ],
     [ "uDownloader", "d8/d3f/classDlgUpdate.html#adc4225c9bbe379f57ef8d1e94573cbaa", null ],
+    [ "updateAvailablePixmap", "d8/d3f/classDlgUpdate.html#a7eaf8e56cfd3e669fc0eb4d568d93619", null ],
+    [ "updateNotesLink", "d8/d3f/classDlgUpdate.html#af67aa9405e27c30961c06ff61c206d2b", null ],
     [ "updateOffered", "d8/d3f/classDlgUpdate.html#ad699e7465c8766bd5a39280a239a23eb", null ],
+    [ "upToDatePixmap", "d8/d3f/classDlgUpdate.html#a6dbd2b029dcfa00223b0b2e572d70879", null ],
     [ "versionLabel", "d8/d3f/classDlgUpdate.html#ac21b81af925a7b2a9bfbf71f50a6f2e1", null ]
 ];

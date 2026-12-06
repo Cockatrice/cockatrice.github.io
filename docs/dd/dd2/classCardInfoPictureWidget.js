@@ -30,7 +30,6 @@ var classCardInfoPictureWidget =
     [ "sizeForScaleFactor", "dd/dd2/classCardInfoPictureWidget.html#ad038de956f0da3ad74e7fb7826a16a45", null ],
     [ "sizeHint", "dd/dd2/classCardInfoPictureWidget.html#aade095f602086f04c24e5ee469af2003", null ],
     [ "updatePixmap", "dd/dd2/classCardInfoPictureWidget.html#a7f4df09cb703aca47d804cc0fe3c03bb", null ],
-    [ "animation", "dd/dd2/classCardInfoPictureWidget.html#a1b346a24f8493d35d9d062e80e5247a3", null ],
     [ "artRectCache", "dd/dd2/classCardInfoPictureWidget.html#a6171d09a9393db3ca1783d272da10239", null ],
     [ "ASPECT_RATIO", "dd/dd2/classCardInfoPictureWidget.html#a94ab6f5635dee34a0391c8beaeac7cf1", null ],
     [ "BASE_WIDTH", "dd/dd2/classCardInfoPictureWidget.html#ab45320e61ce4bf91bc95bb5733eefaad", null ],
@@ -38,9 +37,8 @@ var classCardInfoPictureWidget =
     [ "exactCard", "dd/dd2/classCardInfoPictureWidget.html#a4b3429d1ace12606aa17fb8394dc8a52", null ],
     [ "hoverTimer", "dd/dd2/classCardInfoPictureWidget.html#a9e32ec7c4891a815a31a6fd83270a4dd", null ],
     [ "hoverToZoomEnabled", "dd/dd2/classCardInfoPictureWidget.html#a15f58dd7c60f8ef8747917e9f1d939a1", null ],
-    [ "originalPos", "dd/dd2/classCardInfoPictureWidget.html#a9aaa680a645001a52a56e530844ec4fd", null ],
     [ "pixmapDirty", "dd/dd2/classCardInfoPictureWidget.html#a721424202bc4b3094f55ac93b3b2c5c4", null ],
-    [ "raiseOnEnter", "dd/dd2/classCardInfoPictureWidget.html#a6eb6547b9771b8f6927d4b4821337ed7", null ],
+    [ "raiseOnHover", "dd/dd2/classCardInfoPictureWidget.html#ac3cbeb11558bb68ad0452a0c864561bb", null ],
     [ "resizedPixmap", "dd/dd2/classCardInfoPictureWidget.html#a460506d4d960750684d165851fd62876", null ],
     [ "scaleFactor", "dd/dd2/classCardInfoPictureWidget.html#af55b35e36065b7ff3ac7e3e62ea810f0", null ]
 ];

@@ -73,5 +73,5 @@ var classChatView =
     [ "unresolvedCardTagColor", "dc/dea/classChatView.html#ab3fbb0fc6680a8d47443a1d8ff7bb3f5", null ],
     [ "userContextMenu", "dc/dea/classChatView.html#a661937be9bccd1937c71b6714f67e04f", null ],
     [ "userListProxy", "dc/dea/classChatView.html#aa999e6c663bf00b062356e393a387060", null ],
-    [ "userMessagePositions", "dc/dea/classChatView.html#abd93235f470f550723df69b3894887cd", null ]
+    [ "userMessagePositions", "dc/dea/classChatView.html#a4a0c7adc1ab1ae09dce8d79be0b4e5fc", null ]
 ];

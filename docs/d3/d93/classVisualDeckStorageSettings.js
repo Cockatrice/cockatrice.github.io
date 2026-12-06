@@ -1,10 +1,15 @@
 var classVisualDeckStorageSettings =
 [
+    [ "DeckPreviewStyle", "d3/d93/classVisualDeckStorageSettings.html#ac7d9283c63743b78a7b35efce3f2ed1d", [
+      [ "DeckPreviewStyleBox", "d3/d93/classVisualDeckStorageSettings.html#ac7d9283c63743b78a7b35efce3f2ed1dac65cad6dbf8d3261b440198cf2adf70f", null ],
+      [ "DeckPreviewStyleBanner", "d3/d93/classVisualDeckStorageSettings.html#ac7d9283c63743b78a7b35efce3f2ed1daf1ad9ef9df23737b62c34e7076b70af0", null ]
+    ] ],
     [ "VisualDeckStorageSettings", "d3/d93/classVisualDeckStorageSettings.html#a3e5649530d4401793638f7567af36264", null ],
     [ "VisualDeckStorageSettings", "d3/d93/classVisualDeckStorageSettings.html#ade7debcaed02aaf0a9076a3ab31e832e", null ],
     [ "getVisualDatabaseDisplayFilterToMostRecentSetsAmount", "d3/d93/classVisualDeckStorageSettings.html#a217f47f08a8dd431d7e074f75819cdf1", null ],
     [ "getVisualDatabaseDisplayFilterToMostRecentSetsEnabled", "d3/d93/classVisualDeckStorageSettings.html#ad6cdb7d9d72ae67026e4765879b612be", null ],
     [ "getVisualDeckStorageAlwaysConvert", "d3/d93/classVisualDeckStorageSettings.html#a36a117cd979952a9a96671454fc2e684", null ],
+    [ "getVisualDeckStorageDeckPreviewStyle", "d3/d93/classVisualDeckStorageSettings.html#a312f7b1f8384bce205d9b99db9e1e354", null ],
     [ "getVisualDeckStorageDefaultTagsList", "d3/d93/classVisualDeckStorageSettings.html#a525ceeb5e326221226116e5f56bad7b2", null ],
     [ "getVisualDeckStorageDrawUnusedColorIdentities", "d3/d93/classVisualDeckStorageSettings.html#a155b2062e8781da599bd52c2f085ebaa", null ],
     [ "getVisualDeckStorageInGame", "d3/d93/classVisualDeckStorageSettings.html#af27c0f7fa1dcd6a750d635b06502d9fe", null ],
@@ -23,6 +28,7 @@ var classVisualDeckStorageSettings =
     [ "setVisualDatabaseDisplayFilterToMostRecentSetsAmount", "d3/d93/classVisualDeckStorageSettings.html#a943bcec9f35d973e74b2e9f7d7424e28", null ],
     [ "setVisualDatabaseDisplayFilterToMostRecentSetsEnabled", "d3/d93/classVisualDeckStorageSettings.html#a0f43e0c281ebe6058d5c0d25adaba9b5", null ],
     [ "setVisualDeckStorageAlwaysConvert", "d3/d93/classVisualDeckStorageSettings.html#a1e9d58fab93b1585df736bf485616ba1", null ],
+    [ "setVisualDeckStorageDeckPreviewStyle", "d3/d93/classVisualDeckStorageSettings.html#a24275333011ff1ab92f7c8ddf8e98838", null ],
     [ "setVisualDeckStorageDefaultTagsList", "d3/d93/classVisualDeckStorageSettings.html#a9109dcc717ee5100467bdd86369fbeb9", null ],
     [ "setVisualDeckStorageDrawUnusedColorIdentities", "d3/d93/classVisualDeckStorageSettings.html#a49f3a037ca614d6fb1572ca4e84bb896", null ],
     [ "setVisualDeckStorageInGame", "d3/d93/classVisualDeckStorageSettings.html#a84a869d0b687812413fc651d90f8583a", null ],
@@ -40,6 +46,7 @@ var classVisualDeckStorageSettings =
     [ "setVisualDeckStorageUnusedColorIdentitiesOpacity", "d3/d93/classVisualDeckStorageSettings.html#a3ff0d9c5109f036c7e2058733a71d383", null ],
     [ "visualDatabaseDisplayFilterToMostRecentSetsAmountChanged", "d3/d93/classVisualDeckStorageSettings.html#a6d5b6c1226c0a95ba64da0289bfe0b7c", null ],
     [ "visualDatabaseDisplayFilterToMostRecentSetsEnabledChanged", "d3/d93/classVisualDeckStorageSettings.html#a3eab2fa669c1f365f008e3c2cd9b1432", null ],
+    [ "visualDeckStorageDeckPreviewStyleChanged", "d3/d93/classVisualDeckStorageSettings.html#a10eadc5ab7b943320c525d93e6d28cbd", null ],
     [ "visualDeckStorageDefaultTagsListChanged", "d3/d93/classVisualDeckStorageSettings.html#a784a5fb0d2553c25ba692fa9afac4e53", null ],
     [ "visualDeckStorageDrawUnusedColorIdentitiesChanged", "d3/d93/classVisualDeckStorageSettings.html#aecb2803b1e744a4202dad3a79f176159", null ],
     [ "visualDeckStorageInGameChanged", "d3/d93/classVisualDeckStorageSettings.html#a845c378ae9b26a695dcd1d66d0f332ea", null ],

@@ -5,6 +5,8 @@ var server__database__interface_8h =
     [ "Server_DatabaseInterface::DeckListFileRecord", "d5/da8/structServer__DatabaseInterface_1_1DeckListFileRecord.html", "d5/da8/structServer__DatabaseInterface_1_1DeckListFileRecord" ],
     [ "Server_DatabaseInterface::DeckFileData", "d8/d01/structServer__DatabaseInterface_1_1DeckFileData.html", "d8/d01/structServer__DatabaseInterface_1_1DeckFileData" ],
     [ "Server_DatabaseInterface::DeckFileWriteResult", "d0/def/structServer__DatabaseInterface_1_1DeckFileWriteResult.html", "d0/def/structServer__DatabaseInterface_1_1DeckFileWriteResult" ],
+    [ "Server_DatabaseInterface::DeckSyncChangeRecord", "dc/d3b/structServer__DatabaseInterface_1_1DeckSyncChangeRecord.html", "dc/d3b/structServer__DatabaseInterface_1_1DeckSyncChangeRecord" ],
+    [ "Server_DatabaseInterface::DeckVersionRecord", "d4/db2/structServer__DatabaseInterface_1_1DeckVersionRecord.html", "d4/db2/structServer__DatabaseInterface_1_1DeckVersionRecord" ],
     [ "Server_DatabaseInterface::DeckShareItemRecord", "d4/d88/structServer__DatabaseInterface_1_1DeckShareItemRecord.html", "d4/d88/structServer__DatabaseInterface_1_1DeckShareItemRecord" ],
     [ "Server_DatabaseInterface::DeckShareSummaryRecord", "d0/d9c/structServer__DatabaseInterface_1_1DeckShareSummaryRecord.html", "d0/d9c/structServer__DatabaseInterface_1_1DeckShareSummaryRecord" ],
     [ "Server_DatabaseInterface::DeckFileListItem", "d3/d9c/structServer__DatabaseInterface_1_1DeckFileListItem.html", "d3/d9c/structServer__DatabaseInterface_1_1DeckFileListItem" ],

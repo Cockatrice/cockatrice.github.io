@@ -71,7 +71,7 @@ var classGameEventHandler =
     [ "processCardAttachmentsForPlayers", "d7/db2/classGameEventHandler.html#ab841d29d36abf32e8722715b93969c58", null ],
     [ "processGameEventContainer", "d7/db2/classGameEventHandler.html#a0314b457308fd96a157f68d780e717ef", null ],
     [ "remotePlayerDeckSelected", "d7/db2/classGameEventHandler.html#a550b53b3818d45f60c869d6aa6b116e5", null ],
-    [ "remotePlayersDecksSelected", "d7/db2/classGameEventHandler.html#a0ffd8b134f11885dba87780836b93885", null ],
+    [ "remotePlayersDecksSelected", "d7/db2/classGameEventHandler.html#a92576ae958a726e450fba5d1d3be5bf8", null ],
     [ "sendForceStart", "d7/db2/classGameEventHandler.html#a6686122b01f53fd5b24cdee105fcd5ad", null ],
     [ "sendGameCommand", "d7/db2/classGameEventHandler.html#a04c456751650771b81e7eda5731614b4", null ],
     [ "sendGameCommand", "d7/db2/classGameEventHandler.html#aa284e089a86d0e58970b0f9069ba1f00", null ],

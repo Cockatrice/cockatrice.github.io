@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -167,7 +167,7 @@ Private Slots</h2></td></tr>
 <tr class="memitem:a02351d3de5919516ab18e64e7b8dd83a" id="r_a02351d3de5919516ab18e64e7b8dd83a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a02351d3de5919516ab18e64e7b8dd83a">onNotifyUserAboutUpdate</a> ()</td></tr>
 <tr class="memitem:a7eb49af91ddcdc2100b16dfcf5225875" id="r_a7eb49af91ddcdc2100b16dfcf5225875"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7eb49af91ddcdc2100b16dfcf5225875">onConnectionClosedEvent</a> (const <a class="el" href="../../da/d30/structEvent__ConnectionClosed.html">Event_ConnectionClosed</a> &amp;event)</td></tr>
 <tr class="memitem:a125b5132933f4d3c3002bc65abb43540" id="r_a125b5132933f4d3c3002bc65abb43540"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a125b5132933f4d3c3002bc65abb43540">onServerShutdownEvent</a> (const <a class="el" href="../../da/d3c/structEvent__ServerShutdown.html">Event_ServerShutdown</a> &amp;event)</td></tr>
-<tr class="memitem:a88f91a58ea79a77a220379d0ebd35763" id="r_a88f91a58ea79a77a220379d0ebd35763"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a88f91a58ea79a77a220379d0ebd35763">onSocketError</a> (const QString &amp;errorStr)</td></tr>
+<tr class="memitem:a2bea1daa8e4501efb1e44185421b8d50" id="r_a2bea1daa8e4501efb1e44185421b8d50"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2bea1daa8e4501efb1e44185421b8d50">onSocketError</a> (const QString &amp;errorStr, QAbstractSocket::SocketError errorCode)</td></tr>
 <tr class="memitem:aaf812f9b1463f9a51caf5c72b71f8220" id="r_aaf812f9b1463f9a51caf5c72b71f8220"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaf812f9b1463f9a51caf5c72b71f8220">onServerTimeout</a> ()</td></tr>
 <tr class="memitem:a178e600e168ab592b791953a4cfafe49" id="r_a178e600e168ab592b791953a4cfafe49"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a178e600e168ab592b791953a4cfafe49">onForgotPasswordSuccess</a> ()</td></tr>
 <tr class="memitem:afd0a170462724a7e580ac4b52fceac4a" id="r_afd0a170462724a7e580ac4b52fceac4a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afd0a170462724a7e580ac4b52fceac4a">onForgotPasswordError</a> (int responseCode)</td></tr>
@@ -1094,8 +1094,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a88f91a58ea79a77a220379d0ebd35763" name="a88f91a58ea79a77a220379d0ebd35763"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a88f91a58ea79a77a220379d0ebd35763">&#9670;&#160;</a></span>onSocketError</h2>
+<a id="a2bea1daa8e4501efb1e44185421b8d50" name="a2bea1daa8e4501efb1e44185421b8d50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bea1daa8e4501efb1e44185421b8d50">&#9670;&#160;</a></span>onSocketError</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1106,8 +1106,12 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="memname">void ConnectionController::onSocketError </td>
           <td>(</td>
-          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>errorStr</em></span></td><td>)</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>errorStr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">QAbstractSocket::SocketError</td>          <td class="paramname"><span class="paramname"><em>errorCode</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -1119,12 +1123,12 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a88f91a58ea79a77a220379d0ebd35763_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a2bea1daa8e4501efb1e44185421b8d50_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a88f91a58ea79a77a220379d0ebd35763_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a2bea1daa8e4501efb1e44185421b8d50_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

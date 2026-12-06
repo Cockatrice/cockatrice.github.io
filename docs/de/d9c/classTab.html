@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -148,6 +148,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a9b55037f53b045dec786490c4b9b57f2" id="r_a9b55037f53b045dec786490c4b9b57f2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9b55037f53b045dec786490c4b9b57f2">setContentsChanged</a> (bool _contentsChanged)</td></tr>
 <tr class="memitem:a46533c5f44b364e8e5d830ab74006a55" id="r_a46533c5f44b364e8e5d830ab74006a55"><td class="memItemLeft">virtual QString&#160;</td><td class="memItemRight"><a class="el" href="#a46533c5f44b364e8e5d830ab74006a55">getTabText</a> () const =0</td></tr>
 <tr class="memitem:aad2ef2ba7a7d0e35f4d5b2941c0540c0" id="r_aad2ef2ba7a7d0e35f4d5b2941c0540c0"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#aad2ef2ba7a7d0e35f4d5b2941c0540c0">retranslateUi</a> ()=0</td></tr>
+<tr class="memitem:ac8d03b2fae963786daa1f63c76c4d919" id="r_ac8d03b2fae963786daa1f63c76c4d919"><td class="memItemLeft">virtual QString&#160;</td><td class="memItemRight"><a class="el" href="#ac8d03b2fae963786daa1f63c76c4d919">introSurface</a> () const</td></tr>
 <tr class="memitem:abc34e642c5afb7cca0c9e6f84d951976" id="r_abc34e642c5afb7cca0c9e6f84d951976"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#abc34e642c5afb7cca0c9e6f84d951976">closeRequest</a> ()</td></tr>
 <tr class="memitem:a931e429e517e12d33a571a0801b20e26" id="r_a931e429e517e12d33a571a0801b20e26"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a931e429e517e12d33a571a0801b20e26">tabActivated</a> ()</td></tr>
 </table><table class="memberdecls">
@@ -444,6 +445,34 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="ac8d03b2fae963786daa1f63c76c4d919" name="ac8d03b2fae963786daa1f63c76c4d919"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8d03b2fae963786daa1f63c76c4d919">&#9670;&#160;</a></span>introSurface()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual QString Tab::introSurface </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Stable key of the surface this tab shows, matched against <span class="tt"><a class="el" href="../../d9/dce/structFeatureIntro.html#abaab30f191e7bdb42c2e214962e2fe0d" title="Stable key of the surface whose arrival may announce this feature, e.g. game (see Tab::introSurface()...">FeatureIntro::surface</a></span> so a feature introduction only appears where its change is visible. Empty means the tab announces nothing of its own. </p>
+
+<p>Reimplemented in <a class="el" href="../../d9/dba/classTabDeckStorageVisual.html#aae973b27ff825cf0d955dbf082456540">TabDeckStorageVisual</a>, and <a class="el" href="../../de/d08/classTabGame.html#a7a86daa9789d62d9a2cb6284abd78970">TabGame</a>.</p>
+
+</div>
+</div>
 <a id="aad2ef2ba7a7d0e35f4d5b2941c0540c0" name="aad2ef2ba7a7d0e35f4d5b2941c0540c0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aad2ef2ba7a7d0e35f4d5b2941c0540c0">&#9670;&#160;</a></span>retranslateUi()</h2>
 
@@ -468,11 +497,6 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Implemented in <a class="el" href="../../d1/d53/classAbstractTabDeckEditor.html#a1126c8c57d6c5a620fc9688e449fd03b">AbstractTabDeckEditor</a>, <a class="el" href="../../d5/da7/classTabAccount.html#a91c9690fd5c36d5b15aa86adcdf9e1b0">TabAccount</a>, <a class="el" href="../../d5/d3b/classTabAdmin.html#a4055024b80b1fd7e92b1103094aadb7c">TabAdmin</a>, <a class="el" href="../../dd/d32/classTabAlts.html#ae5c03c39cf7806a441b349b9e8d9aa72">TabAlts</a>, <a class="el" href="../../db/d5d/classTabArchidekt.html#a3dff92531c5274279ac15f9c433ede5c">TabArchidekt</a>, <a class="el" href="../../da/de8/classTabCardArtRules.html#ae4ddfcd13b398aa133ea03c49a0fa860">TabCardArtRules</a>, <a class="el" href="../../da/d88/classTabDeckEditor.html#a862909231500ca8068506c023f794114">TabDeckEditor</a>, <a class="el" href="../../dc/d63/classTabDeckEditorVisual.html#a4b19367f3db21bf231f9912dde075e80">TabDeckEditorVisual</a>, <a class="el" href="../../d1/dd7/classTabDeckStorage.html#a16753251d52c3b5d840ecb2ff8b55b12">TabDeckStorage</a>, <a class="el" href="../../d9/dba/classTabDeckStorageVisual.html#a80a76e713766ebd017598fc6d8d88054">TabDeckStorageVisual</a>, <a class="el" href="../../d1/df7/classTabDeveloper.html#a6607ae5f535c8cd583823f4d7c3fcc92">TabDeveloper</a>, <a class="el" href="../../dd/d33/classTabEdhRec.html#aee8993a00267267f93d23727fbad2f25">TabEdhRec</a>, <a class="el" href="../../de/df3/classTabEdhRecMain.html#ad68c707c67aedd78a5848eafc67a3602">TabEdhRecMain</a>, <a class="el" href="../../de/d08/classTabGame.html#a5be706a6530029b3666d537567045f34">TabGame</a>, <a class="el" href="../../de/da4/classTabHome.html#afaa20f0d31c1593e16a8c0d99df556dc">TabHome</a>, <a class="el" href="../../d9/ded/classTabLog.html#a8bdaae4783961ff2fd5465542e3d490e">TabLog</a>, <a class="el" href="../../d1/de7/classTabMessage.html#ada57fbcd04ad2d634dc542ea9087a374">TabMessage</a>, <a class="el" href="../../d6/d55/classTabModeration.html#a9a8784d4482559c00f432cf5961e3078">TabModeration</a>, <a class="el" href="../../da/dbd/classTabPublicDecks.html#a43e8b49c587f96fb8a13183711554004">TabPublicDecks</a>, <a class="el" href="../../d6/d7d/classTabReplays.html#a71361f1e26df859a0818bd9e80234554">TabReplays</a>, <a class="el" href="../../dc/d80/classTabReport.html#a757072b873d01504f9f2da7490c275d3">TabReport</a>, <a class="el" href="../../df/d78/classTabRoom.html#ae40070353ebed6c84934d5f9339e1a1d">TabRoom</a>, <a class="el" href="../../dc/d05/classTabServer.html#a0a241e4c957888719f6e474e3728d40e">TabServer</a>, and <a class="el" href="../../d0/d06/classTabVisualDatabaseDisplay.html#a0edd2c755352628d894d980871fe17ae">TabVisualDatabaseDisplay</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../de/d9c/classTab_aad2ef2ba7a7d0e35f4d5b2941c0540c0_cgraph.svg" width="334" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
 
 </div>
 </div>

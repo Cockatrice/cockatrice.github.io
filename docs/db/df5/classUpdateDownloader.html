@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -133,6 +133,20 @@ Collaboration diagram for UpdateDownloader:</div>
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d6/d6a/classUpdateDownloader__coll__graph.svg" width="158" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="../../graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:af916ddc1c0e4812259ff5acb11126ebe" id="r_af916ddc1c0e4812259ff5acb11126ebe"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a> { <br />
+&#160;&#160;<a class="el" href="#af916ddc1c0e4812259ff5acb11126ebeae599161956d626eda4cb0a5ffb85271c">Idle</a>
+, <a class="el" href="#af916ddc1c0e4812259ff5acb11126ebeac7e71badf20a04f36d11be557ceb7a5b">Downloading</a>
+, <a class="el" href="#af916ddc1c0e4812259ff5acb11126ebea56395991012586c2067aa7bcb5905b50">Cancelling</a>
+, <a class="el" href="#af916ddc1c0e4812259ff5acb11126ebea8f3d10eb21bd36347c258679eba9e92b">Finished</a>
+, <br />
+&#160;&#160;<a class="el" href="#af916ddc1c0e4812259ff5acb11126ebead7c8c85bf79bbe1b7188497c32c3b0ca">Failed</a>
+, <a class="el" href="#af916ddc1c0e4812259ff5acb11126ebeaa149e85a44aeec9140e92733d9ed694e">Cancelled</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:af916ddc1c0e4812259ff5acb11126ebe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the transfer is in its lifetime.  <a href="#af916ddc1c0e4812259ff5acb11126ebe">More...</a><br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
 Signals</h2></td></tr>
 <tr class="memitem:a85ba5243280ac8e4f1298b4592347dbf" id="r_a85ba5243280ac8e4f1298b4592347dbf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a85ba5243280ac8e4f1298b4592347dbf">downloadSuccessful</a> (QUrl filepath)</td></tr>
@@ -144,6 +158,13 @@ Signals</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:abaa70121a3cea8e987c45cc5f13b3cec" id="r_abaa70121a3cea8e987c45cc5f13b3cec"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abaa70121a3cea8e987c45cc5f13b3cec">UpdateDownloader</a> (QObject *parent)</td></tr>
 <tr class="memitem:aeafd4caf41489fb64172e8243bced9ac" id="r_aeafd4caf41489fb64172e8243bced9ac"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aeafd4caf41489fb64172e8243bced9ac">beginDownload</a> (QUrl url)</td></tr>
+<tr class="memdesc:aeafd4caf41489fb64172e8243bced9ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts a transfer and supersedes any reply still in flight.  <br /></td></tr>
+<tr class="memitem:a72b27a6a9cf7ee59ee9a548eb83d18f5" id="r_a72b27a6a9cf7ee59ee9a548eb83d18f5"><td class="memItemLeft"><a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a>&#160;</td><td class="memItemRight"><a class="el" href="#a72b27a6a9cf7ee59ee9a548eb83d18f5">getState</a> () const</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a06a2d78ad6f0addc1243c19ab82f4370" id="r_a06a2d78ad6f0addc1243c19ab82f4370"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a06a2d78ad6f0addc1243c19ab82f4370">canTransition</a> (<a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a> from, <a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a> to)</td></tr>
+<tr class="memdesc:a06a2d78ad6f0addc1243c19ab82f4370"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the machine may move from one state to another.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-slots" class="groupheader"><a id="pri-slots" name="pri-slots"></a>
 Private Slots</h2></td></tr>
@@ -152,14 +173,56 @@ Private Slots</h2></td></tr>
 <tr class="memitem:a98807f82ee6ee6158655854014b990fc" id="r_a98807f82ee6ee6158655854014b990fc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a98807f82ee6ee6158655854014b990fc">downloadError</a> (QNetworkReply::NetworkError)</td></tr>
 <tr class="memitem:a31abe08e268b29db0aa48d5b156f260b" id="r_a31abe08e268b29db0aa48d5b156f260b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a31abe08e268b29db0aa48d5b156f260b">cancelDownload</a> ()</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a1a8f8687975dfc37eb54e87a5c1d9753" id="r_a1a8f8687975dfc37eb54e87a5c1d9753"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1a8f8687975dfc37eb54e87a5c1d9753">setState</a> (<a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a> next)</td></tr>
+<tr class="memitem:a3ca94a9a1dd80e8b88f32535b5df5169" id="r_a3ca94a9a1dd80e8b88f32535b5df5169"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3ca94a9a1dd80e8b88f32535b5df5169">fail</a> (const QString &amp;message)</td></tr>
+<tr class="memitem:a54827529651172f71244d47cf37e8984" id="r_a54827529651172f71244d47cf37e8984"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a54827529651172f71244d47cf37e8984">forgetReply</a> ()</td></tr>
+<tr class="memdesc:a54827529651172f71244d47cf37e8984"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drops the current reply after it finished. The object is only deleted later.  <br /></td></tr>
+<tr class="memitem:afc7ae8646c7bed3e5e928ae86b5483df" id="r_afc7ae8646c7bed3e5e928ae86b5483df"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afc7ae8646c7bed3e5e928ae86b5483df">abortReply</a> ()</td></tr>
+<tr class="memdesc:afc7ae8646c7bed3e5e928ae86b5483df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aborts and drops a reply that may still be in flight.  <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a3007cb2a4244b4d05614ffcbdfc29870" id="r_a3007cb2a4244b4d05614ffcbdfc29870"><td class="memItemLeft">QUrl&#160;</td><td class="memItemRight"><a class="el" href="#a3007cb2a4244b4d05614ffcbdfc29870">originalUrl</a></td></tr>
 <tr class="memitem:aea6544915e47459a19e64b475d78ee45" id="r_aea6544915e47459a19e64b475d78ee45"><td class="memItemLeft">QNetworkAccessManager *&#160;</td><td class="memItemRight"><a class="el" href="#aea6544915e47459a19e64b475d78ee45">netMan</a></td></tr>
-<tr class="memitem:abf6af2c655826a54acb99afab64a7c18" id="r_abf6af2c655826a54acb99afab64a7c18"><td class="memItemLeft">QNetworkReply *&#160;</td><td class="memItemRight"><a class="el" href="#abf6af2c655826a54acb99afab64a7c18">response</a></td></tr>
-<tr class="memitem:a61b60aff1844c47fcfedf2789e1dff73" id="r_a61b60aff1844c47fcfedf2789e1dff73"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a61b60aff1844c47fcfedf2789e1dff73">errorReported</a> = false</td></tr>
-<tr class="memitem:adc96af084bfbc9ccb209b359d17b7cba" id="r_adc96af084bfbc9ccb209b359d17b7cba"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#adc96af084bfbc9ccb209b359d17b7cba">cancelRequested</a> = false</td></tr>
+<tr class="memitem:abf6af2c655826a54acb99afab64a7c18" id="r_abf6af2c655826a54acb99afab64a7c18"><td class="memItemLeft">QNetworkReply *&#160;</td><td class="memItemRight"><a class="el" href="#abf6af2c655826a54acb99afab64a7c18">response</a> = nullptr</td></tr>
+<tr class="memitem:a708b9ca9d61f05243a2b536aa5c3841d" id="r_a708b9ca9d61f05243a2b536aa5c3841d"><td class="memItemLeft"><a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a>&#160;</td><td class="memItemRight"><a class="el" href="#a708b9ca9d61f05243a2b536aa5c3841d">state</a> = <a class="el" href="#af916ddc1c0e4812259ff5acb11126ebeae599161956d626eda4cb0a5ffb85271c">State::Idle</a></td></tr>
 </table>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
+<a id="af916ddc1c0e4812259ff5acb11126ebe" name="af916ddc1c0e4812259ff5acb11126ebe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af916ddc1c0e4812259ff5acb11126ebe">&#9670;&#160;</a></span>State</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">UpdateDownloader::State</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Where the transfer is in its lifetime. </p>
+<p>Idle is the state before the first <a class="el" href="#aeafd4caf41489fb64172e8243bced9ac" title="Starts a transfer and supersedes any reply still in flight.">beginDownload()</a>. Finished, Failed and Cancelled are terminal until the next <a class="el" href="#aeafd4caf41489fb64172e8243bced9ac" title="Starts a transfer and supersedes any reply still in flight.">beginDownload()</a> starts Downloading again, but they stay distinct so the outcome is readable after the fact. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="af916ddc1c0e4812259ff5acb11126ebeae599161956d626eda4cb0a5ffb85271c" name="af916ddc1c0e4812259ff5acb11126ebeae599161956d626eda4cb0a5ffb85271c"></a>Idle&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af916ddc1c0e4812259ff5acb11126ebeac7e71badf20a04f36d11be557ceb7a5b" name="af916ddc1c0e4812259ff5acb11126ebeac7e71badf20a04f36d11be557ceb7a5b"></a>Downloading&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af916ddc1c0e4812259ff5acb11126ebea56395991012586c2067aa7bcb5905b50" name="af916ddc1c0e4812259ff5acb11126ebea56395991012586c2067aa7bcb5905b50"></a>Cancelling&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af916ddc1c0e4812259ff5acb11126ebea8f3d10eb21bd36347c258679eba9e92b" name="af916ddc1c0e4812259ff5acb11126ebea8f3d10eb21bd36347c258679eba9e92b"></a>Finished&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af916ddc1c0e4812259ff5acb11126ebead7c8c85bf79bbe1b7188497c32c3b0ca" name="af916ddc1c0e4812259ff5acb11126ebead7c8c85bf79bbe1b7188497c32c3b0ca"></a>Failed&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="af916ddc1c0e4812259ff5acb11126ebeaa149e85a44aeec9140e92733d9ed694e" name="af916ddc1c0e4812259ff5acb11126ebeaa149e85a44aeec9140e92733d9ed694e"></a>Cancelled&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="abaa70121a3cea8e987c45cc5f13b3cec" name="abaa70121a3cea8e987c45cc5f13b3cec"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abaa70121a3cea8e987c45cc5f13b3cec">&#9670;&#160;</a></span>UpdateDownloader()</h2>
@@ -186,7 +249,7 @@ Private Attributes</h2></td></tr>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_abaa70121a3cea8e987c45cc5f13b3cec_cgraph.svg" width="440" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_abaa70121a3cea8e987c45cc5f13b3cec_cgraph.svg" width="100%" height="502"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -197,6 +260,38 @@ Here is the caller graph for this function:</div>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="afc7ae8646c7bed3e5e928ae86b5483df" name="afc7ae8646c7bed3e5e928ae86b5483df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc7ae8646c7bed3e5e928ae86b5483df">&#9670;&#160;</a></span>abortReply()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UpdateDownloader::abortReply </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Aborts and drops a reply that may still be in flight. </p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_afc7ae8646c7bed3e5e928ae86b5483df_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="aeafd4caf41489fb64172e8243bced9ac" name="aeafd4caf41489fb64172e8243bced9ac"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aeafd4caf41489fb64172e8243bced9ac">&#9670;&#160;</a></span>beginDownload()</h2>
 
@@ -211,10 +306,13 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Starts a transfer and supersedes any reply still in flight. </p>
+<p>A cancelled or failed download can be restarted on the same object, and late signals from the superseded reply are dropped instead of reported. </p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_aeafd4caf41489fb64172e8243bced9ac_cgraph.svg" width="100%" height="529"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_aeafd4caf41489fb64172e8243bced9ac_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -247,9 +345,51 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a31abe08e268b29db0aa48d5b156f260b_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a31abe08e268b29db0aa48d5b156f260b_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a31abe08e268b29db0aa48d5b156f260b_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a06a2d78ad6f0addc1243c19ab82f4370" name="a06a2d78ad6f0addc1243c19ab82f4370"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06a2d78ad6f0addc1243c19ab82f4370">&#9670;&#160;</a></span>canTransition()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UpdateDownloader::canTransition </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a></td>          <td class="paramname"><span class="paramname"><em>from</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a></td>          <td class="paramname"><span class="paramname"><em>to</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the machine may move from one state to another. </p>
+<p>Public so the transition table can be tested without a network reply. </p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a06a2d78ad6f0addc1243c19ab82f4370_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -279,7 +419,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a98807f82ee6ee6158655854014b990fc_cgraph.svg" width="462" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a98807f82ee6ee6158655854014b990fc_cgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -388,6 +528,41 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a3ca94a9a1dd80e8b88f32535b5df5169" name="a3ca94a9a1dd80e8b88f32535b5df5169"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ca94a9a1dd80e8b88f32535b5df5169">&#9670;&#160;</a></span>fail()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UpdateDownloader::fail </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>message</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a3ca94a9a1dd80e8b88f32535b5df5169_cgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a3ca94a9a1dd80e8b88f32535b5df5169_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a3824720450b517de023e72b9428b5120" name="a3824720450b517de023e72b9428b5120"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3824720450b517de023e72b9428b5120">&#9670;&#160;</a></span>fileFinished</h2>
 
@@ -413,13 +588,70 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a3824720450b517de023e72b9428b5120_cgraph.svg" width="100%" height="432"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a3824720450b517de023e72b9428b5120_cgraph.svg" width="100%" height="522"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a3824720450b517de023e72b9428b5120_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
+
+</div>
+</div>
+<a id="a54827529651172f71244d47cf37e8984" name="a54827529651172f71244d47cf37e8984"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54827529651172f71244d47cf37e8984">&#9670;&#160;</a></span>forgetReply()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UpdateDownloader::forgetReply </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Drops the current reply after it finished. The object is only deleted later. </p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a54827529651172f71244d47cf37e8984_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a72b27a6a9cf7ee59ee9a548eb83d18f5" name="a72b27a6a9cf7ee59ee9a548eb83d18f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72b27a6a9cf7ee59ee9a548eb83d18f5">&#9670;&#160;</a></span>getState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a> UpdateDownloader::getState </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -457,6 +689,41 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a1a8f8687975dfc37eb54e87a5c1d9753" name="a1a8f8687975dfc37eb54e87a5c1d9753"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a8f8687975dfc37eb54e87a5c1d9753">&#9670;&#160;</a></span>setState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UpdateDownloader::setState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a></td>          <td class="paramname"><span class="paramname"><em>next</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a1a8f8687975dfc37eb54e87a5c1d9753_cgraph.svg" width="508" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a1a8f8687975dfc37eb54e87a5c1d9753_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a165be72293a10d85a650a0f122b45aa8" name="a165be72293a10d85a650a0f122b45aa8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a165be72293a10d85a650a0f122b45aa8">&#9670;&#160;</a></span>stopDownload</h2>
 
@@ -480,6 +747,11 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a165be72293a10d85a650a0f122b45aa8_cgraph.svg" width="100%" height="457"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/df5/classUpdateDownloader_a165be72293a10d85a650a0f122b45aa8_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
@@ -488,50 +760,6 @@ Here is the caller graph for this function:</div>
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="adc96af084bfbc9ccb209b359d17b7cba" name="adc96af084bfbc9ccb209b359d17b7cba"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adc96af084bfbc9ccb209b359d17b7cba">&#9670;&#160;</a></span>cancelRequested</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool UpdateDownloader::cancelRequested = false</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a61b60aff1844c47fcfedf2789e1dff73" name="a61b60aff1844c47fcfedf2789e1dff73"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a61b60aff1844c47fcfedf2789e1dff73">&#9670;&#160;</a></span>errorReported</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool UpdateDownloader::errorReported = false</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="aea6544915e47459a19e64b475d78ee45" name="aea6544915e47459a19e64b475d78ee45"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aea6544915e47459a19e64b475d78ee45">&#9670;&#160;</a></span>netMan</h2>
 
@@ -586,7 +814,29 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">QNetworkReply* UpdateDownloader::response</td>
+          <td class="memname">QNetworkReply* UpdateDownloader::response = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a708b9ca9d61f05243a2b536aa5c3841d" name="a708b9ca9d61f05243a2b536aa5c3841d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a708b9ca9d61f05243a2b536aa5c3841d">&#9670;&#160;</a></span>state</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#af916ddc1c0e4812259ff5acb11126ebe">State</a> UpdateDownloader::state = <a class="el" href="#af916ddc1c0e4812259ff5acb11126ebeae599161956d626eda4cb0a5ffb85271c">State::Idle</a></td>
         </tr>
       </table>
   </td>

@@ -9,6 +9,7 @@ var classTab =
     [ "getTabMenus", "de/d9c/classTab.html#a6866c81c403157c9370315aaceceac19", null ],
     [ "getTabSupervisor", "de/d9c/classTab.html#a6e99ab1e4780c201f950a3a0ebbc2324", null ],
     [ "getTabText", "de/d9c/classTab.html#a46533c5f44b364e8e5d830ab74006a55", null ],
+    [ "introSurface", "de/d9c/classTab.html#ac8d03b2fae963786daa1f63c76c4d919", null ],
     [ "retranslateUi", "de/d9c/classTab.html#aad2ef2ba7a7d0e35f4d5b2941c0540c0", null ],
     [ "setContentsChanged", "de/d9c/classTab.html#a9b55037f53b045dec786490c4b9b57f2", null ],
     [ "showCardInfoPopup", "de/d9c/classTab.html#ac49d8dc9f05ebcfb09422bf77fd6c827", null ],

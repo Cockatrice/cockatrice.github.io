@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -186,6 +186,18 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aafd3b2c583c773c08d5ec23e4b94ac7e" id="r_aafd3b2c583c773c08d5ec23e4b94ac7e"><td class="memItemLeft"><a class="el" href="../../d0/def/structServer__DatabaseInterface_1_1DeckFileWriteResult.html">DeckFileWriteResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#aafd3b2c583c773c08d5ec23e4b94ac7e">createDeckFile</a> (int folderId, int userId, const <a class="el" href="../../d8/d01/structServer__DatabaseInterface_1_1DeckFileData.html">DeckFileData</a> &amp;data) override</td></tr>
 <tr class="memitem:a34b784f396081079f80af99d36e89f23" id="r_a34b784f396081079f80af99d36e89f23"><td class="memItemLeft"><a class="el" href="../../d0/def/structServer__DatabaseInterface_1_1DeckFileWriteResult.html">DeckFileWriteResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a34b784f396081079f80af99d36e89f23">updateDeckFile</a> (int deckId, int userId, const <a class="el" href="../../d8/d01/structServer__DatabaseInterface_1_1DeckFileData.html">DeckFileData</a> &amp;data, bool updateVisibility) override</td></tr>
 <tr class="memitem:aa749f42e08632bff495194b30300135f" id="r_aa749f42e08632bff495194b30300135f"><td class="memItemLeft"><a class="el" href="../../d2/d12/classServer__DatabaseInterface.html#abe9370b7acd2becc2339b7ec3713579a">DeckStorageResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa749f42e08632bff495194b30300135f">deleteDeckFile</a> (int deckId, int userId) override</td></tr>
+<tr class="memitem:adb5d24faae0e4985b100edac4a833327" id="r_adb5d24faae0e4985b100edac4a833327"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#adb5d24faae0e4985b100edac4a833327">getDeckFileSync</a> (int deckId, int userId, <a class="el" href="../../d5/da8/structServer__DatabaseInterface_1_1DeckListFileRecord.html">DeckListFileRecord</a> &amp;file) override</td></tr>
+<tr class="memdesc:adb5d24faae0e4985b100edac4a833327"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sync fields of one deck file, filling only guid, hash and lastModified.  <br /></td></tr>
+<tr class="memitem:a4161bc553f2ac983a6ae93db8f905ed8" id="r_a4161bc553f2ac983a6ae93db8f905ed8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4161bc553f2ac983a6ae93db8f905ed8">storeDeckVersion</a> (int deckId, const QString &amp;content, const QString &amp;hash, const QString &amp;clientId, int maxVersions) override</td></tr>
+<tr class="memdesc:a4161bc553f2ac983a6ae93db8f905ed8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append a content version for a deck and prune all but the newest <code class="param">maxVersions</code>.  <br /></td></tr>
+<tr class="memitem:a46bb77e1815c1f7543f7656c32a94801" id="r_a46bb77e1815c1f7543f7656c32a94801"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a46bb77e1815c1f7543f7656c32a94801">hasDeckVersion</a> (int deckId, const QString &amp;hash) override</td></tr>
+<tr class="memdesc:a46bb77e1815c1f7543f7656c32a94801"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a deck already has a version row with this content hash.  <br /></td></tr>
+<tr class="memitem:af69c3d0162240a6a36cbc63dc8fcf47f" id="r_af69c3d0162240a6a36cbc63dc8fcf47f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af69c3d0162240a6a36cbc63dc8fcf47f">getDeckSyncChanges</a> (int userId, qint64 sinceSecs, <a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; <a class="el" href="../../dc/d3b/structServer__DatabaseInterface_1_1DeckSyncChangeRecord.html">DeckSyncChangeRecord</a> &gt; &amp;changes) override</td></tr>
+<tr class="memdesc:af69c3d0162240a6a36cbc63dc8fcf47f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills the decks changed at or after <code class="param">sinceSecs</code> for a user.  <br /></td></tr>
+<tr class="memitem:a8ace83847404d8dc201c6f016cbb84d9" id="r_a8ace83847404d8dc201c6f016cbb84d9"><td class="memItemLeft">qint64&#160;</td><td class="memItemRight"><a class="el" href="#a8ace83847404d8dc201c6f016cbb84d9">getServerTime</a> () override</td></tr>
+<tr class="memdesc:a8ace83847404d8dc201c6f016cbb84d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Current database time in seconds since the epoch, or -1 on failure.  <br /></td></tr>
+<tr class="memitem:a56d7c5101568ec069c71913f4f77377f" id="r_a56d7c5101568ec069c71913f4f77377f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a56d7c5101568ec069c71913f4f77377f">getDeckVersions</a> (int deckId, int limit, <a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; <a class="el" href="../../d4/db2/structServer__DatabaseInterface_1_1DeckVersionRecord.html">DeckVersionRecord</a> &gt; &amp;versions) override</td></tr>
+<tr class="memdesc:a56d7c5101568ec069c71913f4f77377f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills a deck's versions, newest first, up to <code class="param">limit</code>.  <br /></td></tr>
 <tr class="memitem:a3433022bcff8e492913ad29f8069423c" id="r_a3433022bcff8e492913ad29f8069423c"><td class="memItemLeft"><a class="el" href="../../d0/d4c/classQMap.html">QMap</a>&lt; QString, <a class="el" href="../../d8/d9e/structServerInfo__User.html">ServerInfo_User</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a3433022bcff8e492913ad29f8069423c">getBuddyList</a> (const QString &amp;name) override</td></tr>
 <tr class="memitem:a1d2b588d7a2f7fab190d569c0597332b" id="r_a1d2b588d7a2f7fab190d569c0597332b"><td class="memItemLeft"><a class="el" href="../../d0/d4c/classQMap.html">QMap</a>&lt; QString, <a class="el" href="../../d8/d9e/structServerInfo__User.html">ServerInfo_User</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1d2b588d7a2f7fab190d569c0597332b">getIgnoreList</a> (const QString &amp;name) override</td></tr>
 <tr class="memitem:a8f8793388a55582a96d7afb240a73144" id="r_a8f8793388a55582a96d7afb240a73144"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8f8793388a55582a96d7afb240a73144">isInBuddyList</a> (const QString &amp;whoseList, const QString &amp;who) override</td></tr>
@@ -227,6 +239,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a066468b1167480e9c027d365168ff71a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Grants a user, resolved by name, access to an existing match's replays.  <br /></td></tr>
 <tr class="memitem:a9e841ddbe35a3e47788a976899dbb028" id="r_a9e841ddbe35a3e47788a976899dbb028"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9e841ddbe35a3e47788a976899dbb028">cleanupExpiredDeckShares</a> () override</td></tr>
 <tr class="memdesc:a9e841ddbe35a3e47788a976899dbb028"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deletes all expired share bundles (cascades to their items).  <br /></td></tr>
+<tr class="memitem:ac5845f52536217fbb20a9eae4c4ce617" id="r_ac5845f52536217fbb20a9eae4c4ce617"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac5845f52536217fbb20a9eae4c4ce617">purgeDeckTombstones</a> (int olderThanDays) override</td></tr>
+<tr class="memdesc:ac5845f52536217fbb20a9eae4c4ce617"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hard-deletes tombstoned decks older than the grace period (cascades to versions).  <br /></td></tr>
 <tr class="memitem:a41faeb94ec316520eced63bcf2d15b6c" id="r_a41faeb94ec316520eced63bcf2d15b6c"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a41faeb94ec316520eced63bcf2d15b6c">getNextGameId</a> () override</td></tr>
 <tr class="memitem:aa99f4ef15d98e42d55fff51f91d45872" id="r_aa99f4ef15d98e42d55fff51f91d45872"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aa99f4ef15d98e42d55fff51f91d45872">getNextReplayId</a> () override</td></tr>
 <tr class="memitem:a98aff5c68f5f10db47fb871564ecf25b" id="r_a98aff5c68f5f10db47fb871564ecf25b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a98aff5c68f5f10db47fb871564ecf25b">getActiveUserCount</a> (QString connectionType=QString()) override</td></tr>
@@ -1883,7 +1897,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_aafd3b2c583c773c08d5ec23e4b94ac7e_cgraph.svg" width="100%" height="412"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_aafd3b2c583c773c08d5ec23e4b94ac7e_cgraph.svg" width="100%" height="421"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -2094,6 +2108,11 @@ Here is the call graph for this function:</div>
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_aa749f42e08632bff495194b30300135f_cgraph.svg" width="100%" height="412"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_aa749f42e08632bff495194b30300135f_icgraph.svg" width="488" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -2578,6 +2597,49 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
+<a id="adb5d24faae0e4985b100edac4a833327" name="adb5d24faae0e4985b100edac4a833327"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb5d24faae0e4985b100edac4a833327">&#9670;&#160;</a></span>getDeckFileSync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Servatrice_DatabaseInterface::getDeckFileSync </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>deckId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>userId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d5/da8/structServer__DatabaseInterface_1_1DeckListFileRecord.html">DeckListFileRecord</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>file</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sync fields of one deck file, filling only guid, hash and lastModified. </p>
+
+<p>Reimplemented from <a class="el" href="../../d2/d12/classServer__DatabaseInterface.html#a78b41f3b4d35666cb610b6c697a080d7">Server_DatabaseInterface</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_adb5d24faae0e4985b100edac4a833327_cgraph.svg" width="100%" height="412"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a391805db9abb5e5f64ef2b49ad48b74f" name="a391805db9abb5e5f64ef2b49ad48b74f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a391805db9abb5e5f64ef2b49ad48b74f">&#9670;&#160;</a></span>getDeckFromDatabase()</h2>
 
@@ -2973,6 +3035,92 @@ Here is the call graph for this function:</div>
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_ae7a15cea138a70f39d58dbcfea69d992_cgraph.svg" width="100%" height="446"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="af69c3d0162240a6a36cbc63dc8fcf47f" name="af69c3d0162240a6a36cbc63dc8fcf47f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af69c3d0162240a6a36cbc63dc8fcf47f">&#9670;&#160;</a></span>getDeckSyncChanges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Servatrice_DatabaseInterface::getDeckSyncChanges </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>userId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">qint64</td>          <td class="paramname"><span class="paramname"><em>sinceSecs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; <a class="el" href="../../dc/d3b/structServer__DatabaseInterface_1_1DeckSyncChangeRecord.html">DeckSyncChangeRecord</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>changes</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fills the decks changed at or after <code class="param">sinceSecs</code> for a user. </p>
+
+<p>Reimplemented from <a class="el" href="../../d2/d12/classServer__DatabaseInterface.html#a33b215b68a029702a44905d43483228a">Server_DatabaseInterface</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_af69c3d0162240a6a36cbc63dc8fcf47f_cgraph.svg" width="100%" height="412"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a56d7c5101568ec069c71913f4f77377f" name="a56d7c5101568ec069c71913f4f77377f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56d7c5101568ec069c71913f4f77377f">&#9670;&#160;</a></span>getDeckVersions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Servatrice_DatabaseInterface::getDeckVersions </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>deckId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>limit</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; <a class="el" href="../../d4/db2/structServer__DatabaseInterface_1_1DeckVersionRecord.html">DeckVersionRecord</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>versions</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fills a deck's versions, newest first, up to <code class="param">limit</code>. </p>
+
+<p>Reimplemented from <a class="el" href="../../d2/d12/classServer__DatabaseInterface.html#a11ebad2875b86fcca0d1fc73e62074a8">Server_DatabaseInterface</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_a56d7c5101568ec069c71913f4f77377f_cgraph.svg" width="100%" height="412"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -4057,6 +4205,40 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
+<a id="a8ace83847404d8dc201c6f016cbb84d9" name="a8ace83847404d8dc201c6f016cbb84d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ace83847404d8dc201c6f016cbb84d9">&#9670;&#160;</a></span>getServerTime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">qint64 Servatrice_DatabaseInterface::getServerTime </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Current database time in seconds since the epoch, or -1 on failure. </p>
+
+<p>Reimplemented from <a class="el" href="../../d2/d12/classServer__DatabaseInterface.html#a24a6fb78391f65cd6ba64b8ddfdfb0e8">Server_DatabaseInterface</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_a8ace83847404d8dc201c6f016cbb84d9_cgraph.svg" width="100%" height="412"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a5b4b633c84029b572bef3bff52be49d0" name="a5b4b633c84029b572bef3bff52be49d0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5b4b633c84029b572bef3bff52be49d0">&#9670;&#160;</a></span>getUsableLegacyBackup()</h2>
 
@@ -4597,6 +4779,44 @@ Here is the call graph for this function:</div>
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_a066468b1167480e9c027d365168ff71a_cgraph.svg" width="100%" height="421"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a46bb77e1815c1f7543f7656c32a94801" name="a46bb77e1815c1f7543f7656c32a94801"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46bb77e1815c1f7543f7656c32a94801">&#9670;&#160;</a></span>hasDeckVersion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Servatrice_DatabaseInterface::hasDeckVersion </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>deckId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>hash</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether a deck already has a version row with this content hash. </p>
+
+<p>Reimplemented from <a class="el" href="../../d2/d12/classServer__DatabaseInterface.html#a7558161d6bbe172e137f33ad83b43d9e">Server_DatabaseInterface</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_a46bb77e1815c1f7543f7656c32a94801_cgraph.svg" width="100%" height="412"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -5157,6 +5377,46 @@ Here is the caller graph for this function:</div>
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_a447d886942669b059ec356b92924c7c8_cgraph.svg" width="444" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ac5845f52536217fbb20a9eae4c4ce617" name="ac5845f52536217fbb20a9eae4c4ce617"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5845f52536217fbb20a9eae4c4ce617">&#9670;&#160;</a></span>purgeDeckTombstones()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Servatrice_DatabaseInterface::purgeDeckTombstones </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>olderThanDays</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Hard-deletes tombstoned decks older than the grace period (cascades to versions). </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">olderThanDays</td><td>Tombstones older than this many days are purged. 0 purges all tombstones. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="../../d2/d12/classServer__DatabaseInterface.html#a408866789f42425f04b02c528ae18061">Server_DatabaseInterface</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_ac5845f52536217fbb20a9eae4c4ce617_cgraph.svg" width="100%" height="446"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -6006,6 +6266,59 @@ Here is the call graph for this function:</div>
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_a2cea8122a6fa7c88874e6368df561a85_cgraph.svg" width="100%" height="536"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a4161bc553f2ac983a6ae93db8f905ed8" name="a4161bc553f2ac983a6ae93db8f905ed8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4161bc553f2ac983a6ae93db8f905ed8">&#9670;&#160;</a></span>storeDeckVersion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Servatrice_DatabaseInterface::storeDeckVersion </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>deckId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>content</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>hash</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>clientId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>maxVersions</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Append a content version for a deck and prune all but the newest <code class="param">maxVersions</code>. </p>
+
+<p>Reimplemented from <a class="el" href="../../d2/d12/classServer__DatabaseInterface.html#ab01f72709dba691edffaf1757dfdb89f">Server_DatabaseInterface</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/d76/classServatrice__DatabaseInterface_a4161bc553f2ac983a6ae93db8f905ed8_cgraph.svg" width="100%" height="412"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

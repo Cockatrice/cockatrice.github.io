@@ -2,6 +2,8 @@ var classSettingsManager =
 [
     [ "SettingsManager", "d1/dea/classSettingsManager.html#a7be922bcff08d4de81a60f4882601f18", null ],
     [ "batchWrite", "d1/dea/classSettingsManager.html#a2bcbaea1f9dc265f69513547518796b1", null ],
+    [ "containsValue", "d1/dea/classSettingsManager.html#a054b7688ed1ddfd49da7f214b4b52d89", null ],
+    [ "containsValue", "d1/dea/classSettingsManager.html#a513c9b12f1fb637d1936af984477d903", null ],
     [ "deleteValue", "d1/dea/classSettingsManager.html#a7ebed5e5fed714d91cde51efc8cfe00a", null ],
     [ "deleteValue", "d1/dea/classSettingsManager.html#a4473ee347016a89326ff40427a95dd86", null ],
     [ "getSettings", "d1/dea/classSettingsManager.html#a6ad3bdad901d347232e4813579a76ca1", null ],

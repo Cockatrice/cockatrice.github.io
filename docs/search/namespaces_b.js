@@ -1,6 +1,7 @@
 var searchData=
 [
-  ['spoilerfile_0',['SpoilerFile',['../d2/db3/namespaceSpoilerFile.html',1,'']]],
-  ['statstally_1',['StatsTally',['../d5/d5f/namespaceStatsTally.html',1,'']]],
-  ['subtypetally_2',['SubtypeTally',['../d9/d99/namespaceSubtypeTally.html',1,'']]]
+  ['rawjson_0',['RawJson',['../d6/d63/namespaceRawJson.html',1,'']]],
+  ['releasenotes_1',['ReleaseNotes',['../d6/d5f/namespaceReleaseNotes.html',1,'']]],
+  ['report_5futils_2',['report_utils',['../d8/d80/namespacereport__utils.html',1,'']]],
+  ['reportcategories_3',['ReportCategories',['../d3/db6/namespaceReportCategories.html',1,'']]]
 ];

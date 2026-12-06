@@ -16,7 +16,7 @@ var searchData=
   ['folder_13',['Check Your Local Picture Folder',['../d9/d7b/fixing_card_pictures.html#check-your-local-picture-folder',1,'']]],
   ['folder_20and_20backups_14',['Settings Folder and Backups',['../d6/d17/settings_folder.html',1,'user_reference']]],
   ['folder_20custom_15',['Custom Pictures Folder (CUSTOM)',['../dc/d4d/custom_card_pictures.html#custom-pictures-folder-custom',1,'']]],
-  ['for_20a_20server_16',['Waiting for a server',['../dir_52baaaedca03977d67375a3431bf5277.html#waiting-for-a-server',1,'']]],
+  ['for_20a_20server_16',['Waiting for a server',['../dir_f0a5c21ac4bfbf816442c5f56f9383f7.html#waiting-for-a-server',1,'']]],
   ['for_20developers_17',['Using Translations (for developers)',['../d1/d5a/contributing.html#using-translations-for-developers',1,'']]],
   ['for_20known_20cards_18',['Querying for known cards',['../da/d66/querying_the_card_database.html#querying-for-known-cards',1,'']]],
   ['for_20maintainers_19',['for maintainers',['../d1/d5a/contributing.html#maintaining-translations-for-maintainers',1,'Maintaining Translations (for maintainers)'],['../d1/d5a/contributing.html#releasing-translations-for-maintainers',1,'Releasing Translations (for maintainers)']]],

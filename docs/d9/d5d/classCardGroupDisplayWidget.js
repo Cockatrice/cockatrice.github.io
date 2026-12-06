@@ -14,7 +14,7 @@ var classCardGroupDisplayWidget =
     [ "onActiveSortCriteriaChanged", "d9/d5d/classCardGroupDisplayWidget.html#a3d1aff146a25dd6c5432167fcfc1b679", null ],
     [ "onCardAddition", "d9/d5d/classCardGroupDisplayWidget.html#a0ff94e3f4d8bbea1ebf44cebc83e74b9", null ],
     [ "onCardRemoval", "d9/d5d/classCardGroupDisplayWidget.html#a850bc0083f761ec2519d4b3e653aa135", null ],
-    [ "onDataChanged", "d9/d5d/classCardGroupDisplayWidget.html#ade0beef5f74c7e170bed549c21ad2a32", null ],
+    [ "onDataChanged", "d9/d5d/classCardGroupDisplayWidget.html#a3b3562db13a63e382c8b4908a53b2c43", null ],
     [ "onSelectionChanged", "d9/d5d/classCardGroupDisplayWidget.html#a5b200f848687a00bee6a047448a07871", null ],
     [ "refreshSelectionForIndex", "d9/d5d/classCardGroupDisplayWidget.html#aebabd43bc8ad3c440b5fe57d90d5c85d", null ],
     [ "removeFromLayout", "d9/d5d/classCardGroupDisplayWidget.html#a86ac114b33007721c76d4efd2e01c2a7", null ],

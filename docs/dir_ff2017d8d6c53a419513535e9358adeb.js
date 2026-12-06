@@ -1,6 +1,8 @@
 var dir_ff2017d8d6c53a419513535e9358adeb =
 [
     [ "tree", "dir_f0cee67dbd606239bf5aae4476bbe603.html", "dir_f0cee67dbd606239bf5aae4476bbe603" ],
+    [ "deck_diff.cpp", "d5/d8b/deck__diff_8cpp.html", "d5/d8b/deck__diff_8cpp" ],
+    [ "deck_diff.h", "dd/d45/deck__diff_8h.html", "dd/d45/deck__diff_8h" ],
     [ "deck_file_format.cpp", "da/d8f/deck__file__format_8cpp.html", null ],
     [ "deck_file_format.h", "d7/d88/deck__file__format_8h.html", "d7/d88/deck__file__format_8h" ],
     [ "deck_list.cpp", "d3/d94/deck__list_8cpp.html", "d3/d94/deck__list_8cpp" ],

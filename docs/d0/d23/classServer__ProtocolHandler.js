@@ -1,6 +1,6 @@
 var classServer__ProtocolHandler =
 [
-    [ "Server_ProtocolHandler", "d0/d23/classServer__ProtocolHandler.html#a936da45c0750aea4fcd946e0dfde26e7", null ],
+    [ "Server_ProtocolHandler", "d0/d23/classServer__ProtocolHandler.html#aaf5a28de69f7b24ea972dc96678a52a1", null ],
     [ "~Server_ProtocolHandler", "d0/d23/classServer__ProtocolHandler.html#afdf746d3a6dc780b57cb4ddcc6084cf5", null ],
     [ "addSaidMessageSize", "d0/d23/classServer__ProtocolHandler.html#a5541bf792cb68b258272300a5b9e5a39", null ],
     [ "clearAuthNonce", "d0/d23/classServer__ProtocolHandler.html#a71122c8f3b9ed2897052518cec2973af", null ],
@@ -24,6 +24,7 @@ var classServer__ProtocolHandler =
     [ "getDatabaseInterface", "d0/d23/classServer__ProtocolHandler.html#af4ab30f4c9faa92ec4b268f35935f6ea", null ],
     [ "getLastCommandTime", "d0/d23/classServer__ProtocolHandler.html#ab92a9aacd903a857285ee43173f37a2b", null ],
     [ "isAuthNonceValid", "d0/d23/classServer__ProtocolHandler.html#aec51d3bab836558d51a0d37570837794", null ],
+    [ "isDeleted", "d0/d23/classServer__ProtocolHandler.html#ac0961824e1ddbc6b4be2ab38403e1f5a", null ],
     [ "logDebugMessage", "d0/d23/classServer__ProtocolHandler.html#a48b9b66b2242d56e8e6be8d443c229d2", null ],
     [ "logsDebugMessages", "d0/d23/classServer__ProtocolHandler.html#adfa87b16827169bd618ef246f78888e3", null ],
     [ "pingClockTimeout", "d0/d23/classServer__ProtocolHandler.html#a9002341e1339924be576c87433a15856", null ],
@@ -52,16 +53,17 @@ var classServer__ProtocolHandler =
     [ "authNonceCreated", "d0/d23/classServer__ProtocolHandler.html#a75b1033d3f77aaae6e39258c4218de87", null ],
     [ "authNonceUser", "d0/d23/classServer__ProtocolHandler.html#a38a7c9e30dbd086700e4670706d66e8c", null ],
     [ "authState", "d0/d23/classServer__ProtocolHandler.html#a94491d61b13f248e7a055948d1fce004", null ],
+    [ "clock", "d0/d23/classServer__ProtocolHandler.html#a5404c269b5028a991742eaadea87645d", null ],
     [ "commandCountOverTime", "d0/d23/classServer__ProtocolHandler.html#a9823d99c2d063bb233fddaf8a5cf9d0c", null ],
     [ "databaseInterface", "d0/d23/classServer__ProtocolHandler.html#a78ef884de7ac9a190919fdc78b0029f7", null ],
     [ "deleted", "d0/d23/classServer__ProtocolHandler.html#ad68a65735ceea5b4a72a042a53136ea6", null ],
     [ "idleClientWarningSent", "d0/d23/classServer__ProtocolHandler.html#ad9a1e328215cb1ecb52c55cd9c3c7be2", null ],
-    [ "lastActionReceived", "d0/d23/classServer__ProtocolHandler.html#a9a3edb62c318ee9f11755b1676fe8a1c", null ],
-    [ "lastDataReceived", "d0/d23/classServer__ProtocolHandler.html#af1c97a99c6ede555cfe45229b3a21249", null ],
+    [ "lastActionMs", "d0/d23/classServer__ProtocolHandler.html#ab8038ab895476d9a5c83a4a629aaf2c7", null ],
+    [ "lastDataMs", "d0/d23/classServer__ProtocolHandler.html#a203c367484cbfe68f9c9af47fef662ce", null ],
     [ "messageCountOverTime", "d0/d23/classServer__ProtocolHandler.html#a3c8b7b9635b8f2de7bd44fad0b27624f", null ],
     [ "messageSizeOverTime", "d0/d23/classServer__ProtocolHandler.html#aef9c9f9a4abb93f8154fbd50fe0c7cb3", null ],
+    [ "ownedClock", "d0/d23/classServer__ProtocolHandler.html#a6e329279ed12fb95e7550213698d5959", null ],
     [ "passwordChangePending", "d0/d23/classServer__ProtocolHandler.html#a2876fef9145e615b2cd8b9f46ff2a302", null ],
     [ "rooms", "d0/d23/classServer__ProtocolHandler.html#a6cee1572707f5c78503ae1bbb301d90f", null ],
-    [ "timeRunning", "d0/d23/classServer__ProtocolHandler.html#aa68678e710c7a867732f2b2851ee80be", null ],
     [ "usingRealPassword", "d0/d23/classServer__ProtocolHandler.html#aa2c7c6f6e31d334feb861e690345ef25", null ]
 ];

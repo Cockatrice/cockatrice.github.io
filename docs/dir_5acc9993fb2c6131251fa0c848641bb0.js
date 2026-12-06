@@ -2,6 +2,8 @@ var dir_5acc9993fb2c6131251fa0c848641bb0 =
 [
     [ "deck_preview_color_identity_filter_widget.cpp", "da/d6b/deck__preview__color__identity__filter__widget_8cpp.html", null ],
     [ "deck_preview_color_identity_filter_widget.h", "dc/de9/deck__preview__color__identity__filter__widget_8h.html", "dc/de9/deck__preview__color__identity__filter__widget_8h" ],
+    [ "deck_preview_deck_box_widget.cpp", "da/d26/deck__preview__deck__box__widget_8cpp.html", null ],
+    [ "deck_preview_deck_box_widget.h", "d1/ded/deck__preview__deck__box__widget_8h.html", "d1/ded/deck__preview__deck__box__widget_8h" ],
     [ "deck_preview_deck_tags_display_widget.cpp", "d6/d12/deck__preview__deck__tags__display__widget_8cpp.html", "d6/d12/deck__preview__deck__tags__display__widget_8cpp" ],
     [ "deck_preview_deck_tags_display_widget.h", "d4/d85/deck__preview__deck__tags__display__widget_8h.html", "d4/d85/deck__preview__deck__tags__display__widget_8h" ],
     [ "deck_preview_tag_addition_widget.cpp", "de/dea/deck__preview__tag__addition__widget_8cpp.html", null ],

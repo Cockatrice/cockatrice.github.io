@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -128,8 +128,34 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a7c7de7b83d66acb870dcf4458b9863b5" id="r_a7c7de7b83d66acb870dcf4458b9863b5"><td class="memItemLeft"><a class="el" href="../../d2/d12/classServer__DatabaseInterface.html#abe9370b7acd2becc2339b7ec3713579a">DeckStorageResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7c7de7b83d66acb870dcf4458b9863b5">result</a> = <a class="el" href="../../d2/d12/classServer__DatabaseInterface.html#abe9370b7acd2becc2339b7ec3713579aad7c8c85bf79bbe1b7188497c32c3b0ca">DeckStorageResult::Failed</a></td></tr>
 <tr class="memitem:a59b7208a22043109372ce8bd01e291aa" id="r_a59b7208a22043109372ce8bd01e291aa"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a59b7208a22043109372ce8bd01e291aa">deckId</a> = 0</td></tr>
 <tr class="memitem:a3967e94142f340b948784fbe9bcdd8d7" id="r_a3967e94142f340b948784fbe9bcdd8d7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3967e94142f340b948784fbe9bcdd8d7">isPublic</a> = false</td></tr>
+<tr class="memitem:aae6e5e3dd7307afff43b847df443de51" id="r_aae6e5e3dd7307afff43b847df443de51"><td class="memItemLeft">qint64&#160;</td><td class="memItemRight"><a class="el" href="#aae6e5e3dd7307afff43b847df443de51">creationTime</a> = 0</td></tr>
+<tr class="memdesc:aae6e5e3dd7307afff43b847df443de51"><td class="mdescLeft">&#160;</td><td class="mdescRight">upload_time as the database stored it, seconds since epoch.  <br /></td></tr>
+<tr class="memitem:af18241a7bf7eab8fc52c1ee7c7d20c6b" id="r_af18241a7bf7eab8fc52c1ee7c7d20c6b"><td class="memItemLeft">qint64&#160;</td><td class="memItemRight"><a class="el" href="#af18241a7bf7eab8fc52c1ee7c7d20c6b">lastModified</a> = 0</td></tr>
+<tr class="memdesc:af18241a7bf7eab8fc52c1ee7c7d20c6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">last_modified as the database stored it, seconds since epoch.  <br /></td></tr>
+<tr class="memitem:ab01152da57c9095fa1c258f052d3daca" id="r_ab01152da57c9095fa1c258f052d3daca"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#ab01152da57c9095fa1c258f052d3daca">guid</a></td></tr>
+<tr class="memdesc:ab01152da57c9095fa1c258f052d3daca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Identity after the write. An update keeps a stored guid.  <br /></td></tr>
+<tr class="memitem:a6bdbc2b99ed36d0503b539ed6cfc4a14" id="r_a6bdbc2b99ed36d0503b539ed6cfc4a14"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a6bdbc2b99ed36d0503b539ed6cfc4a14">hash</a></td></tr>
+<tr class="memdesc:a6bdbc2b99ed36d0503b539ed6cfc4a14"><td class="mdescLeft">&#160;</td><td class="mdescRight">Content hash after the write.  <br /></td></tr>
+<tr class="memitem:a3032b19e8e78ba26eb5a6211b3f0fea5" id="r_a3032b19e8e78ba26eb5a6211b3f0fea5"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a3032b19e8e78ba26eb5a6211b3f0fea5">oldHash</a></td></tr>
+<tr class="memdesc:a3032b19e8e78ba26eb5a6211b3f0fea5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Content hash before an update, empty on create.  <br /></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="aae6e5e3dd7307afff43b847df443de51" name="aae6e5e3dd7307afff43b847df443de51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae6e5e3dd7307afff43b847df443de51">&#9670;&#160;</a></span>creationTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">qint64 Server_DatabaseInterface::DeckFileWriteResult::creationTime = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>upload_time as the database stored it, seconds since epoch. </p>
+
+</div>
+</div>
 <a id="a59b7208a22043109372ce8bd01e291aa" name="a59b7208a22043109372ce8bd01e291aa"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a59b7208a22043109372ce8bd01e291aa">&#9670;&#160;</a></span>deckId</h2>
 
@@ -144,6 +170,38 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="ab01152da57c9095fa1c258f052d3daca" name="ab01152da57c9095fa1c258f052d3daca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab01152da57c9095fa1c258f052d3daca">&#9670;&#160;</a></span>guid</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString Server_DatabaseInterface::DeckFileWriteResult::guid</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Identity after the write. An update keeps a stored guid. </p>
+
+</div>
+</div>
+<a id="a6bdbc2b99ed36d0503b539ed6cfc4a14" name="a6bdbc2b99ed36d0503b539ed6cfc4a14"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bdbc2b99ed36d0503b539ed6cfc4a14">&#9670;&#160;</a></span>hash</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString Server_DatabaseInterface::DeckFileWriteResult::hash</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Content hash after the write. </p>
+
+</div>
+</div>
 <a id="a3967e94142f340b948784fbe9bcdd8d7" name="a3967e94142f340b948784fbe9bcdd8d7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3967e94142f340b948784fbe9bcdd8d7">&#9670;&#160;</a></span>isPublic</h2>
 
@@ -155,6 +213,38 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="af18241a7bf7eab8fc52c1ee7c7d20c6b" name="af18241a7bf7eab8fc52c1ee7c7d20c6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af18241a7bf7eab8fc52c1ee7c7d20c6b">&#9670;&#160;</a></span>lastModified</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">qint64 Server_DatabaseInterface::DeckFileWriteResult::lastModified = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>last_modified as the database stored it, seconds since epoch. </p>
+
+</div>
+</div>
+<a id="a3032b19e8e78ba26eb5a6211b3f0fea5" name="a3032b19e8e78ba26eb5a6211b3f0fea5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3032b19e8e78ba26eb5a6211b3f0fea5">&#9670;&#160;</a></span>oldHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString Server_DatabaseInterface::DeckFileWriteResult::oldHash</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Content hash before an update, empty on create. </p>
 
 </div>
 </div>

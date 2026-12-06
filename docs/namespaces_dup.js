@@ -116,6 +116,11 @@ var namespaces_dup =
       [ "mouseEvent", "d7/dab/namespacectkTest.html#a62ac170327285b2d69a3243ca2a47126", null ],
       [ "mouseMove", "d7/dab/namespacectkTest.html#a9d99a9e604bdc7406208725556a1bed8", null ]
     ] ],
+    [ "DeckDiff", "df/db7/namespaceDeckDiff.html", [
+      [ "canAutoMerge", "df/db7/namespaceDeckDiff.html#ad2cc5ec4fe23859838a17adb608c8a29", null ],
+      [ "diff", "df/db7/namespaceDeckDiff.html#a74906234c96273050af553adccf1c7b7", null ],
+      [ "merge", "df/db7/namespaceDeckDiff.html#abef3d5dbd927cca5731c1de89a8d2f64", null ]
+    ] ],
     [ "DeckFileFormat", "d4/d60/namespaceDeckFileFormat.html", [
       [ "Format", "d4/d60/namespaceDeckFileFormat.html#a9f8b5ee49b01ccbec9e4cf1b448ab945", [
         [ "PlainText", "d4/d60/namespaceDeckFileFormat.html#a9f8b5ee49b01ccbec9e4cf1b448ab945a13d9fc7e92cd6d8d9e62035b3b864fa6", null ],
@@ -157,6 +162,10 @@ var namespaces_dup =
     ] ],
     [ "DeckRoles", "d5/d55/namespaceDeckRoles.html", null ],
     [ "DeckShareUtils", "de/d57/namespaceDeckShareUtils.html", "de/d57/namespaceDeckShareUtils" ],
+    [ "FeatureIntroIds", "db/d69/namespaceFeatureIntroIds.html", [
+      [ "DeckBoxStyle", "db/d69/namespaceFeatureIntroIds.html#aca0e47ff6df1c1fe54b18a99602223cc", null ],
+      [ "HoverCardPanel", "db/d69/namespaceFeatureIntroIds.html#ab9a16438b6f2dd96f4283be2b5746a5b", null ]
+    ] ],
     [ "google", "df/d40/namespacegoogle.html", "df/d40/namespacegoogle" ],
     [ "HomeTabButtonColor", "d4/dc8/namespaceHomeTabButtonColor.html", "d4/dc8/namespaceHomeTabButtonColor" ],
     [ "Mtg", "db/d09/namespaceMtg.html", [

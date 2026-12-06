@@ -39,7 +39,7 @@ var searchData=
   ['playerdialogs_36',['PlayerDialogs',['../df/da8/classPlayerDialogs.html',1,'']]],
   ['playereventhandler_37',['PlayerEventHandler',['../de/d38/classPlayerEventHandler.html',1,'']]],
   ['playergraphicsitem_38',['PlayerGraphicsItem',['../d3/de4/classPlayerGraphicsItem.html',1,'']]],
-  ['playerinfo_39',['PlayerInfo',['../df/df7/classPlayerInfo.html',1,'']]],
+  ['playerinfo_39',['PlayerInfo',['../d3/d50/structPlayerInfo.html',1,'']]],
   ['playerlistitemdelegate_40',['PlayerListItemDelegate',['../d3/d79/classPlayerListItemDelegate.html',1,'']]],
   ['playerlisttwi_41',['PlayerListTWI',['../d5/d06/classPlayerListTWI.html',1,'']]],
   ['playerlistwidget_42',['PlayerListWidget',['../df/d02/classPlayerListWidget.html',1,'']]],

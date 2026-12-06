@@ -45,7 +45,7 @@ var classTabArchidekt =
     [ "edhBracketCombo", "db/d5d/classTabArchidekt.html#a91ac02a126986d9e75064779fa0e49dc", null ],
     [ "filterByLabel", "db/d5d/classTabArchidekt.html#ac76602408862402bdf69e63821c95548", null ],
     [ "formatButton", "db/d5d/classTabArchidekt.html#ace2db59779be94dc3f4faa9987bdc958", null ],
-    [ "formatChecks", "db/d5d/classTabArchidekt.html#a20c00ea70fe3296226136600ee5254c2", null ],
+    [ "formatChecks", "db/d5d/classTabArchidekt.html#a4471993b64908e9dd618d0043e3f72f0", null ],
     [ "isListMode", "db/d5d/classTabArchidekt.html#ac24ea9d77444e10f16de544921fd6b2e", null ],
     [ "isLoadingMore", "db/d5d/classTabArchidekt.html#a937264fe8620830ff73097acb802bd00", null ],
     [ "listingsWidget", "db/d5d/classTabArchidekt.html#ae5e2a02fb456e5962ad35aa85e87b8d9", null ],

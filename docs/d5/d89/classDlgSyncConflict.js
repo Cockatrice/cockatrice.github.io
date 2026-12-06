@@ -1,0 +1,25 @@
+var classDlgSyncConflict =
+[
+    [ "DlgSyncConflict", "d5/d89/classDlgSyncConflict.html#a3f9a9711a7a63904349734d9855b1bd5", null ],
+    [ "resolution", "d5/d89/classDlgSyncConflict.html#a33fd7ed511dfa7b92817609e418807a3", null ],
+    [ "retranslateUi", "d5/d89/classDlgSyncConflict.html#ad9b3262cd3810ce3d7c122fa5a187dd8", null ],
+    [ "selectedAction", "d5/d89/classDlgSyncConflict.html#a65d8f5b124da1bd19c7677a59ef7c9e5", null ],
+    [ "updateRememberBoxes", "d5/d89/classDlgSyncConflict.html#aaf784a15ca994f2876408103ff01824f", null ],
+    [ "changesList", "d5/d89/classDlgSyncConflict.html#aaa06a99f199be2eee9bd5f58b7506b2a", null ],
+    [ "conflict", "d5/d89/classDlgSyncConflict.html#ae07633f9fdbdba0c390b63cde93de6ee", null ],
+    [ "decksParsed", "d5/d89/classDlgSyncConflict.html#ab8c2f468c4b827c28cfd199d3bbcf83f", null ],
+    [ "detailLabel", "d5/d89/classDlgSyncConflict.html#afc48a7ea03206309834a89cf3ace9310", null ],
+    [ "keepBothRadio", "d5/d89/classDlgSyncConflict.html#a42d7e510c9243dd0e52120d614c69788", null ],
+    [ "keepMineRadio", "d5/d89/classDlgSyncConflict.html#a95f64eaa2d7627cc90c7c65e487aafdd", null ],
+    [ "keepServerRadio", "d5/d89/classDlgSyncConflict.html#a3c86a5ae3914a7b8bfd4b83ea4cab577", null ],
+    [ "localIsNewer", "d5/d89/classDlgSyncConflict.html#ab893a892620e8ddd057c0bd9c988f5b0", null ],
+    [ "mergeable", "d5/d89/classDlgSyncConflict.html#a0cd4538c45895d2cc61687eb4f6a1292", null ],
+    [ "mergedMainCount", "d5/d89/classDlgSyncConflict.html#a94e7a960f9b42569485d52a63f4a23fb", null ],
+    [ "mergedSideCount", "d5/d89/classDlgSyncConflict.html#af3fb81f0e340e6375180df8fbfc856e8", null ],
+    [ "mergeRadio", "d5/d89/classDlgSyncConflict.html#a0405f16ce96c44bd8cbd928fa9b0b1e8", null ],
+    [ "mergeSummaryLabel", "d5/d89/classDlgSyncConflict.html#ae08a956afcb85486aaebb3c96d2a386b", null ],
+    [ "rememberAlwaysBox", "d5/d89/classDlgSyncConflict.html#a53d4bc8145c2778dbc146a61c8ff5975", null ],
+    [ "rememberSessionBox", "d5/d89/classDlgSyncConflict.html#aadcfff33aee95fb08777d20804e0a2ae", null ],
+    [ "shownChanges", "d5/d89/classDlgSyncConflict.html#a2782a8c26a13f910bd466b69cbd13803", null ],
+    [ "titleLabel", "d5/d89/classDlgSyncConflict.html#ac4268fddcbb6e59aca583f2273888d8c", null ]
+];

@@ -3,7 +3,7 @@ var searchData=
   ['icon_0',['Icon',['../d0/d1a/namespaceAppColor.html#a9f948c49b7279a43a6afadaa1748ce90a035ab66d7e507448b2713ace7caff8bf',1,'AppColor']]],
   ['iconsoft_1',['IconSoft',['../d0/d1a/namespaceAppColor.html#a9f948c49b7279a43a6afadaa1748ce90a7a4653c36eca39a0cdcb929a3f62dbb4',1,'AppColor']]],
   ['iconstrong_2',['IconStrong',['../d0/d1a/namespaceAppColor.html#a9f948c49b7279a43a6afadaa1748ce90a528af583affbc7704f3d7937d4d4cca0',1,'AppColor']]],
-  ['idle_3',['Idle',['../d6/d1a/classMainWindow.html#ae5db1bec047d610fafedcb344cc7c363ae599161956d626eda4cb0a5ffb85271c',1,'MainWindow']]],
+  ['idle_3',['Idle',['../db/df5/classUpdateDownloader.html#af916ddc1c0e4812259ff5acb11126ebeae599161956d626eda4cb0a5ffb85271c',1,'UpdateDownloader::Idle'],['../d1/dd7/classTabDeckStorage.html#a5ba5b44610155227ab071ca5a9e65a95ae599161956d626eda4cb0a5ffb85271c',1,'TabDeckStorage::Idle'],['../d6/d1a/classMainWindow.html#ae5db1bec047d610fafedcb344cc7c363ae599161956d626eda4cb0a5ffb85271c',1,'MainWindow::Idle']]],
   ['idlewarning_4',['IDLEWARNING',['../d7/d65/structEvent__NotifyUser.html#a4198152c62b773deabb48f5075cad7eea0e8de1ed07af7654ed2fc13d65652362',1,'Event_NotifyUser']]],
   ['ignore_5',['Ignore',['../da/d3b/classUserListWidget.html#a3b2e7175927009772d371d7d1ddeafb7afd038fc7f319e48f3115d92bf5bdbef9',1,'UserListWidget']]],
   ['ignorelist_6',['IgnoreList',['../da/d3b/classUserListWidget.html#abf013e42f0196e76737d014e9403552caf5438377df3181e41a8711ef536417a3',1,'UserListWidget']]],

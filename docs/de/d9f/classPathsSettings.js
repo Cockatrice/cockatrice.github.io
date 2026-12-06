@@ -3,6 +3,7 @@ var classPathsSettings =
     [ "PathsSettings", "de/d9f/classPathsSettings.html#a67caf1c25e717c3dc839cab290d5bec7", null ],
     [ "PathsSettings", "de/d9f/classPathsSettings.html#a0ea478054a258ca709e2ed88bdcfbd4d", null ],
     [ "cardDatabasePathChanged", "de/d9f/classPathsSettings.html#ad3201376db11e25ef65a98f1785f20b5", null ],
+    [ "deckPathChanged", "de/d9f/classPathsSettings.html#ae073dfdcd7dac1e24fc133c1721dc770", null ],
     [ "getAppDirWarningAcknowledged", "de/d9f/classPathsSettings.html#a31d249c9a1df4ecc6a6294bb651330bc", null ],
     [ "getCardDatabasePath", "de/d9f/classPathsSettings.html#aacdf9e3d531ceef3aaa3bfb481ba2e10", null ],
     [ "getCustomCardDatabasePath", "de/d9f/classPathsSettings.html#ab69b02115d50f13a01a729324c9567cb", null ],

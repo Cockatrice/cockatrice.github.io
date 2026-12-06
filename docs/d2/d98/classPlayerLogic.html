@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -164,7 +164,7 @@ Signals</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aeaf87377c603de9acbf92fae8f1d7d1d" id="r_aeaf87377c603de9acbf92fae8f1d7d1d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aeaf87377c603de9acbf92fae8f1d7d1d">PlayerLogic</a> (const <a class="el" href="../../d8/d9e/structServerInfo__User.html">ServerInfo_User</a> &amp;info, int _id, bool _local, bool _judge, <a class="el" href="../../d3/d44/classAbstractGame.html">AbstractGame</a> *_parent, <a class="el" href="../../d5/d60/classIInterfaceSettingsProvider.html">IInterfaceSettingsProvider</a> *interfaceSettings=nullptr, <a class="el" href="../../db/df2/classICardPreferenceProvider.html">ICardPreferenceProvider</a> *cardPreferences=nullptr)</td></tr>
+<tr class="memitem:af925a2366355a2deefcfaba45b7b5f6f" id="r_af925a2366355a2deefcfaba45b7b5f6f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af925a2366355a2deefcfaba45b7b5f6f">PlayerLogic</a> (const <a class="el" href="../../d8/d9e/structServerInfo__User.html">ServerInfo_User</a> &amp;info, int _id, bool _isLocal, <a class="el" href="../../d3/d44/classAbstractGame.html">AbstractGame</a> *_parent, <a class="el" href="../../d5/d60/classIInterfaceSettingsProvider.html">IInterfaceSettingsProvider</a> *interfaceSettings=nullptr, <a class="el" href="../../db/df2/classICardPreferenceProvider.html">ICardPreferenceProvider</a> *cardPreferences=nullptr)</td></tr>
 <tr class="memitem:a9aab17d8a17e4ba1aa8b315559c5b307" id="r_a9aab17d8a17e4ba1aa8b315559c5b307"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9aab17d8a17e4ba1aa8b315559c5b307">~PlayerLogic</a> () override</td></tr>
 <tr class="memitem:a300b2337fd24470b585be65a1f7c3c8e" id="r_a300b2337fd24470b585be65a1f7c3c8e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a300b2337fd24470b585be65a1f7c3c8e">initializeZones</a> ()</td></tr>
 <tr class="memitem:ad8cb25aac8e739332a4c1e073bc0e19d" id="r_ad8cb25aac8e739332a4c1e073bc0e19d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad8cb25aac8e739332a4c1e073bc0e19d">updateZones</a> ()</td></tr>
@@ -178,7 +178,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a06d42b8e1dfe5f4628ba31ddcfd351e1" id="r_a06d42b8e1dfe5f4628ba31ddcfd351e1"><td class="memItemLeft"><a class="el" href="../../d3/d44/classAbstractGame.html">AbstractGame</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a06d42b8e1dfe5f4628ba31ddcfd351e1">getGame</a> () const</td></tr>
 <tr class="memitem:ad54a92be278e8a23267cc1db3606ea5e" id="r_ad54a92be278e8a23267cc1db3606ea5e"><td class="memItemLeft"><a class="el" href="../../d2/d23/classPlayerActions.html">PlayerActions</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ad54a92be278e8a23267cc1db3606ea5e">getPlayerActions</a> () const</td></tr>
 <tr class="memitem:a072265a7f2264cb1352140122b2ce3c0" id="r_a072265a7f2264cb1352140122b2ce3c0"><td class="memItemLeft"><a class="el" href="../../de/d38/classPlayerEventHandler.html">PlayerEventHandler</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a072265a7f2264cb1352140122b2ce3c0">getPlayerEventHandler</a> () const</td></tr>
-<tr class="memitem:a1172909716e457a2c229947dc09abe4a" id="r_a1172909716e457a2c229947dc09abe4a"><td class="memItemLeft"><a class="el" href="../../df/df7/classPlayerInfo.html">PlayerInfo</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1172909716e457a2c229947dc09abe4a">getPlayerInfo</a> () const</td></tr>
+<tr class="memitem:aa9a01a7bb5386b53907f86a797e7ef86" id="r_aa9a01a7bb5386b53907f86a797e7ef86"><td class="memItemLeft"><a class="el" href="../../d3/d50/structPlayerInfo.html">PlayerInfo</a> const &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aa9a01a7bb5386b53907f86a797e7ef86">getPlayerInfo</a> () const</td></tr>
+<tr class="memitem:a45b27802f78255e22ef0269bc94b1235" id="r_a45b27802f78255e22ef0269bc94b1235"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a45b27802f78255e22ef0269bc94b1235">setLocal</a> (bool local)</td></tr>
+<tr class="memitem:ad049d8cf4627bb1dec69a1f8fc974595" id="r_ad049d8cf4627bb1dec69a1f8fc974595"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad049d8cf4627bb1dec69a1f8fc974595">isControllable</a> () const</td></tr>
+<tr class="memdesc:ad049d8cf4627bb1dec69a1f8fc974595"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether the local user has permission to perform actions with the player.  <br /></td></tr>
+<tr class="memitem:acdc7859948f6dbe08c535a6911a861fa" id="r_acdc7859948f6dbe08c535a6911a861fa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acdc7859948f6dbe08c535a6911a861fa">isControllableAsJudge</a> () const</td></tr>
+<tr class="memdesc:acdc7859948f6dbe08c535a6911a861fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether the local user has permission to perform actions with the player, but only because the local player is a judge.  <br /></td></tr>
 <tr class="memitem:a66e4f2d6676e763c567f8c3ce8d517a4" id="r_a66e4f2d6676e763c567f8c3ce8d517a4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a66e4f2d6676e763c567f8c3ce8d517a4">setDeck</a> (const <a class="el" href="../../da/d68/classDeckList.html">DeckList</a> &amp;_deck)</td></tr>
 <tr class="memitem:a50025532a4e569a156a23875ad23c9a3" id="r_a50025532a4e569a156a23875ad23c9a3"><td class="memItemLeft">const <a class="el" href="../../da/d68/classDeckList.html">DeckList</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a50025532a4e569a156a23875ad23c9a3">getDeck</a> () const</td></tr>
 <tr class="memitem:a5b4cf8f32101cac6b65603d6f86d524b" id="r_a5b4cf8f32101cac6b65603d6f86d524b"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
@@ -212,9 +217,9 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:aa118ec31341a7c84a6ff6437d35a7b88" id="r_aa118ec31341a7c84a6ff6437d35a7b88"><td class="memItemLeft"><a class="el" href="../../d3/d44/classAbstractGame.html">AbstractGame</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aa118ec31341a7c84a6ff6437d35a7b88">game</a></td></tr>
-<tr class="memitem:a1728bc006a80d5417b8bb71ee6878135" id="r_a1728bc006a80d5417b8bb71ee6878135"><td class="memItemLeft"><a class="el" href="../../df/df7/classPlayerInfo.html">PlayerInfo</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a1728bc006a80d5417b8bb71ee6878135">playerInfo</a></td></tr>
 <tr class="memitem:a73179f584f7949ba89633773dd921289" id="r_a73179f584f7949ba89633773dd921289"><td class="memItemLeft"><a class="el" href="../../de/d38/classPlayerEventHandler.html">PlayerEventHandler</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a73179f584f7949ba89633773dd921289">playerEventHandler</a></td></tr>
 <tr class="memitem:aa0e7f4f1cedd9562d3a116f00ab1d3f8" id="r_aa0e7f4f1cedd9562d3a116f00ab1d3f8"><td class="memItemLeft"><a class="el" href="../../d2/d23/classPlayerActions.html">PlayerActions</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aa0e7f4f1cedd9562d3a116f00ab1d3f8">playerActions</a></td></tr>
+<tr class="memitem:a8b755d94fc262e65f3d143f25518421f" id="r_a8b755d94fc262e65f3d143f25518421f"><td class="memItemLeft"><a class="el" href="../../d3/d50/structPlayerInfo.html">PlayerInfo</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8b755d94fc262e65f3d143f25518421f">playerInfo</a></td></tr>
 <tr class="memitem:abeff419a66b5bd0eaecea025a0109490" id="r_abeff419a66b5bd0eaecea025a0109490"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#abeff419a66b5bd0eaecea025a0109490">active</a></td></tr>
 <tr class="memitem:ad13a6565e7eb855748e9a724202f69aa" id="r_ad13a6565e7eb855748e9a724202f69aa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad13a6565e7eb855748e9a724202f69aa">conceded</a></td></tr>
 <tr class="memitem:ac7ceed1fc7f4b1aa87bd5223a9e607ee" id="r_ac7ceed1fc7f4b1aa87bd5223a9e607ee"><td class="memItemLeft"><a class="el" href="../../da/d68/classDeckList.html">DeckList</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac7ceed1fc7f4b1aa87bd5223a9e607ee">deck</a></td></tr>
@@ -228,8 +233,8 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a2cf2458595ecc4635d34beeb12b52b08" id="r_a2cf2458595ecc4635d34beeb12b52b08"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2cf2458595ecc4635d34beeb12b52b08">hasRemotePlaymat</a> = false</td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="aeaf87377c603de9acbf92fae8f1d7d1d" name="aeaf87377c603de9acbf92fae8f1d7d1d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeaf87377c603de9acbf92fae8f1d7d1d">&#9670;&#160;</a></span>PlayerLogic()</h2>
+<a id="af925a2366355a2deefcfaba45b7b5f6f" name="af925a2366355a2deefcfaba45b7b5f6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af925a2366355a2deefcfaba45b7b5f6f">&#9670;&#160;</a></span>PlayerLogic()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -247,12 +252,7 @@ Private Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>_local</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>_judge</em></span>, </td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>_isLocal</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -272,14 +272,9 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_aeaf87377c603de9acbf92fae8f1d7d1d_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
-</div>
-<div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_aeaf87377c603de9acbf92fae8f1d7d1d_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_af925a2366355a2deefcfaba45b7b5f6f_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1262,8 +1257,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a1172909716e457a2c229947dc09abe4a" name="a1172909716e457a2c229947dc09abe4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1172909716e457a2c229947dc09abe4a">&#9670;&#160;</a></span>getPlayerInfo()</h2>
+<a id="aa9a01a7bb5386b53907f86a797e7ef86" name="aa9a01a7bb5386b53907f86a797e7ef86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9a01a7bb5386b53907f86a797e7ef86">&#9670;&#160;</a></span>getPlayerInfo()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1272,7 +1267,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../df/df7/classPlayerInfo.html">PlayerInfo</a> * PlayerLogic::getPlayerInfo </td>
+          <td class="memname"><a class="el" href="../../d3/d50/structPlayerInfo.html">PlayerInfo</a> const  &amp; PlayerLogic::getPlayerInfo </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -1579,6 +1574,66 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="ad049d8cf4627bb1dec69a1f8fc974595" name="ad049d8cf4627bb1dec69a1f8fc974595"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad049d8cf4627bb1dec69a1f8fc974595">&#9670;&#160;</a></span>isControllable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PlayerLogic::isControllable </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns whether the local user has permission to perform actions with the player. </p>
+<dl class="section return"><dt>Returns</dt><dd>True if the player is controllable, false otherwise. </dd></dl>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_ad049d8cf4627bb1dec69a1f8fc974595_cgraph.svg" width="495" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_ad049d8cf4627bb1dec69a1f8fc974595_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="acdc7859948f6dbe08c535a6911a861fa" name="acdc7859948f6dbe08c535a6911a861fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdc7859948f6dbe08c535a6911a861fa">&#9670;&#160;</a></span>isControllableAsJudge()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PlayerLogic::isControllableAsJudge </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns whether the local user has permission to perform actions with the player, but only because the local player is a judge. </p>
+<dl class="section return"><dt>Returns</dt><dd>True if the player is controllable because of judge, false otherwise. </dd></dl>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_acdc7859948f6dbe08c535a6911a861fa_cgraph.svg" width="495" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_acdc7859948f6dbe08c535a6911a861fa_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="ad013cde90b250f212649d079f6baef12" name="ad013cde90b250f212649d079f6baef12"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad013cde90b250f212649d079f6baef12">&#9670;&#160;</a></span>newCardAdded</h2>
 
@@ -1643,7 +1698,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_a0c84d6c806c95693aedc526497a1ea99_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_a0c84d6c806c95693aedc526497a1ea99_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -1868,7 +1923,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_a3dfa23d3b73d398440a01aa6c7deb7c4_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_a3dfa23d3b73d398440a01aa6c7deb7c4_cgraph.svg" width="452" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -1917,7 +1972,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_ac9ad44b754f076dbe1b8cd92952da8a8_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_ac9ad44b754f076dbe1b8cd92952da8a8_cgraph.svg" width="424" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -2094,6 +2149,34 @@ Here is the caller graph for this function:</div>
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_a989329badf896471fd5afa7083d247fd_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a45b27802f78255e22ef0269bc94b1235" name="a45b27802f78255e22ef0269bc94b1235"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45b27802f78255e22ef0269bc94b1235">&#9670;&#160;</a></span>setLocal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlayerLogic::setLocal </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>local</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Sets whether the player is a local player. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">local</td><td>The new value to set </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/d98/classPlayerLogic_a45b27802f78255e22ef0269bc94b1235_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -2430,8 +2513,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a1728bc006a80d5417b8bb71ee6878135" name="a1728bc006a80d5417b8bb71ee6878135"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1728bc006a80d5417b8bb71ee6878135">&#9670;&#160;</a></span>playerInfo</h2>
+<a id="a8b755d94fc262e65f3d143f25518421f" name="a8b755d94fc262e65f3d143f25518421f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b755d94fc262e65f3d143f25518421f">&#9670;&#160;</a></span>playerInfo</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2440,7 +2523,7 @@ Here is the caller graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../df/df7/classPlayerInfo.html">PlayerInfo</a>* PlayerLogic::playerInfo</td>
+          <td class="memname"><a class="el" href="../../d3/d50/structPlayerInfo.html">PlayerInfo</a> PlayerLogic::playerInfo</td>
         </tr>
       </table>
   </td>

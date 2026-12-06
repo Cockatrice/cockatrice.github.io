@@ -13,6 +13,7 @@ var group__Client =
     [ "user_info_connection.h", "d2/df3/user__info__connection_8h.html", null ],
     [ "abstract_client.h", "d5/db3/abstract__client_8h.html", null ],
     [ "latency_tracker.h", "de/d5c/latency__tracker_8h.html", null ],
+    [ "reconnect_policy.h", "d1/d82/reconnect__policy_8h.html", null ],
     [ "local_client.h", "d3/d21/local__client_8h.html", null ],
     [ "remote_client.h", "df/d15/remote__client_8h.html", null ]
 ];

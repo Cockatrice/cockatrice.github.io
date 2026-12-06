@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -152,8 +152,18 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6e99ab1e4780c201f950a3a0ebbc2324 pub_methods_classTab" id="r_a6e99ab1e4780c201f950a3a0ebbc2324"><td class="memItemLeft"><a class="el" href="../../dd/d81/classTabSupervisor.html">TabSupervisor</a> *&#160;</td><td class="memItemRight"><a class="el" href="../../de/d9c/classTab.html#a6e99ab1e4780c201f950a3a0ebbc2324">getTabSupervisor</a> () const</td></tr>
 <tr class="memitem:a03616f6cbec108f2fd1873ab4cb18110 pub_methods_classTab" id="r_a03616f6cbec108f2fd1873ab4cb18110"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="../../de/d9c/classTab.html#a03616f6cbec108f2fd1873ab4cb18110">getContentsChanged</a> () const</td></tr>
 <tr class="memitem:a9b55037f53b045dec786490c4b9b57f2 pub_methods_classTab" id="r_a9b55037f53b045dec786490c4b9b57f2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="../../de/d9c/classTab.html#a9b55037f53b045dec786490c4b9b57f2">setContentsChanged</a> (bool _contentsChanged)</td></tr>
+<tr class="memitem:ac8d03b2fae963786daa1f63c76c4d919 pub_methods_classTab" id="r_ac8d03b2fae963786daa1f63c76c4d919"><td class="memItemLeft">virtual QString&#160;</td><td class="memItemRight"><a class="el" href="../../de/d9c/classTab.html#ac8d03b2fae963786daa1f63c76c4d919">introSurface</a> () const</td></tr>
 <tr class="memitem:abc34e642c5afb7cca0c9e6f84d951976 pub_methods_classTab" id="r_abc34e642c5afb7cca0c9e6f84d951976"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="../../de/d9c/classTab.html#abc34e642c5afb7cca0c9e6f84d951976">closeRequest</a> ()</td></tr>
 <tr class="memitem:a931e429e517e12d33a571a0801b20e26 pub_methods_classTab" id="r_a931e429e517e12d33a571a0801b20e26"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="../../de/d9c/classTab.html#a931e429e517e12d33a571a0801b20e26">tabActivated</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-types" class="groupheader"><a id="pri-types" name="pri-types"></a>
+Private Types</h2></td></tr>
+<tr class="memitem:a5ba5b44610155227ab071ca5a9e65a95" id="r_a5ba5b44610155227ab071ca5a9e65a95"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a5ba5b44610155227ab071ca5a9e65a95">SyncStatusType</a> { <a class="el" href="#a5ba5b44610155227ab071ca5a9e65a95ae599161956d626eda4cb0a5ffb85271c">Idle</a>
+, <a class="el" href="#a5ba5b44610155227ab071ca5a9e65a95a829eadc8e29caab50cc26bc6a451a1f1">Working</a>
+, <a class="el" href="#a5ba5b44610155227ab071ca5a9e65a95a8f3d10eb21bd36347c258679eba9e92b">Finished</a>
+, <a class="el" href="#a5ba5b44610155227ab071ca5a9e65a95ad7c8c85bf79bbe1b7188497c32c3b0ca">Failed</a>
+ }</td></tr>
+<tr class="memitem:a92e0c1b836dca82b6e22ac68817ec497" id="r_a92e0c1b836dca82b6e22ac68817ec497"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a92e0c1b836dca82b6e22ac68817ec497">SyncSummary</a> = <a class="el" href="../../d5/d5b/structDeckSyncManager_1_1SyncSummary.html">DeckSyncManager::SyncSummary</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-slots" class="groupheader"><a id="pri-slots" name="pri-slots"></a>
 Private Slots</h2></td></tr>
@@ -186,9 +196,20 @@ Private Slots</h2></td></tr>
 <tr class="memitem:ac386f00e14169db7c81fb98d54f03f4e" id="r_ac386f00e14169db7c81fb98d54f03f4e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac386f00e14169db7c81fb98d54f03f4e">actDeleteRemoteDeck</a> ()</td></tr>
 <tr class="memitem:a101ec8eac3fdc603762735748659432b" id="r_a101ec8eac3fdc603762735748659432b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a101ec8eac3fdc603762735748659432b">deleteFolderFinished</a> (const <a class="el" href="../../d1/db9/structResponse.html">Response</a> &amp;response, const <a class="el" href="../../d3/d65/structCommandContainer.html">CommandContainer</a> &amp;commandContainer)</td></tr>
 <tr class="memitem:aedb259d731fba29190bcac69e70620d6" id="r_aedb259d731fba29190bcac69e70620d6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aedb259d731fba29190bcac69e70620d6">deleteDeckFinished</a> (const <a class="el" href="../../d1/db9/structResponse.html">Response</a> &amp;response, const <a class="el" href="../../d3/d65/structCommandContainer.html">CommandContainer</a> &amp;commandContainer)</td></tr>
+<tr class="memitem:a1954e52c44a33af3cf8be1740f3d4c52" id="r_a1954e52c44a33af3cf8be1740f3d4c52"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1954e52c44a33af3cf8be1740f3d4c52">actSyncNow</a> ()</td></tr>
+<tr class="memitem:ad031634fdb93872d4d22b6dac57947a4" id="r_ad031634fdb93872d4d22b6dac57947a4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad031634fdb93872d4d22b6dac57947a4">actResetSyncDirection</a> ()</td></tr>
+<tr class="memitem:acb5a744f8f4ec7d725659578e0073b81" id="r_acb5a744f8f4ec7d725659578e0073b81"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acb5a744f8f4ec7d725659578e0073b81">actDeckHistory</a> ()</td></tr>
+<tr class="memitem:af3fddbf6db8bc456487c3ce310669b2f" id="r_af3fddbf6db8bc456487c3ce310669b2f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af3fddbf6db8bc456487c3ce310669b2f">onHistoryRestoreRequested</a> (int deckId, const QString &amp;content)</td></tr>
+<tr class="memitem:aaeb21eb902b2b240421d4b0745d00a19" id="r_aaeb21eb902b2b240421d4b0745d00a19"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaeb21eb902b2b240421d4b0745d00a19">onHistoryRestoreFinished</a> (const <a class="el" href="../../d1/db9/structResponse.html">Response</a> &amp;response, const <a class="el" href="../../d3/d65/structCommandContainer.html">CommandContainer</a> &amp;commandContainer)</td></tr>
+<tr class="memitem:af267f65ebab6e2f1ba2e8da8a319873d" id="r_af267f65ebab6e2f1ba2e8da8a319873d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af267f65ebab6e2f1ba2e8da8a319873d">onFirstSyncDetected</a> (int localCount, int serverCount)</td></tr>
+<tr class="memitem:abe07e8a79c847c2bab4910b9950be9a5" id="r_abe07e8a79c847c2bab4910b9950be9a5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abe07e8a79c847c2bab4910b9950be9a5">onConflictRequest</a> (const <a class="el" href="../../dd/d37/structDeckSyncConflict.html">DeckSyncConflict</a> &amp;conflict)</td></tr>
+<tr class="memitem:a642c69ec3fcee3ed9cfb758a23bd7b94" id="r_a642c69ec3fcee3ed9cfb758a23bd7b94"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a642c69ec3fcee3ed9cfb758a23bd7b94">onSyncStatusMessage</a> (const QString &amp;message)</td></tr>
+<tr class="memitem:af41b6f10c30496cf42a2b01ab3f9c201" id="r_af41b6f10c30496cf42a2b01ab3f9c201"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af41b6f10c30496cf42a2b01ab3f9c201">onSyncStarted</a> ()</td></tr>
+<tr class="memitem:aae1d7dc281fb9b7463d6d762ca04510e" id="r_aae1d7dc281fb9b7463d6d762ca04510e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aae1d7dc281fb9b7463d6d762ca04510e">onSyncFinished</a> (const <a class="el" href="#a92e0c1b836dca82b6e22ac68817ec497">SyncSummary</a> &amp;summary, const QString &amp;error)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
+<tr class="memitem:ac647baeeebe943ff28a6d92d4a4dfc9b" id="r_ac647baeeebe943ff28a6d92d4a4dfc9b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac647baeeebe943ff28a6d92d4a4dfc9b">renderSyncStatus</a> ()</td></tr>
 <tr class="memitem:a23a0235e9e0b223f4ff3f5ac2dcce7af" id="r_a23a0235e9e0b223f4ff3f5ac2dcce7af"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a23a0235e9e0b223f4ff3f5ac2dcce7af">getTargetPath</a> () const</td></tr>
 <tr class="memitem:aac6e71347237e1eb6e923f5bd107b715" id="r_aac6e71347237e1eb6e923f5bd107b715"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aac6e71347237e1eb6e923f5bd107b715">setRemoteEnabled</a> (bool enabled)</td></tr>
 <tr class="memitem:af8ea43d5b0035043f4c6d52ce1dc4041" id="r_af8ea43d5b0035043f4c6d52ce1dc4041"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af8ea43d5b0035043f4c6d52ce1dc4041">showShareNotice</a> (const QString &amp;message, bool warning=false)</td></tr>
@@ -223,6 +244,16 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a44dcda761803fb5659c3924506639e91" id="r_a44dcda761803fb5659c3924506639e91"><td class="memItemLeft">QAction *&#160;</td><td class="memItemRight"><a class="el" href="#a44dcda761803fb5659c3924506639e91">aPublishDeck</a></td></tr>
 <tr class="memitem:a203b72c6040175f582b0b1fffe12d9a7" id="r_a203b72c6040175f582b0b1fffe12d9a7"><td class="memItemLeft">QAction *&#160;</td><td class="memItemRight"><a class="el" href="#a203b72c6040175f582b0b1fffe12d9a7">aNewFolder</a></td></tr>
 <tr class="memitem:a07104eb46b740af12f71a0eb8e8e9220" id="r_a07104eb46b740af12f71a0eb8e8e9220"><td class="memItemLeft">QAction *&#160;</td><td class="memItemRight"><a class="el" href="#a07104eb46b740af12f71a0eb8e8e9220">aDeleteRemoteDeck</a></td></tr>
+<tr class="memitem:a2f50ac614321600e880b8e859d09bb65" id="r_a2f50ac614321600e880b8e859d09bb65"><td class="memItemLeft">QAction *&#160;</td><td class="memItemRight"><a class="el" href="#a2f50ac614321600e880b8e859d09bb65">aSyncNow</a></td></tr>
+<tr class="memitem:a17bcf489f0571e4647f72ff82695dc33" id="r_a17bcf489f0571e4647f72ff82695dc33"><td class="memItemLeft">QAction *&#160;</td><td class="memItemRight"><a class="el" href="#a17bcf489f0571e4647f72ff82695dc33">aSyncReset</a></td></tr>
+<tr class="memitem:a4425479a7b9bfaa123b3b0fbaedc66a9" id="r_a4425479a7b9bfaa123b3b0fbaedc66a9"><td class="memItemLeft">QAction *&#160;</td><td class="memItemRight"><a class="el" href="#a4425479a7b9bfaa123b3b0fbaedc66a9">aDeckHistory</a></td></tr>
+<tr class="memitem:a580aa5735b2c416e3417cf861f356f1e" id="r_a580aa5735b2c416e3417cf861f356f1e"><td class="memItemLeft">QLabel *&#160;</td><td class="memItemRight"><a class="el" href="#a580aa5735b2c416e3417cf861f356f1e">syncStatusLabel</a></td></tr>
+<tr class="memitem:af72944688e61b9e173cf2a83918ca164" id="r_af72944688e61b9e173cf2a83918ca164"><td class="memItemLeft"><a class="el" href="../../dd/d8d/classDeckSyncManager.html">DeckSyncManager</a> *&#160;</td><td class="memItemRight"><a class="el" href="#af72944688e61b9e173cf2a83918ca164">syncManager</a></td></tr>
+<tr class="memitem:a815a5d48224a8375cf72c0eef99c235a" id="r_a815a5d48224a8375cf72c0eef99c235a"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a815a5d48224a8375cf72c0eef99c235a">syncUsername</a></td></tr>
+<tr class="memitem:a1c29e5b03f511ca6535141905e298854" id="r_a1c29e5b03f511ca6535141905e298854"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1c29e5b03f511ca6535141905e298854">remoteEnabled</a> = false</td></tr>
+<tr class="memitem:ac150f074e31aef573a5393de5eff5cc7" id="r_ac150f074e31aef573a5393de5eff5cc7"><td class="memItemLeft"><a class="el" href="#a5ba5b44610155227ab071ca5a9e65a95">SyncStatusType</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac150f074e31aef573a5393de5eff5cc7">syncStatusType</a> = <a class="el" href="#a5ba5b44610155227ab071ca5a9e65a95ae599161956d626eda4cb0a5ffb85271c">SyncStatusType::Idle</a></td></tr>
+<tr class="memitem:abc617d3c023370204e1af944177f140e" id="r_abc617d3c023370204e1af944177f140e"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#abc617d3c023370204e1af944177f140e">syncStatusDetail</a></td></tr>
+<tr class="memitem:a7aa7b0ffd4295f347bb99ff9bed72c8d" id="r_a7aa7b0ffd4295f347bb99ff9bed72c8d"><td class="memItemLeft"><a class="el" href="#a92e0c1b836dca82b6e22ac68817ec497">SyncSummary</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7aa7b0ffd4295f347bb99ff9bed72c8d">lastSyncSummary</a></td></tr>
 <tr class="memitem:ac690a59c323ba4b20125224ce72ba4e5" id="r_ac690a59c323ba4b20125224ce72ba4e5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac690a59c323ba4b20125224ce72ba4e5">visibilityRefreshStarted</a> = false</td></tr>
 <tr class="memitem:ad64c4f9cd60fddf310748c859fb8d70c" id="r_ad64c4f9cd60fddf310748c859fb8d70c"><td class="memItemLeft">QTimer *&#160;</td><td class="memItemRight"><a class="el" href="#ad64c4f9cd60fddf310748c859fb8d70c">visibilityRefreshTimer</a></td></tr>
 <tr class="memitem:a6ffa7fa4bfe5dd1d99f3f96b87920d5d" id="r_a6ffa7fa4bfe5dd1d99f3f96b87920d5d"><td class="memItemLeft">QStringList&#160;</td><td class="memItemRight"><a class="el" href="#a6ffa7fa4bfe5dd1d99f3f96b87920d5d">visibilityFailures</a></td></tr>
@@ -237,6 +268,58 @@ Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pro_attribs_classTab"><td colspan="2">Protected Attributes inherited from <a class="el" href="../../de/d9c/classTab.html">Tab</a></td></tr>
 <tr class="memitem:a25e38b8dedc77ca04d966348f588a25e pro_attribs_classTab" id="r_a25e38b8dedc77ca04d966348f588a25e"><td class="memItemLeft"><a class="el" href="../../dd/d81/classTabSupervisor.html">TabSupervisor</a> *&#160;</td><td class="memItemRight"><a class="el" href="../../de/d9c/classTab.html#a25e38b8dedc77ca04d966348f588a25e">tabSupervisor</a></td></tr>
 </table>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
+<a id="a92e0c1b836dca82b6e22ac68817ec497" name="a92e0c1b836dca82b6e22ac68817ec497"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92e0c1b836dca82b6e22ac68817ec497">&#9670;&#160;</a></span>SyncSummary</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a92e0c1b836dca82b6e22ac68817ec497">TabDeckStorage::SyncSummary</a> = <a class="el" href="../../d5/d5b/structDeckSyncManager_1_1SyncSummary.html">DeckSyncManager::SyncSummary</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
+<a id="a5ba5b44610155227ab071ca5a9e65a95" name="a5ba5b44610155227ab071ca5a9e65a95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ba5b44610155227ab071ca5a9e65a95">&#9670;&#160;</a></span>SyncStatusType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a5ba5b44610155227ab071ca5a9e65a95">TabDeckStorage::SyncStatusType</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a5ba5b44610155227ab071ca5a9e65a95ae599161956d626eda4cb0a5ffb85271c" name="a5ba5b44610155227ab071ca5a9e65a95ae599161956d626eda4cb0a5ffb85271c"></a>Idle&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a5ba5b44610155227ab071ca5a9e65a95a829eadc8e29caab50cc26bc6a451a1f1" name="a5ba5b44610155227ab071ca5a9e65a95a829eadc8e29caab50cc26bc6a451a1f1"></a>Working&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a5ba5b44610155227ab071ca5a9e65a95a8f3d10eb21bd36347c258679eba9e92b" name="a5ba5b44610155227ab071ca5a9e65a95a8f3d10eb21bd36347c258679eba9e92b"></a>Finished&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a5ba5b44610155227ab071ca5a9e65a95ad7c8c85bf79bbe1b7188497c32c3b0ca" name="a5ba5b44610155227ab071ca5a9e65a95ad7c8c85bf79bbe1b7188497c32c3b0ca"></a>Failed&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a4ce22625900826a1ac0df83a81b33466" name="a4ce22625900826a1ac0df83a81b33466"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4ce22625900826a1ac0df83a81b33466">&#9670;&#160;</a></span>TabDeckStorage()</h2>
@@ -262,11 +345,6 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_a4ce22625900826a1ac0df83a81b33466_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
-</div>
-<div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_a4ce22625900826a1ac0df83a81b33466_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
@@ -275,6 +353,41 @@ Here is the caller graph for this function:</div>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="acb5a744f8f4ec7d725659578e0073b81" name="acb5a744f8f4ec7d725659578e0073b81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb5a744f8f4ec7d725659578e0073b81">&#9670;&#160;</a></span>actDeckHistory</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::actDeckHistory </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_acb5a744f8f4ec7d725659578e0073b81_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_acb5a744f8f4ec7d725659578e0073b81_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="aea1bb8f0e65ef6e82f35458671724944" name="aea1bb8f0e65ef6e82f35458671724944"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aea1bb8f0e65ef6e82f35458671724944">&#9670;&#160;</a></span>actDeleteLocalDeck</h2>
 
@@ -675,6 +788,41 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="ad031634fdb93872d4d22b6dac57947a4" name="ad031634fdb93872d4d22b6dac57947a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad031634fdb93872d4d22b6dac57947a4">&#9670;&#160;</a></span>actResetSyncDirection</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::actResetSyncDirection </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_ad031634fdb93872d4d22b6dac57947a4_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_ad031634fdb93872d4d22b6dac57947a4_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a5e1efb6d60afdb49729ab5da6942f3df" name="a5e1efb6d60afdb49729ab5da6942f3df"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5e1efb6d60afdb49729ab5da6942f3df">&#9670;&#160;</a></span>actShareDecks</h2>
 
@@ -741,6 +889,41 @@ Here is the call graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_a3f8fc17da168fee393098b41048c745e_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a1954e52c44a33af3cf8be1740f3d4c52" name="a1954e52c44a33af3cf8be1740f3d4c52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1954e52c44a33af3cf8be1740f3d4c52">&#9670;&#160;</a></span>actSyncNow</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::actSyncNow </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_a1954e52c44a33af3cf8be1740f3d4c52_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_a1954e52c44a33af3cf8be1740f3d4c52_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1183,6 +1366,158 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="abe07e8a79c847c2bab4910b9950be9a5" name="abe07e8a79c847c2bab4910b9950be9a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe07e8a79c847c2bab4910b9950be9a5">&#9670;&#160;</a></span>onConflictRequest</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::onConflictRequest </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../dd/d37/structDeckSyncConflict.html">DeckSyncConflict</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>conflict</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_abe07e8a79c847c2bab4910b9950be9a5_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_abe07e8a79c847c2bab4910b9950be9a5_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="af267f65ebab6e2f1ba2e8da8a319873d" name="af267f65ebab6e2f1ba2e8da8a319873d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af267f65ebab6e2f1ba2e8da8a319873d">&#9670;&#160;</a></span>onFirstSyncDetected</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::onFirstSyncDetected </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>localCount</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>serverCount</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_af267f65ebab6e2f1ba2e8da8a319873d_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_af267f65ebab6e2f1ba2e8da8a319873d_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aaeb21eb902b2b240421d4b0745d00a19" name="aaeb21eb902b2b240421d4b0745d00a19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaeb21eb902b2b240421d4b0745d00a19">&#9670;&#160;</a></span>onHistoryRestoreFinished</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::onHistoryRestoreFinished </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d1/db9/structResponse.html">Response</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>response</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d3/d65/structCommandContainer.html">CommandContainer</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>commandContainer</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_aaeb21eb902b2b240421d4b0745d00a19_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_aaeb21eb902b2b240421d4b0745d00a19_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="af3fddbf6db8bc456487c3ce310669b2f" name="af3fddbf6db8bc456487c3ce310669b2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3fddbf6db8bc456487c3ce310669b2f">&#9670;&#160;</a></span>onHistoryRestoreRequested</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::onHistoryRestoreRequested </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>deckId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>content</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_af3fddbf6db8bc456487c3ce310669b2f_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_af3fddbf6db8bc456487c3ce310669b2f_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="aeefae646370e7d779b5e1d1cc448b0a1" name="aeefae646370e7d779b5e1d1cc448b0a1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aeefae646370e7d779b5e1d1cc448b0a1">&#9670;&#160;</a></span>onServerSelectionChanged</h2>
 
@@ -1249,6 +1584,110 @@ Here is the call graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_a1c95a0030a892e4537470dd976218776_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aae1d7dc281fb9b7463d6d762ca04510e" name="aae1d7dc281fb9b7463d6d762ca04510e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae1d7dc281fb9b7463d6d762ca04510e">&#9670;&#160;</a></span>onSyncFinished</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::onSyncFinished </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a92e0c1b836dca82b6e22ac68817ec497">SyncSummary</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>summary</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>error</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_aae1d7dc281fb9b7463d6d762ca04510e_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_aae1d7dc281fb9b7463d6d762ca04510e_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="af41b6f10c30496cf42a2b01ab3f9c201" name="af41b6f10c30496cf42a2b01ab3f9c201"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af41b6f10c30496cf42a2b01ab3f9c201">&#9670;&#160;</a></span>onSyncStarted</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::onSyncStarted </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_af41b6f10c30496cf42a2b01ab3f9c201_icgraph.svg" width="100%" height="377"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a642c69ec3fcee3ed9cfb758a23bd7b94" name="a642c69ec3fcee3ed9cfb758a23bd7b94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a642c69ec3fcee3ed9cfb758a23bd7b94">&#9670;&#160;</a></span>onSyncStatusMessage</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::onSyncStatusMessage </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>message</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_a642c69ec3fcee3ed9cfb758a23bd7b94_cgraph.svg" width="488" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_a642c69ec3fcee3ed9cfb758a23bd7b94_icgraph.svg" width="100%" height="380"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1357,6 +1796,36 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="ac647baeeebe943ff28a6d92d4a4dfc9b" name="ac647baeeebe943ff28a6d92d4a4dfc9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac647baeeebe943ff28a6d92d4a4dfc9b">&#9670;&#160;</a></span>renderSyncStatus()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabDeckStorage::renderSyncStatus </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_ac647baeeebe943ff28a6d92d4a4dfc9b_icgraph.svg" width="100%" height="457"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a16753251d52c3b5d840ecb2ff8b55b12" name="a16753251d52c3b5d840ecb2ff8b55b12"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a16753251d52c3b5d840ecb2ff8b55b12">&#9670;&#160;</a></span>retranslateUi()</h2>
 
@@ -1384,7 +1853,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_a16753251d52c3b5d840ecb2ff8b55b12_cgraph.svg" width="100%" height="425"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/dd7/classTabDeckStorage_a16753251d52c3b5d840ecb2ff8b55b12_cgraph.svg" width="100%" height="477"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -1650,6 +2119,28 @@ Here is the caller graph for this function:</div>
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a4425479a7b9bfaa123b3b0fbaedc66a9" name="a4425479a7b9bfaa123b3b0fbaedc66a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4425479a7b9bfaa123b3b0fbaedc66a9">&#9670;&#160;</a></span>aDeckHistory</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QAction* TabDeckStorage::aDeckHistory</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a0a8388afaa6be5c69ff7953ab1fe5727" name="a0a8388afaa6be5c69ff7953ab1fe5727"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0a8388afaa6be5c69ff7953ab1fe5727">&#9670;&#160;</a></span>aDeleteLocalDeck</h2>
 
@@ -1892,6 +2383,50 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a2f50ac614321600e880b8e859d09bb65" name="a2f50ac614321600e880b8e859d09bb65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f50ac614321600e880b8e859d09bb65">&#9670;&#160;</a></span>aSyncNow</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QAction* TabDeckStorage::aSyncNow</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a17bcf489f0571e4647f72ff82695dc33" name="a17bcf489f0571e4647f72ff82695dc33"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17bcf489f0571e4647f72ff82695dc33">&#9670;&#160;</a></span>aSyncReset</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QAction* TabDeckStorage::aSyncReset</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a20cbe0eab8d33c3f7284e615c9df3603" name="a20cbe0eab8d33c3f7284e615c9df3603"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a20cbe0eab8d33c3f7284e615c9df3603">&#9670;&#160;</a></span>aUpload</h2>
 
@@ -1925,6 +2460,28 @@ Here is the caller graph for this function:</div>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="../../dc/d86/classAbstractClient.html">AbstractClient</a>* TabDeckStorage::client</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7aa7b0ffd4295f347bb99ff9bed72c8d" name="a7aa7b0ffd4295f347bb99ff9bed72c8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7aa7b0ffd4295f347bb99ff9bed72c8d">&#9670;&#160;</a></span>lastSyncSummary</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a92e0c1b836dca82b6e22ac68817ec497">SyncSummary</a> TabDeckStorage::lastSyncSummary</td>
         </tr>
       </table>
   </td>
@@ -2013,6 +2570,28 @@ Here is the caller graph for this function:</div>
       <table class="memname">
         <tr>
           <td class="memname">QTreeView* TabDeckStorage::localDirView</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1c29e5b03f511ca6535141905e298854" name="a1c29e5b03f511ca6535141905e298854"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c29e5b03f511ca6535141905e298854">&#9670;&#160;</a></span>remoteEnabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool TabDeckStorage::remoteEnabled = false</td>
         </tr>
       </table>
   </td>
@@ -2167,6 +2746,116 @@ Here is the caller graph for this function:</div>
       <table class="memname">
         <tr>
           <td class="memname">QTimer* TabDeckStorage::shareTimeoutTimer</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af72944688e61b9e173cf2a83918ca164" name="af72944688e61b9e173cf2a83918ca164"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af72944688e61b9e173cf2a83918ca164">&#9670;&#160;</a></span>syncManager</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dd/d8d/classDeckSyncManager.html">DeckSyncManager</a>* TabDeckStorage::syncManager</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abc617d3c023370204e1af944177f140e" name="abc617d3c023370204e1af944177f140e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc617d3c023370204e1af944177f140e">&#9670;&#160;</a></span>syncStatusDetail</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString TabDeckStorage::syncStatusDetail</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a580aa5735b2c416e3417cf861f356f1e" name="a580aa5735b2c416e3417cf861f356f1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a580aa5735b2c416e3417cf861f356f1e">&#9670;&#160;</a></span>syncStatusLabel</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QLabel* TabDeckStorage::syncStatusLabel</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac150f074e31aef573a5393de5eff5cc7" name="ac150f074e31aef573a5393de5eff5cc7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac150f074e31aef573a5393de5eff5cc7">&#9670;&#160;</a></span>syncStatusType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5ba5b44610155227ab071ca5a9e65a95">SyncStatusType</a> TabDeckStorage::syncStatusType = <a class="el" href="#a5ba5b44610155227ab071ca5a9e65a95ae599161956d626eda4cb0a5ffb85271c">SyncStatusType::Idle</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a815a5d48224a8375cf72c0eef99c235a" name="a815a5d48224a8375cf72c0eef99c235a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a815a5d48224a8375cf72c0eef99c235a">&#9670;&#160;</a></span>syncUsername</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString TabDeckStorage::syncUsername</td>
         </tr>
       </table>
   </td>

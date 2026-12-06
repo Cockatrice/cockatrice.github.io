@@ -71,6 +71,8 @@ var structResponse =
       [ "DECK_SHARE_LIST", "d1/db9/structResponse.html#a74d1ddb87cbc42fc2a78620bdfbe4442a34c5339d09d33d0d78e0613c8eec5d3b", null ],
       [ "DECK_SHARE_DOWNLOAD", "d1/db9/structResponse.html#a74d1ddb87cbc42fc2a78620bdfbe4442ad3dca74453f32cddd0192def66236df1", null ],
       [ "DECK_SHARE_LIST_MINE", "d1/db9/structResponse.html#a74d1ddb87cbc42fc2a78620bdfbe4442a495ba322526a91918711227ac3ee8e1b", null ],
+      [ "DECK_SYNC_STATUS", "d1/db9/structResponse.html#a74d1ddb87cbc42fc2a78620bdfbe4442a3dad433ab9f0d31ae43e3c975bc8ea96", null ],
+      [ "DECK_HISTORY_LIST", "d1/db9/structResponse.html#a74d1ddb87cbc42fc2a78620bdfbe4442accb47bd822693426197001e0513ef033", null ],
       [ "CARD_ART_RULE_LIST", "d1/db9/structResponse.html#a74d1ddb87cbc42fc2a78620bdfbe4442aa3d875e4db1507a0c20ef1291c23b2ba", null ]
     ] ],
     [ "cmd_id", "d1/db9/structResponse.html#ac7d132f43b08aa8158cf42d97664d6a4", null ],

@@ -24,7 +24,7 @@ var classDeckAnalyticsWidget =
     [ "loadButton", "d4/d77/classDeckAnalyticsWidget.html#a7760f4227640826ddd1d977b708a2c76", null ],
     [ "panelContainer", "d4/d77/classDeckAnalyticsWidget.html#a2b6d07a6d56c144025ef19545da400ce", null ],
     [ "panelLayout", "d4/d77/classDeckAnalyticsWidget.html#af135c43c263b9d3c9590870af7b612c5", null ],
-    [ "panelWrappers", "d4/d77/classDeckAnalyticsWidget.html#ac7dfd21a5509c2c3e6f2f5f2ce12f9d0", null ],
+    [ "panelWrappers", "d4/d77/classDeckAnalyticsWidget.html#a3634b2c3a0c451f2cd03b9e3e27db5cd", null ],
     [ "removeButton", "d4/d77/classDeckAnalyticsWidget.html#a78af009d0718ad08d07da515d51976af", null ],
     [ "saveButton", "d4/d77/classDeckAnalyticsWidget.html#aaa830d29b2c0e3a558cc568fbbe1afb1", null ],
     [ "scrollArea", "d4/d77/classDeckAnalyticsWidget.html#a77595c305bcc884c9563b2f193a0b038", null ],

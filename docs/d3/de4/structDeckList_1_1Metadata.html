@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -134,8 +134,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a6d77b71257ae9768e34ef0efe008e90e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if all values (except for lastLoadedTimestamp) in the metadata is empty.  <br /></td></tr>
 <tr class="memitem:a14533dc7d3e6f81caa0f061abfafe9af" id="r_a14533dc7d3e6f81caa0f061abfafe9af"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a14533dc7d3e6f81caa0f061abfafe9af">readElement</a> (QXmlStreamReader *xml, const QString &amp;childName)</td></tr>
 <tr class="memdesc:a14533dc7d3e6f81caa0f061abfafe9af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads a single deck metadata element from a Cockatrice deck XML stream.  <br /></td></tr>
-<tr class="memitem:aab316677caf65b61062b01128d5b48c3" id="r_aab316677caf65b61062b01128d5b48c3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aab316677caf65b61062b01128d5b48c3">write</a> (QXmlStreamWriter *xml) const</td></tr>
-<tr class="memdesc:aab316677caf65b61062b01128d5b48c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the deck metadata section of a Cockatrice deck XML file.  <br /></td></tr>
+<tr class="memitem:a4ed098305e68ad0b2767cec3139720fa" id="r_a4ed098305e68ad0b2767cec3139720fa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4ed098305e68ad0b2767cec3139720fa">write</a> (QXmlStreamWriter *xml, bool includeLastLoadedTimestamp=true) const</td></tr>
+<tr class="memdesc:a4ed098305e68ad0b2767cec3139720fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the deck metadata section of a Cockatrice deck XML file.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -220,8 +220,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="aab316677caf65b61062b01128d5b48c3" name="aab316677caf65b61062b01128d5b48c3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aab316677caf65b61062b01128d5b48c3">&#9670;&#160;</a></span>write()</h2>
+<a id="a4ed098305e68ad0b2767cec3139720fa" name="a4ed098305e68ad0b2767cec3139720fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ed098305e68ad0b2767cec3139720fa">&#9670;&#160;</a></span>write()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -229,8 +229,12 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="memname">void DeckList::Metadata::write </td>
           <td>(</td>
-          <td class="paramtype">QXmlStreamWriter *</td>          <td class="paramname"><span class="paramname"><em>xml</em></span></td><td>)</td>
-          <td> const</td>
+          <td class="paramtype">QXmlStreamWriter *</td>          <td class="paramname"><span class="paramname"><em>xml</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>includeLastLoadedTimestamp</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;) const</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -239,13 +243,14 @@ Here is the caller graph for this function:</div>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">xml</td><td>Writer to append the metadata elements to. </td></tr>
+    <tr><td class="paramname">includeLastLoadedTimestamp</td><td>Whether to write lastLoadedTimestamp. Collection sync excludes it, since it changes every time a deck is opened. </td></tr>
   </table>
   </dd>
 </dl>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/de4/structDeckList_1_1Metadata_aab316677caf65b61062b01128d5b48c3_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d3/de4/structDeckList_1_1Metadata_a4ed098305e68ad0b2767cec3139720fa_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

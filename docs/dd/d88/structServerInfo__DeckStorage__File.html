@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-11-23-Development-3.2.0-beta.4</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -129,6 +129,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a97cabc2362dde9c2bc90211f50366437" id="r_a97cabc2362dde9c2bc90211f50366437"><td class="memItemLeft">optional string&#160;</td><td class="memItemRight"><a class="el" href="#a97cabc2362dde9c2bc90211f50366437">banner_card_provider</a> = 4</td></tr>
 <tr class="memitem:a1e52b9b1e6930c0fd0a0135f8a233968" id="r_a1e52b9b1e6930c0fd0a0135f8a233968"><td class="memItemLeft">optional string&#160;</td><td class="memItemRight"><a class="el" href="#a1e52b9b1e6930c0fd0a0135f8a233968">color_identity</a> = 5</td></tr>
 <tr class="memitem:accc90a20be34a44d0daf5a67bf9751da" id="r_accc90a20be34a44d0daf5a67bf9751da"><td class="memItemLeft">repeated string&#160;</td><td class="memItemRight"><a class="el" href="#accc90a20be34a44d0daf5a67bf9751da">tags</a> = 6</td></tr>
+<tr class="memitem:a4c6215e6a93b40862aad35cc3a8308a6" id="r_a4c6215e6a93b40862aad35cc3a8308a6"><td class="memItemLeft">optional string&#160;</td><td class="memItemRight"><a class="el" href="#a4c6215e6a93b40862aad35cc3a8308a6">guid</a> = 7</td></tr>
+<tr class="memitem:a074910dc915f16b70709be4d92b98742" id="r_a074910dc915f16b70709be4d92b98742"><td class="memItemLeft">optional string&#160;</td><td class="memItemRight"><a class="el" href="#a074910dc915f16b70709be4d92b98742">hash</a> = 8</td></tr>
+<tr class="memitem:a2ad702084385df9d9d852c766b6b6755" id="r_a2ad702084385df9d9d852c766b6b6755"><td class="memItemLeft">optional uint64&#160;</td><td class="memItemRight"><a class="el" href="#a2ad702084385df9d9d852c766b6b6755">last_modified</a> = 9</td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="af5c3724442c3a121e57f59a67bf49ea7" name="af5c3724442c3a121e57f59a67bf49ea7"></a>
@@ -188,6 +191,36 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a4c6215e6a93b40862aad35cc3a8308a6" name="a4c6215e6a93b40862aad35cc3a8308a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c6215e6a93b40862aad35cc3a8308a6">&#9670;&#160;</a></span>guid</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">optional string ServerInfo_DeckStorage_File::guid = 7</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Stable per-deck identity for two-way collection sync. Empty for decks uploaded before the sync migration until they are re-uploaded. </p>
+
+</div>
+</div>
+<a id="a074910dc915f16b70709be4d92b98742" name="a074910dc915f16b70709be4d92b98742"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a074910dc915f16b70709be4d92b98742">&#9670;&#160;</a></span>hash</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">optional string ServerInfo_DeckStorage_File::hash = 8</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Content hash (<a class="el" href="../../da/d68/classDeckList.html#a9c94e81518708753b71317711831764c">DeckList::getDeckHash</a>) for change detection without downloading the full list. </p>
+
+</div>
+</div>
 <a id="aeac5f371b8f4ca2b64eb774a041a8996" name="aeac5f371b8f4ca2b64eb774a041a8996"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aeac5f371b8f4ca2b64eb774a041a8996">&#9670;&#160;</a></span>is_public</h2>
 
@@ -199,6 +232,21 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2ad702084385df9d9d852c766b6b6755" name="a2ad702084385df9d9d852c766b6b6755"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ad702084385df9d9d852c766b6b6755">&#9670;&#160;</a></span>last_modified</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">optional uint64 ServerInfo_DeckStorage_File::last_modified = 9</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Last modification time, seconds since Unix epoch. Drives newest-wins default and conflict-dialog recency highlight. </p>
 
 </div>
 </div>

@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['waiting_20for_20a_20server_0',['Waiting for a server',['../dir_52baaaedca03977d67375a3431bf5277.html#waiting-for-a-server',1,'']]],
+  ['waiting_20for_20a_20server_0',['Waiting for a server',['../dir_f0a5c21ac4bfbf816442c5f56f9383f7.html#waiting-for-a-server',1,'']]],
   ['webhook_20and_20add_20it_20to_20the_20config_1',['2. Create the Discord webhook and add it to the config',['../dir_7bfb512e87101b177eb3569817b9fc67.html#autotoc_md2-create-the-discord-webhook-and-add-it-to-the-config',1,'']]],
   ['what_20is_20new_2',['How it decides what is &quot;new&quot;',['../dir_7bfb512e87101b177eb3569817b9fc67.html#how-it-decides-what-is-new',1,'']]],
   ['what_20to_20expect_20from_20the_20beta_3',['What to Expect from the Beta',['../d9/d9b/beta_release.html#what-to-expect-from-the-beta',1,'']]],
@@ -14,5 +14,5 @@ var searchData=
   ['with_20cron_11',['Run it every 2 minutes with cron',['../dir_7bfb512e87101b177eb3569817b9fc67.html#run-it-every-2-minutes-with-cron',1,'']]],
   ['with_20fetchcontent_12',['CMake with FetchContent',['../dir_d93a61f84546f96b7fe4a47249a26f42.html#cmake-with-fetchcontent',1,'']]],
   ['workflow_3a_13',['Example workflow:',['../da/d68/classDeckList.html#example-workflow',1,'']]],
-  ['writing_20a_20test_14',['Writing a test',['../dir_52baaaedca03977d67375a3431bf5277.html#writing-a-test',1,'']]]
+  ['writing_20a_20test_14',['Writing a test',['../dir_f0a5c21ac4bfbf816442c5f56f9383f7.html#writing-a-test',1,'']]]
 ];

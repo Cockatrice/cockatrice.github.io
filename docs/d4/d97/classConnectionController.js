@@ -26,7 +26,7 @@ var classConnectionController =
     [ "onRegisterError", "d4/d97/classConnectionController.html#a1d883a34a375093849693f79133bebaf", null ],
     [ "onServerShutdownEvent", "d4/d97/classConnectionController.html#a125b5132933f4d3c3002bc65abb43540", null ],
     [ "onServerTimeout", "d4/d97/classConnectionController.html#aaf812f9b1463f9a51caf5c72b71f8220", null ],
-    [ "onSocketError", "d4/d97/classConnectionController.html#a88f91a58ea79a77a220379d0ebd35763", null ],
+    [ "onSocketError", "d4/d97/classConnectionController.html#a2bea1daa8e4501efb1e44185421b8d50", null ],
     [ "onStatusChanged", "d4/d97/classConnectionController.html#a6fa3963d902065393535bcc8c63488bf", null ],
     [ "onUserInfoReceived", "d4/d97/classConnectionController.html#a6aadb99e35dc47f6bb3b8bf94abaff9a", null ],
     [ "pingStatsUpdated", "d4/d97/classConnectionController.html#a6e8254074ab622e2bd62a9f158d01a01", null ],

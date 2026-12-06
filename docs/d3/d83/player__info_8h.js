@@ -1,4 +1,4 @@
 var player__info_8h =
 [
-    [ "PlayerInfo", "df/df7/classPlayerInfo.html", "df/df7/classPlayerInfo" ]
+    [ "PlayerInfo", "d3/d50/structPlayerInfo.html", "d3/d50/structPlayerInfo" ]
 ];

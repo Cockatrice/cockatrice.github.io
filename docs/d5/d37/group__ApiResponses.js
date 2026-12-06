@@ -21,7 +21,7 @@ var group__ApiResponses =
     [ "EdhrecCommanderApiResponseArchidektLinks", "d8/da3/classEdhrecCommanderApiResponseArchidektLinks.html", [
       [ "debugPrint", "d8/da3/classEdhrecCommanderApiResponseArchidektLinks.html#adf7188c8e40118196a440eba66c36594", null ],
       [ "fromJson", "d8/da3/classEdhrecCommanderApiResponseArchidektLinks.html#a3f333e58004595776ed63f8db3a3c374", null ],
-      [ "entries", "d8/da3/classEdhrecCommanderApiResponseArchidektLinks.html#aca0582aca2527a06c6c22fd2f0edff88", null ]
+      [ "entries", "d8/da3/classEdhrecCommanderApiResponseArchidektLinks.html#acc349429b2cf1085c280e6745280f1e6", null ]
     ] ],
     [ "EdhrecAverageDeckApiResponse", "de/d36/classEdhrecAverageDeckApiResponse.html", [
       [ "debugPrint", "de/d36/classEdhrecAverageDeckApiResponse.html#a2e60c5f3258fff8dd227fd3decf010d2", null ],

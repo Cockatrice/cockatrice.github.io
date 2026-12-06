@@ -30,7 +30,7 @@ var classVisualDeckStorageModel =
     [ "decks", "d1/d10/classVisualDeckStorageModel.html#a0436347ac649823304db9a33d1c2d804", null ],
     [ "drainScheduled", "d1/d10/classVisualDeckStorageModel.html#ac88d234e6f0da55c6370c13a2193002c", null ],
     [ "folderPaths", "d1/d10/classVisualDeckStorageModel.html#a120eb66b72f4df365beb129e6064acf5", null ],
-    [ "pendingLoads", "d1/d10/classVisualDeckStorageModel.html#ab77ec02a05aad349eb30a0ed5f4fcd2a", null ],
+    [ "pendingLoads", "d1/d10/classVisualDeckStorageModel.html#ad3337ea00afe6b75a72437aef462426f", null ],
     [ "rowByFilePath", "d1/d10/classVisualDeckStorageModel.html#a48de371c53b86fa96aa6968f727e6e22", null ],
     [ "scanGeneration", "d1/d10/classVisualDeckStorageModel.html#a1956bf1a66d5d783a9aeb78527e10c43", null ]
 ];
