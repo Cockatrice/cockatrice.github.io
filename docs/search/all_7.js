@@ -764,7 +764,7 @@ var searchData=
   ['clamptospan_761',['clampToSpan',['../d9/db3/card__hover__widget_8cpp.html#a6a76011f7a27a8fd4f87292d21959107',1,'card_hover_widget.cpp']]],
   ['clampvalidtablerow_762',['clampValidTableRow',['../dc/ded/classTableZoneLogic.html#a2bc3d40cc8c551d0abb07af28854b99d',1,'TableZoneLogic']]],
   ['class_763',['The CardDatabaseQuerier Class',['../da/d66/querying_the_card_database.html#the-carddatabasequerier-class',1,'']]],
-  ['classes_764',['Classes',['../db/d15/game_event_handler.html#related-classes',1,'Related Classes'],['../d4/d5b/player_event_handler.html#related-classes-1',1,'Related Classes']]],
+  ['classes_764',['Classes',['../d4/d5b/player_event_handler.html#related-classes',1,'Related Classes'],['../db/d15/game_event_handler.html#related-classes-1',1,'Related Classes']]],
   ['classic_20deck_20editor_765',['Classic Deck Editor',['../d3/d32/editing_decks_classic.html',1,'editing_decks']]],
   ['classicdeckeditor_766',['ClassicDeckEditor',['../dd/d81/classTabSupervisor.html#a9a12eee7783c0c5e8310e96ec8a71d13a6bcf1460fef0f3063acd130333046b62',1,'TabSupervisor']]],
   ['classify_767',['classify',['../dd/d8d/classDeckSyncManager.html#afc9b351f95bb27d534a2b3a89ec07c47',1,'DeckSyncManager']]],

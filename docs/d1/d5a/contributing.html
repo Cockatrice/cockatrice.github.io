@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-05-Development-3.2.0-beta.5</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;master</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -328,7 +328,7 @@ Publishing A New Release</h3>
 <div class="line">git tag -d $TAG_NAME</div>
 </div><!-- fragment --><p> You can also do this on GitHub.</p>
 <dl class="section note"><dt>Note</dt><dd>If you want to push a new release to replace it immediately with the same name you have to delete the automatically created release first!</dd></dl>
-<p>In the first lines of <a href="https://github.com/Cockatrice/Cockatrice/blob/master/CMakeLists.txt">CMakeLists.txt</a> there's an hardcoded version number and pretty name used when compiling from master or custom (not tagged) versions. While on tagged versions these numbers are overridden by the version numbers coming from the tag title, it's good practice to increment the ones at CMake after every full release to stress that master is ahead of the last stable release. The preferred flow of operation is:</p><ul>
+<p>In the first lines of <a href="https://github.com/Cockatrice/Cockatrice/blob/master/CMakeLists.txt">CMakeLists.txt</a> there's an hardcoded version number and pretty name used when compiling from master or custom (not tagged) versions. While on tagged versions these numbers are overridden by the version numbers coming from the tag title, it's good practice to increment the ones at CMake after every stable release to stress that master is ahead of the last stable release. The preferred flow of operation is:</p><ul>
 <li>Just before a release, make sure the version number in CMakeLists.txt is set to the same release version you are about to tag.</li>
 <li>This is also the time to change the pretty name in CMakeLists.txt called <span class="tt">GIT_TAG_RELEASENAME</span> and commit and push these changes.</li>
 <li>Tag the release following the previously described syntax in order to get it correctly built and deployed by CI.</li>

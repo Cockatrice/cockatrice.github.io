@@ -810,7 +810,7 @@ var searchData=
   ['alreadyhavedatabase_807',['alreadyHaveDatabase',['../d3/d60/classCardDatabaseSetupPage.html#ae15a954e7b340b921c1f322933ac5bdf',1,'CardDatabaseSetupPage']]],
   ['alreadyselectedcardlistcontainer_808',['alreadySelectedCardListContainer',['../d4/d56/classSetEntryWidget.html#ad9b4426dec9f879f7cdd22c251c691ac',1,'SetEntryWidget']]],
   ['alreadyselectedcardslabel_809',['alreadySelectedCardsLabel',['../d4/d56/classSetEntryWidget.html#a7c0c1be5186579dd6f68f585b4dbc25a',1,'SetEntryWidget']]],
-  ['also_810',['Also',['../db/d15/game_event_handler.html#see-also',1,'See Also'],['../d4/d5b/player_event_handler.html#see-also-1',1,'See Also']]],
+  ['also_810',['Also',['../d4/d5b/player_event_handler.html#see-also',1,'See Also'],['../db/d15/game_event_handler.html#see-also-1',1,'See Also']]],
   ['alt_5ftable_5fdelegate_2ecpp_811',['alt_table_delegate.cpp',['../d9/ddc/alt__table__delegate_8cpp.html',1,'']]],
   ['alt_5ftable_5fdelegate_2eh_812',['alt_table_delegate.h',['../d8/d53/alt__table__delegate_8h.html',1,'']]],
   ['altnames_813',['altNames',['../dd/dd2/classCardInfo.html#a7dad1993c9c5eee3839960eb198ae7fd',1,'CardInfo']]],
