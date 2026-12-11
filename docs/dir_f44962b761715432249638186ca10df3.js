@@ -6,5 +6,6 @@ var dir_f44962b761715432249638186ca10df3 =
     [ "game_test_fixture.h", "d4/d21/game__test__fixture_8h.html", "d4/d21/game__test__fixture_8h" ],
     [ "game_test_main.cpp", "da/d20/game__test__main_8cpp.html", "da/d20/game__test__main_8cpp" ],
     [ "player_actions_test.cpp", "df/d93/player__actions__test_8cpp.html", "df/d93/player__actions__test_8cpp" ],
+    [ "player_logic_test.cpp", "d6/d2f/player__logic__test_8cpp.html", "d6/d2f/player__logic__test_8cpp" ],
     [ "replay_test.cpp", "d1/d46/replay__test_8cpp.html", "d1/d46/replay__test_8cpp" ]
 ];

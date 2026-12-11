@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;master</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-11-Development-3.2.0-beta.6</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -133,6 +133,15 @@ Collaboration diagram for Server_Game:</div>
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../de/d6e/classServer__Game__coll__graph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 <center><span class="legend">[<a target="top" href="../../graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a305e95a9f73201a546580764731763a6" id="r_a305e95a9f73201a546580764731763a6"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a305e95a9f73201a546580764731763a6">State</a> { <a class="el" href="#a305e95a9f73201a546580764731763a6ac9705e51762c3b3ebcedc3fd38ebd0bd">Forming</a>
+, <a class="el" href="#a305e95a9f73201a546580764731763a6a5bda814c4aedb126839228f1a3d92f09">Running</a>
+, <a class="el" href="#a305e95a9f73201a546580764731763a6a7c78600c45d5c26584f951635431921f">BetweenGames</a>
+, <a class="el" href="#a305e95a9f73201a546580764731763a6a03f4a47830f97377a35321051685071e">Closed</a>
+ }</td></tr>
+<tr class="memdesc:a305e95a9f73201a546580764731763a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the server-side game stands in its lifecycle.  <a href="#a305e95a9f73201a546580764731763a6">More...</a><br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
 Signals</h2></td></tr>
 <tr class="memitem:a9c53e80e9fcc25e5319e7e636bbab2ad" id="r_a9c53e80e9fcc25e5319e7e636bbab2ad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9c53e80e9fcc25e5319e7e636bbab2ad">sigStartGameIfReady</a> (bool override)</td></tr>
@@ -143,10 +152,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac00e6a75dd5af5f7aedb46e3ee111041" id="r_ac00e6a75dd5af5f7aedb46e3ee111041"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac00e6a75dd5af5f7aedb46e3ee111041">Server_Game</a> (const <a class="el" href="../../dc/d61/structGameConfig.html">GameConfig</a> &amp;config, <a class="el" href="../../d1/d15/classServer__Room.html">Server_Room</a> *parent)</td></tr>
 <tr class="memitem:a688712ac5fe43e7d1f4e8655a0911969" id="r_a688712ac5fe43e7d1f4e8655a0911969"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a688712ac5fe43e7d1f4e8655a0911969">~Server_Game</a> () override</td></tr>
 <tr class="memitem:ab136e90b4b77e245419995d727daceb0" id="r_ab136e90b4b77e245419995d727daceb0"><td class="memItemLeft"><a class="el" href="../../d1/d15/classServer__Room.html">Server_Room</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ab136e90b4b77e245419995d727daceb0">getRoom</a> () const</td></tr>
+<tr class="memitem:a0418ed294705478999b5fde5c3c6df91" id="r_a0418ed294705478999b5fde5c3c6df91"><td class="memItemLeft"><a class="el" href="../../de/dba/classRNG__Abstract.html">RNG_Abstract</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a0418ed294705478999b5fde5c3c6df91">getRng</a> () const</td></tr>
+<tr class="memdesc:a0418ed294705478999b5fde5c3c6df91"><td class="mdescLeft">&#160;</td><td class="mdescRight">The random source handed down from the owning <a class="el" href="../../db/d00/classServer.html">Server</a>.  <br /></td></tr>
 <tr class="memitem:a63a794c985e4a690d661f167444a90fe" id="r_a63a794c985e4a690d661f167444a90fe"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a63a794c985e4a690d661f167444a90fe">getInfo</a> (<a class="el" href="../../d4/dbe/structServerInfo__Game.html">ServerInfo_Game</a> &amp;result) const</td></tr>
 <tr class="memitem:af8e0b62e1dc986159bb05909a396c039" id="r_af8e0b62e1dc986159bb05909a396c039"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#af8e0b62e1dc986159bb05909a396c039">getHostId</a> () const</td></tr>
 <tr class="memitem:aaa94a926691cb3e066e7627645b0c1c0" id="r_aaa94a926691cb3e066e7627645b0c1c0"><td class="memItemLeft"><a class="el" href="../../d8/d9e/structServerInfo__User.html">ServerInfo_User</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aaa94a926691cb3e066e7627645b0c1c0">getCreatorInfo</a> () const</td></tr>
 <tr class="memitem:abf00fac26d0cf1f809cadc8efca38931" id="r_abf00fac26d0cf1f809cadc8efca38931"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#abf00fac26d0cf1f809cadc8efca38931">getGameStarted</a> () const</td></tr>
+<tr class="memitem:a57079ca559d652c9ac212089fc9ed72a" id="r_a57079ca559d652c9ac212089fc9ed72a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a57079ca559d652c9ac212089fc9ed72a">isGameClosed</a> () const</td></tr>
 <tr class="memitem:ab29a10e86bf358a04d0f7a73ad586e1a" id="r_ab29a10e86bf358a04d0f7a73ad586e1a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ab29a10e86bf358a04d0f7a73ad586e1a">getPlayerCount</a> () const</td></tr>
 <tr class="memitem:aa95321394144eac5daf035b26874399b" id="r_aa95321394144eac5daf035b26874399b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aa95321394144eac5daf035b26874399b">getCardsInGame</a> () const</td></tr>
 <tr class="memdesc:aa95321394144eac5daf035b26874399b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Total cards across all players' zones. Takes gameMutex itself.  <br /></td></tr>
@@ -199,6 +211,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a677a7be5f1a297ad7028bc7e65ef1023" id="r_a677a7be5f1a297ad7028bc7e65ef1023"><td class="memItemLeft"><a class="el" href="../../d5/de4/classServer__GameLifecycleStrategy.html">Server_GameLifecycleStrategy</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a677a7be5f1a297ad7028bc7e65ef1023">getLifecycleStrategy</a> () const</td></tr>
 <tr class="memdesc:a677a7be5f1a297ad7028bc7e65ef1023"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the current game lifecycle strategy (non-owning).  <br /></td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:af588301b637008912e1a954819d4025c" id="r_af588301b637008912e1a954819d4025c"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#af588301b637008912e1a954819d4025c">canTransition</a> (<a class="el" href="#a305e95a9f73201a546580764731763a6">State</a> from, <a class="el" href="#a305e95a9f73201a546580764731763a6">State</a> to)</td></tr>
+<tr class="memdesc:af588301b637008912e1a954819d4025c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the machine may move from one state to another.  <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a9b5f59c90f9419c93a033410ea936c21" id="r_a9b5f59c90f9419c93a033410ea936c21"><td class="memItemLeft">QRecursiveMutex&#160;</td><td class="memItemRight"><a class="el" href="#a9b5f59c90f9419c93a033410ea936c21">gameMutex</a></td></tr>
@@ -215,6 +232,7 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:a3850cab4d243cf86a13de5dd96d34c10" id="r_a3850cab4d243cf86a13de5dd96d34c10"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3850cab4d243cf86a13de5dd96d34c10">reseatPlayers</a> (const <a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; <a class="el" href="../../d0/d00/classServer__AbstractParticipant.html">Server_AbstractParticipant</a> * &gt; &amp;orderedParticipants, bool randomized)</td></tr>
 <tr class="memitem:a25a2db55e58234d75cecaea351fa0b0d" id="r_a25a2db55e58234d75cecaea351fa0b0d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a25a2db55e58234d75cecaea351fa0b0d">storeGameInformation</a> ()</td></tr>
 <tr class="memitem:af6a757e25402c87cd994b48a80df81e1" id="r_af6a757e25402c87cd994b48a80df81e1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af6a757e25402c87cd994b48a80df81e1">canSeePrivateEventsFor</a> (const <a class="el" href="../../d0/d00/classServer__AbstractParticipant.html">Server_AbstractParticipant</a> *participant, int privatePlayerId) const</td></tr>
+<tr class="memitem:a66bac02ce68aecfe5cd1318641e96fb3" id="r_a66bac02ce68aecfe5cd1318641e96fb3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a66bac02ce68aecfe5cd1318641e96fb3">setState</a> (<a class="el" href="#a305e95a9f73201a546580764731763a6">State</a> next)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -227,8 +245,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:ab2525fe2f4a07942ef8a3efce74a1a6f" id="r_ab2525fe2f4a07942ef8a3efce74a1a6f"><td class="memItemLeft"><a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; int &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab2525fe2f4a07942ef8a3efce74a1a6f">seatOrder</a></td></tr>
 <tr class="memitem:ae41199e299c8150982a99c54331e26fc" id="r_ae41199e299c8150982a99c54331e26fc"><td class="memItemLeft"><a class="el" href="../../d4/dda/classQSet.html">QSet</a>&lt; QString &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ae41199e299c8150982a99c54331e26fc">allPlayersEver</a></td></tr>
 <tr class="memitem:a89ce520ae9e2502d95e830a76a8b2989" id="r_a89ce520ae9e2502d95e830a76a8b2989"><td class="memItemLeft"><a class="el" href="../../d4/dda/classQSet.html">QSet</a>&lt; QString &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a89ce520ae9e2502d95e830a76a8b2989">allSpectatorsEver</a></td></tr>
-<tr class="memitem:a281a9695767ddcbbc93e9cd22e60a999" id="r_a281a9695767ddcbbc93e9cd22e60a999"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a281a9695767ddcbbc93e9cd22e60a999">gameStarted</a></td></tr>
-<tr class="memitem:a0b0a1581e8b5425882728c94cdbc0afe" id="r_a0b0a1581e8b5425882728c94cdbc0afe"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0b0a1581e8b5425882728c94cdbc0afe">gameClosed</a></td></tr>
+<tr class="memitem:a83441e9b4f76f63b927526830d266304" id="r_a83441e9b4f76f63b927526830d266304"><td class="memItemLeft"><a class="el" href="#a305e95a9f73201a546580764731763a6">State</a>&#160;</td><td class="memItemRight"><a class="el" href="#a83441e9b4f76f63b927526830d266304">state</a></td></tr>
 <tr class="memitem:ae0f9d79871bc0322ad74bbf894cce46d" id="r_ae0f9d79871bc0322ad74bbf894cce46d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ae0f9d79871bc0322ad74bbf894cce46d">gameId</a></td></tr>
 <tr class="memitem:a800a4ff3cdb0b41f611e38cd752dbce7" id="r_a800a4ff3cdb0b41f611e38cd752dbce7"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a800a4ff3cdb0b41f611e38cd752dbce7">description</a></td></tr>
 <tr class="memitem:aa61a425da816138aae1fe72092573aba" id="r_aa61a425da816138aae1fe72092573aba"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#aa61a425da816138aae1fe72092573aba">password</a></td></tr>
@@ -248,7 +265,6 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:af46963b6f56681b26097211350cfcd9e" id="r_af46963b6f56681b26097211350cfcd9e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#af46963b6f56681b26097211350cfcd9e">inactivityCounter</a></td></tr>
 <tr class="memitem:a08230c6ffc6d733b4b90f7044668558a" id="r_a08230c6ffc6d733b4b90f7044668558a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a08230c6ffc6d733b4b90f7044668558a">startTimeOfThisGame</a></td></tr>
 <tr class="memitem:a888980f69c9e480565b344ef0208a4dd" id="r_a888980f69c9e480565b344ef0208a4dd"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a888980f69c9e480565b344ef0208a4dd">secondsElapsed</a></td></tr>
-<tr class="memitem:a270900006524df946340c5a6245f08ff" id="r_a270900006524df946340c5a6245f08ff"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a270900006524df946340c5a6245f08ff">firstGameStarted</a></td></tr>
 <tr class="memitem:a3cc50b3b01135a7a389793ab963313a7" id="r_a3cc50b3b01135a7a389793ab963313a7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3cc50b3b01135a7a389793ab963313a7">turnOrderReversed</a></td></tr>
 <tr class="memitem:a3b48522246054bb1a1778ede620cc48a" id="r_a3b48522246054bb1a1778ede620cc48a"><td class="memItemLeft">QDateTime&#160;</td><td class="memItemRight"><a class="el" href="#a3b48522246054bb1a1778ede620cc48a">startTime</a></td></tr>
 <tr class="memitem:a1c50168d81c119568f37758cbb71377f" id="r_a1c50168d81c119568f37758cbb71377f"><td class="memItemLeft">QTimer *&#160;</td><td class="memItemRight"><a class="el" href="#a1c50168d81c119568f37758cbb71377f">pingClock</a></td></tr>
@@ -258,6 +274,42 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a6c17e47dd2607bef92a6a37b1a8476fa" id="r_a6c17e47dd2607bef92a6a37b1a8476fa"><td class="memItemLeft">QScopedPointer&lt; <a class="el" href="../../d5/de4/classServer__GameLifecycleStrategy.html">Server_GameLifecycleStrategy</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6c17e47dd2607bef92a6a37b1a8476fa">lifecycleStrategy</a></td></tr>
 <tr class="memitem:adaf315f8abe7862f5816ff562c019fb2" id="r_adaf315f8abe7862f5816ff562c019fb2"><td class="memItemLeft">QScopedPointer&lt; <a class="el" href="../../d5/d5a/classServer__MatchResultStrategy.html">Server_MatchResultStrategy</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#adaf315f8abe7862f5816ff562c019fb2">matchResultStrategy</a></td></tr>
 </table>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
+<a id="a305e95a9f73201a546580764731763a6" name="a305e95a9f73201a546580764731763a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a305e95a9f73201a546580764731763a6">&#9670;&#160;</a></span>State</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a305e95a9f73201a546580764731763a6">Server_Game::State</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Where the server-side game stands in its lifecycle. </p>
+<p>Every transition happens under <span class="tt"><a class="el" href="#a9b5f59c90f9419c93a033410ea936c21">gameMutex</a></span>. Start requests arrive through the queued <span class="tt"><a class="el" href="#a9c53e80e9fcc25e5319e7e636bbab2ad">sigStartGameIfReady</a></span> connection, so a start that was already satisfied still runs its body and must find its edge here. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a305e95a9f73201a546580764731763a6ac9705e51762c3b3ebcedc3fd38ebd0bd" name="a305e95a9f73201a546580764731763a6ac9705e51762c3b3ebcedc3fd38ebd0bd"></a>Forming&#160;</td><td class="fielddoc"><p>The room is open and no match has started yet. New players may join and take a seat. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a305e95a9f73201a546580764731763a6a5bda814c4aedb126839228f1a3d92f09" name="a305e95a9f73201a546580764731763a6a5bda814c4aedb126839228f1a3d92f09"></a>Running&#160;</td><td class="fielddoc"><p>A match is in progress. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a305e95a9f73201a546580764731763a6a7c78600c45d5c26584f951635431921f" name="a305e95a9f73201a546580764731763a6a7c78600c45d5c26584f951635431921f"></a>BetweenGames&#160;</td><td class="fielddoc"><p>A match ended and the room stayed open. The next start rotates the replay. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a305e95a9f73201a546580764731763a6a03f4a47830f97377a35321051685071e" name="a305e95a9f73201a546580764731763a6a03f4a47830f97377a35321051685071e"></a>Closed&#160;</td><td class="fielddoc"><p>The room is being torn down. Terminal. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ac00e6a75dd5af5f7aedb46e3ee111041" name="ac00e6a75dd5af5f7aedb46e3ee111041"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac00e6a75dd5af5f7aedb46e3ee111041">&#9670;&#160;</a></span>Server_Game()</h2>
@@ -402,6 +454,43 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="af588301b637008912e1a954819d4025c" name="af588301b637008912e1a954819d4025c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af588301b637008912e1a954819d4025c">&#9670;&#160;</a></span>canTransition()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Server_Game::canTransition </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a305e95a9f73201a546580764731763a6">State</a></td>          <td class="paramname"><span class="paramname"><em>from</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a305e95a9f73201a546580764731763a6">State</a></td>          <td class="paramname"><span class="paramname"><em>to</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the machine may move from one state to another. </p>
+<p>Exposed so the transition table can be tested without a running game. </p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_af588301b637008912e1a954819d4025c_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a0c92aa12ca0fff61761960786abc2d9a" name="a0c92aa12ca0fff61761960786abc2d9a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0c92aa12ca0fff61761960786abc2d9a">&#9670;&#160;</a></span>checkJoin()</h2>
 
@@ -433,7 +522,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a0c92aa12ca0fff61761960786abc2d9a_cgraph.svg" width="100%" height="549"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a0c92aa12ca0fff61761960786abc2d9a_cgraph.svg" width="100%" height="588"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -535,7 +624,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a7a21727b805c69524bb756017333e643_cgraph.svg" width="504" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a7a21727b805c69524bb756017333e643_cgraph.svg" width="515" height="176"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -1144,6 +1233,35 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a0418ed294705478999b5fde5c3c6df91" name="a0418ed294705478999b5fde5c3c6df91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0418ed294705478999b5fde5c3c6df91">&#9670;&#160;</a></span>getRng()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../de/dba/classRNG__Abstract.html">RNG_Abstract</a> &amp; Server_Game::getRng </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The random source handed down from the owning <a class="el" href="../../db/d00/classServer.html">Server</a>. </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a0418ed294705478999b5fde5c3c6df91_cgraph.svg" width="402" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a0418ed294705478999b5fde5c3c6df91_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="ab136e90b4b77e245419995d727daceb0" name="ab136e90b4b77e245419995d727daceb0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab136e90b4b77e245419995d727daceb0">&#9670;&#160;</a></span>getRoom()</h2>
 
@@ -1442,6 +1560,36 @@ Here is the caller graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_ab706f35eb7bf97af5d06e9cb4f4d2efb_icgraph.svg" width="444" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a57079ca559d652c9ac212089fc9ed72a" name="a57079ca559d652c9ac212089fc9ed72a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57079ca559d652c9ac212089fc9ed72a">&#9670;&#160;</a></span>isGameClosed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Server_Game::isGameClosed </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a57079ca559d652c9ac212089fc9ed72a_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1861,7 +2009,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a03820f49c6252407e7f800b727832fb9_cgraph.svg" width="100%" height="420"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a03820f49c6252407e7f800b727832fb9_cgraph.svg" width="100%" height="432"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -1944,6 +2092,41 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a66bac02ce68aecfe5cd1318641e96fb3" name="a66bac02ce68aecfe5cd1318641e96fb3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66bac02ce68aecfe5cd1318641e96fb3">&#9670;&#160;</a></span>setState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Server_Game::setState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a305e95a9f73201a546580764731763a6">State</a></td>          <td class="paramname"><span class="paramname"><em>next</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a66bac02ce68aecfe5cd1318641e96fb3_cgraph.svg" width="434" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_a66bac02ce68aecfe5cd1318641e96fb3_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="ae73612c5b913ab6909fee23204585588" name="ae73612c5b913ab6909fee23204585588"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae73612c5b913ab6909fee23204585588">&#9670;&#160;</a></span>shufflePlayerSeats()</h2>
 
@@ -1961,7 +2144,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_ae73612c5b913ab6909fee23204585588_cgraph.svg" width="100%" height="536"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../df/d89/classServer__Game_ae73612c5b913ab6909fee23204585588_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -2298,50 +2481,6 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a270900006524df946340c5a6245f08ff" name="a270900006524df946340c5a6245f08ff"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a270900006524df946340c5a6245f08ff">&#9670;&#160;</a></span>firstGameStarted</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool Server_Game::firstGameStarted</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a0b0a1581e8b5425882728c94cdbc0afe" name="a0b0a1581e8b5425882728c94cdbc0afe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0b0a1581e8b5425882728c94cdbc0afe">&#9670;&#160;</a></span>gameClosed</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool Server_Game::gameClosed</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="ae0f9d79871bc0322ad74bbf894cce46d" name="ae0f9d79871bc0322ad74bbf894cce46d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae0f9d79871bc0322ad74bbf894cce46d">&#9670;&#160;</a></span>gameId</h2>
 
@@ -2380,28 +2519,6 @@ Here is the caller graph for this function:</div>
   </td>
   <td class="mlabels-right">
 <span class="mlabels"><span class="mlabel mutable">mutable</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a281a9695767ddcbbc93e9cd22e60a999" name="a281a9695767ddcbbc93e9cd22e60a999"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a281a9695767ddcbbc93e9cd22e60a999">&#9670;&#160;</a></span>gameStarted</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool Server_Game::gameStarted</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -2969,6 +3086,28 @@ Here is the caller graph for this function:</div>
       <table class="memname">
         <tr>
           <td class="memname">int Server_Game::startTimeOfThisGame</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a83441e9b4f76f63b927526830d266304" name="a83441e9b4f76f63b927526830d266304"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83441e9b4f76f63b927526830d266304">&#9670;&#160;</a></span>state</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a305e95a9f73201a546580764731763a6">State</a> Server_Game::state</td>
         </tr>
       </table>
   </td>

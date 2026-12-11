@@ -1,5 +1,6 @@
 var classReplayManager =
 [
+    [ "State", "da/de9/classReplayManager.html#a94cea10857fa8922a570a065bfdb5472", null ],
     [ "PlaybackMode", "da/de9/classReplayManager.html#a13328112f7a27b265513526c15002286", [
       [ "NORMAL_PLAYBACK", "da/de9/classReplayManager.html#a13328112f7a27b265513526c15002286a75a2a45f5cd819b640d95c14ed4e84c5", null ],
       [ "FORWARD_SKIP", "da/de9/classReplayManager.html#a13328112f7a27b265513526c15002286af71f3c35fe08faa676c316c8afbbe1a5", null ],
@@ -10,14 +11,17 @@ var classReplayManager =
     [ "eventReplayed", "da/de9/classReplayManager.html#ad53f40a28d232da1ba41b7db94a99eb9", null ],
     [ "getLastProcessedEventIndex", "da/de9/classReplayManager.html#ad3db675c4f74e08dd6eb142f4a06adec", null ],
     [ "getReplayTimeline", "da/de9/classReplayManager.html#a3a5a306ee1983f64f427cb4c1ede3a6d", null ],
+    [ "getState", "da/de9/classReplayManager.html#a68da612efed09da34312f92b54a86f85", null ],
     [ "handleBackwardsSkip", "da/de9/classReplayManager.html#adbd974a0074e4d51c41181ae946880f1", null ],
     [ "handleSkipEmptySection", "da/de9/classReplayManager.html#a263ca34ee8b4dd859bc3e18cf22252d3", null ],
     [ "processNewEvents", "da/de9/classReplayManager.html#ae78cc1d79eea4da908e116aec44dec25", null ],
     [ "processRewind", "da/de9/classReplayManager.html#afde65a10c675a130f7b4e737c1ea9ee7", null ],
+    [ "reconcileStateWithTimeline", "da/de9/classReplayManager.html#a5d1df116e82320315a460ead22176160", null ],
     [ "replayFinished", "da/de9/classReplayManager.html#a1045209c661d90fd89ea982cadf07af1", null ],
     [ "replayTimerTimeout", "da/de9/classReplayManager.html#abeab77d7d17a8f606d42906f442e100c", null ],
     [ "rewound", "da/de9/classReplayManager.html#ad2244be18e1fb84a7ef925f923c68a24", null ],
     [ "setSkipEmptySections", "da/de9/classReplayManager.html#ab7b93089dd563304d5a895a0c8feeb55", null ],
+    [ "setState", "da/de9/classReplayManager.html#a0c83558e4568741e0374ac620205a5f7", null ],
     [ "setTime", "da/de9/classReplayManager.html#abd9ea4f6f2a48ae61ca05a010cad1ebb", null ],
     [ "setTimeScaleFactor", "da/de9/classReplayManager.html#abd4d664309768a02f09d869180080e70", null ],
     [ "setTimeToEvent", "da/de9/classReplayManager.html#aa776e87867d3b848b7e5e428bd67ac29", null ],
@@ -37,5 +41,6 @@ var classReplayManager =
     [ "rewindBufferingTimer", "da/de9/classReplayManager.html#a25cec85e214830cc97beb1cdae0de7de", null ],
     [ "skipEmptySections", "da/de9/classReplayManager.html#a0b5d1786324edb109c3bf1d11a4ed570", null ],
     [ "SMALL_SKIP_MS", "da/de9/classReplayManager.html#a237da2cb0c76ca2ea6cd2479f7f71089", null ],
+    [ "state", "da/de9/classReplayManager.html#a31066437026f5ee3d1609d874a407ee7", null ],
     [ "timeScaleFactor", "da/de9/classReplayManager.html#a562b667344515115d13c7d471a713ada", null ]
 ];

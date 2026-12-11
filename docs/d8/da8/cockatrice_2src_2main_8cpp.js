@@ -7,7 +7,6 @@ var cockatrice_2src_2main_8cpp =
     [ "redactActivationUrl", "d8/da8/cockatrice_2src_2main_8cpp.html#a322c63a4a5b71366f6e1dac2579e5e3a", null ],
     [ "runCrashReportFlow", "d8/da8/cockatrice_2src_2main_8cpp.html#a7ecd2092e2222cadbc29eedadeb32186", null ],
     [ "qtTranslator", "d8/da8/cockatrice_2src_2main_8cpp.html#abacca76764ce2dfacbd0f6d821170fcd", null ],
-    [ "rng", "d8/da8/cockatrice_2src_2main_8cpp.html#ae06734e5c9e469e3675423ec86f124ef", null ],
     [ "soundEngine", "d8/da8/cockatrice_2src_2main_8cpp.html#a0bf8c3520b15e7a908298f722205eb02", null ],
     [ "themeManager", "d8/da8/cockatrice_2src_2main_8cpp.html#ac42634b1937942b16b3073a173a291cc", null ],
     [ "translationPath", "d8/da8/cockatrice_2src_2main_8cpp.html#a5478ed32ecba2ea3746feedf3a4d896e", null ],

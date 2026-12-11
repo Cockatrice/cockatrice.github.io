@@ -5,6 +5,7 @@ var classAbstractClient =
     [ "activateAccepted", "dc/d86/classAbstractClient.html#ae88350e91bfc3554217b1ef0dffd1eeb", null ],
     [ "addToListEventReceived", "dc/d86/classAbstractClient.html#a21f59edb41ad252c6c9606efc8d51a9e", null ],
     [ "buddyListReceived", "dc/d86/classAbstractClient.html#a847c2cfbfc9574b2bdfa6cd3cb60cfb5", null ],
+    [ "canTransition", "dc/d86/classAbstractClient.html#a3a067258fb1ac002ee79bad78ffd26d8", null ],
     [ "clearLatencyStats", "dc/d86/classAbstractClient.html#a24012400af1bad2608e7d5bd693c37a0", null ],
     [ "connectionClosedEventReceived", "dc/d86/classAbstractClient.html#a87cffe7b7666154c485197ea39672863", null ],
     [ "gameEventContainerReceived", "dc/d86/classAbstractClient.html#a2c81829e95e862d8223182ddff54ab59", null ],

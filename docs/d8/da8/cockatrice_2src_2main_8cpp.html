@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;master</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-11-Development-3.2.0-beta.6</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -136,7 +136,6 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d8/da8/cockatr
 <code>#include &quot;<a class="el" href="../../d4/dbc/dlg__crash__report_8h_source.html">interface/widgets/dialogs/dlg_crash_report.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../dc/df4/window__main_8h_source.html">interface/window_main.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../d7/d66/card__database_8h_source.html">libcockatrice/card/database/card_database.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="../../d9/d04/rng__abstract_8h_source.html">libcockatrice/rng/rng_abstract.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../d6/d56/single__instance__manager_8h_source.html">single_instance_manager.h</a>&quot;</code><br />
 <code>#include &quot;version_string.h&quot;</code><br />
 <code>#include &lt;QApplication&gt;</code><br />
@@ -169,12 +168,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d8/da8/cockatr
 <code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;cstdlib&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../db/d03/card__database__manager_8h_source.html">libcockatrice/card/database/card_database_manager.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="../../d3/dfe/rng__sfmt_8h_source.html">libcockatrice/rng/rng_sfmt.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d6/d0c/card__database__settings_8h_source.html">libcockatrice/settings/card_database_settings.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d5/d46/interface__settings_8h_source.html">libcockatrice/settings/interface_settings.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d8/d16/network__settings_8h_source.html">libcockatrice/settings/network_settings.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d2/d49/personal__settings_8h_source.html">libcockatrice/settings/personal_settings.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="../../db/d8f/cryptoutil_8h_source.html">libcockatrice/utility/cryptoutil.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../dc/d0c/translation__loader_8h_source.html">libcockatrice/utility/translation_loader.h</a>&gt;</code><br />
 <code>#include &lt;qlogging.h&gt;</code><br />
 <code>#include &lt;qnamespace.h&gt;</code><br />
@@ -194,7 +191,6 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:a95459f5f6bf2f4de18c7b62e60fe5a75" id="r_a95459f5f6bf2f4de18c7b62e60fe5a75"><td class="memItemLeft">QTranslator *&#160;</td><td class="memItemRight"><a class="el" href="#a95459f5f6bf2f4de18c7b62e60fe5a75">translator</a></td></tr>
 <tr class="memitem:abacca76764ce2dfacbd0f6d821170fcd" id="r_abacca76764ce2dfacbd0f6d821170fcd"><td class="memItemLeft">QTranslator *&#160;</td><td class="memItemRight"><a class="el" href="#abacca76764ce2dfacbd0f6d821170fcd">qtTranslator</a></td></tr>
-<tr class="memitem:ae06734e5c9e469e3675423ec86f124ef" id="r_ae06734e5c9e469e3675423ec86f124ef"><td class="memItemLeft"><a class="el" href="../../de/dba/classRNG__Abstract.html">RNG_Abstract</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ae06734e5c9e469e3675423ec86f124ef">rng</a></td></tr>
 <tr class="memitem:a0bf8c3520b15e7a908298f722205eb02" id="r_a0bf8c3520b15e7a908298f722205eb02"><td class="memItemLeft"><a class="el" href="../../d7/d66/classSoundEngine.html">SoundEngine</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a0bf8c3520b15e7a908298f722205eb02">soundEngine</a></td></tr>
 <tr class="memitem:aed5f9b86cbb9f58093b73c9541f55aed" id="r_aed5f9b86cbb9f58093b73c9541f55aed"><td class="memItemLeft">QSystemTrayIcon *&#160;</td><td class="memItemRight"><a class="el" href="#aed5f9b86cbb9f58093b73c9541f55aed">trayIcon</a></td></tr>
 <tr class="memitem:ac42634b1937942b16b3073a173a291cc" id="r_ac42634b1937942b16b3073a173a291cc"><td class="memItemLeft"><a class="el" href="../../da/d5a/classThemeManager.html">ThemeManager</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ac42634b1937942b16b3073a173a291cc">themeManager</a></td></tr>
@@ -423,20 +419,6 @@ Here is the caller graph for this function:</div>
       <table class="memname">
         <tr>
           <td class="memname">QTranslator * qtTranslator</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ae06734e5c9e469e3675423ec86f124ef" name="ae06734e5c9e469e3675423ec86f124ef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae06734e5c9e469e3675423ec86f124ef">&#9670;&#160;</a></span>rng</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="../../de/dba/classRNG__Abstract.html">RNG_Abstract</a>* rng</td>
         </tr>
       </table>
 </div><div class="memdoc">

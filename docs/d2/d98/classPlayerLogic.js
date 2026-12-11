@@ -69,7 +69,7 @@ var classPlayerLogic =
     [ "updateZones", "d2/d98/classPlayerLogic.html#ad8cb25aac8e739332a4c1e073bc0e19d", null ],
     [ "zoneIdChanged", "d2/d98/classPlayerLogic.html#af25c5b27d0fccbd4dadf5e5662ef22d7", null ],
     [ "active", "d2/d98/classPlayerLogic.html#abeff419a66b5bd0eaecea025a0109490", null ],
-    [ "cardsToDelete", "d2/d98/classPlayerLogic.html#ac8d860daa86d841ced6c27d5e399732b", null ],
+    [ "cardsToDelete", "d2/d98/classPlayerLogic.html#a57a20bcc54bd676fb7012466e180c317", null ],
     [ "conceded", "d2/d98/classPlayerLogic.html#ad13a6565e7eb855748e9a724202f69aa", null ],
     [ "counters", "d2/d98/classPlayerLogic.html#ab9be3b60982698191d1a3f426d6cf715", null ],
     [ "deck", "d2/d98/classPlayerLogic.html#ac7ceed1fc7f4b1aa87bd5223a9e607ee", null ],

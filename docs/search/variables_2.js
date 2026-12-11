@@ -128,7 +128,7 @@ var searchData=
   ['bulkloading_125',['bulkLoading',['../da/d3b/classUserListWidget.html#a829d839fcc567a91a28843fadb0bc162',1,'UserListWidget']]],
   ['bulletpoints_126',['bulletPoints',['../d6/d74/structBracketExplanationSection.html#a0c6efe65963848b40c31b32feafc54d1',1,'BracketExplanationSection']]],
   ['bumpsetswithcardsindecktotopcheckbox_127',['bumpSetsWithCardsInDeckToTopCheckBox',['../d8/dc5/classAppearanceSettingsPage.html#a4827e318f66e0c053738f9faa7513f31',1,'AppearanceSettingsPage']]],
-  ['button_128',['button',['../d2/dd6/classSettingsButtonWidget.html#a3e8e19ceb472f4c65fe5a163bbb591f5',1,'SettingsButtonWidget']]],
+  ['button_128',['button',['../d2/dd6/classSettingsButtonWidget.html#a3e8e19ceb472f4c65fe5a163bbb591f5',1,'SettingsButtonWidget::button'],['../dc/d33/structSegmentedChoiceWidget_1_1Segment.html#a6c0063d02ea6c466eb1773d5c35eac48',1,'SegmentedChoiceWidget::Segment::button']]],
   ['buttonbar_129',['buttonBar',['../d2/d00/classDlgTipOfTheDay.html#aa3dad571ab43eb0acaa5c6ee883a7ed8',1,'DlgTipOfTheDay']]],
   ['buttonbg_130',['buttonBg',['../d1/d10/structPopupTheme.html#ab85616ef2d962698bbaba867f7eb7a64',1,'PopupTheme']]],
   ['buttonborder_131',['buttonBorder',['../d1/d10/structPopupTheme.html#a18c3ecb62cc9c55b8eb8e0bd9a27446b',1,'PopupTheme']]],

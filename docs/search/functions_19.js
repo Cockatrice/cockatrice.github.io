@@ -141,7 +141,7 @@ var searchData=
   ['_7eservatrice_5fdatabaseinterface_138',['~Servatrice_DatabaseInterface',['../d3/d76/classServatrice__DatabaseInterface.html#ae1ea66e7e92c4cc6d7353bbf90dedd0a',1,'Servatrice_DatabaseInterface']]],
   ['_7eservatrice_5fgameserver_139',['~Servatrice_GameServer',['../d2/dcd/classServatrice__GameServer.html#a1f019247325ae55fd0e34a9df16e0d0b',1,'Servatrice_GameServer']]],
   ['_7eservatrice_5fwebsocketgameserver_140',['~Servatrice_WebsocketGameServer',['../df/daa/classServatrice__WebsocketGameServer.html#aeae81c4ea287cf6ecbd6a24c57a53f3f',1,'Servatrice_WebsocketGameServer']]],
-  ['_7eserver_141',['~Server',['../db/d00/classServer.html#ae9eed370472f511f976cc44c0eebf788',1,'Server']]],
+  ['_7eserver_141',['~Server',['../db/d00/classServer.html#af575d2e7efe3b7130dcbffc2c163f5e6',1,'Server']]],
   ['_7eserver_5fabstractparticipant_142',['~Server_AbstractParticipant',['../d0/d00/classServer__AbstractParticipant.html#a24e2735ef4b730e0b78c10ff6e0d809b',1,'Server_AbstractParticipant']]],
   ['_7eserver_5fabstractplayer_143',['~Server_AbstractPlayer',['../da/d99/classServer__AbstractPlayer.html#a6b2b56da8c2da86da4e06357e269229c',1,'Server_AbstractPlayer']]],
   ['_7eserver_5fabstractuserinterface_144',['~Server_AbstractUserInterface',['../d5/d9c/classServer__AbstractUserInterface.html#a2f212571d32042a303675864ccd4b76c',1,'Server_AbstractUserInterface']]],

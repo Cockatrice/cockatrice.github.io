@@ -230,6 +230,9 @@ var namespaces_dup =
     [ "ReleaseNotes", "d6/d5f/namespaceReleaseNotes.html", [
       [ "curated", "d6/d5f/namespaceReleaseNotes.html#af4b5e9c7aa996292a86c67667f786820", null ]
     ] ],
+    [ "ReplayPlayback", "dd/db2/namespaceReplayPlayback.html", [
+      [ "canTransition", "dd/db2/namespaceReplayPlayback.html#aee48032da97a5a2363fd65a2675f3542", null ]
+    ] ],
     [ "report_utils", "d8/d80/namespacereport__utils.html", [
       [ "fillReportTableRow", "d8/d80/namespacereport__utils.html#a021ba59ea2da67bfac06c304e3489c1f", null ],
       [ "formatReportCategory", "d8/d80/namespacereport__utils.html#aa522b2bfcaa63dfb583413958f170510", null ],
@@ -242,6 +245,9 @@ var namespaces_dup =
       [ "isValid", "d3/db6/namespaceReportCategories.html#aceba73439d053a6ffcd48dfb2c3b8fc8", null ],
       [ "keys", "d3/db6/namespaceReportCategories.html#a41ea70cf296cd8ef4d901db90fa09288", null ]
     ] ],
+    [ "SessionAuth", "d2/dc8/namespaceSessionAuth.html", [
+      [ "canTransition", "d2/dc8/namespaceSessionAuth.html#a6bc87b61e72e24aed124b69e3ea6f9b8", null ]
+    ] ],
     [ "SpoilerFile", "d2/db3/namespaceSpoilerFile.html", [
       [ "SaveResult", "d2/db3/namespaceSpoilerFile.html#a932d2c8e4a1315d00c31086128c78cb0", [
         [ "Failed", "d2/db3/namespaceSpoilerFile.html#a932d2c8e4a1315d00c31086128c78cb0ad7c8c85bf79bbe1b7188497c32c3b0ca", null ],
@@ -250,6 +256,9 @@ var namespaces_dup =
       ] ],
       [ "save", "d2/db3/namespaceSpoilerFile.html#a590aaafb2047182e4b34050bdf1e1758", null ],
       [ "validate", "d2/db3/namespaceSpoilerFile.html#a2151ec4b5d901543e6dfab315047781b", null ]
+    ] ],
+    [ "SpoilerUpdate", "df/d62/namespaceSpoilerUpdate.html", [
+      [ "canTransition", "df/d62/namespaceSpoilerUpdate.html#aaa47de96aeb7557296c72a0aa544863d", null ]
     ] ],
     [ "StatsTally", "d5/d5f/namespaceStatsTally.html", [
       [ "computeTotalPower", "d5/d5f/namespaceStatsTally.html#ab034fea6c61ce11fab9d5a6b17a3dd10", null ],
@@ -306,6 +315,9 @@ var namespaces_dup =
       [ "loadQt", "dd/df1/namespaceTranslationLoader.html#ad8d21b766707f0228bb14d162aa90b12", null ],
       [ "qtTranslationCandidates", "dd/df1/namespaceTranslationLoader.html#aa6a84a4f8eaa1f086c831ee25c7e724a", null ],
       [ "qtTranslationPaths", "dd/df1/namespaceTranslationLoader.html#a54ccd0697a271cad98b630921414c2f5", null ]
+    ] ],
+    [ "UrlParser", "d8/d55/namespaceUrlParser.html", [
+      [ "canTransition", "d8/d55/namespaceUrlParser.html#aa6df8f2a092acc24805d3f7f851053d4", null ]
     ] ],
     [ "UserDataBackup", "d2/df9/namespaceUserDataBackup.html", [
       [ "backupAtRiskPaths", "d2/df9/namespaceUserDataBackup.html#afc15d1c7dfc4ae508733d7e353b896e4", null ],

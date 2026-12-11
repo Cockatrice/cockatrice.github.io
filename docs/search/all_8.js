@@ -909,7 +909,7 @@ var searchData=
   ['downloadfile_906',['downloadFile',['../d7/d53/classSimpleDownloadFilePage.html#a7d0486600ae9896d3cf732575f63d86b',1,'SimpleDownloadFilePage']]],
   ['downloadfinished_907',['downloadFinished',['../d1/dd7/classTabDeckStorage.html#af99c07584ea8a7969515037abc16656b',1,'TabDeckStorage::downloadFinished()'],['../d6/d7d/classTabReplays.html#a79fce496927bf39e1e6087ad325c6a14',1,'TabReplays::downloadFinished()']]],
   ['downloadfromurl_908',['downloadFromURL',['../d9/dcc/classSpoilerBackgroundUpdater.html#a8a1b038257b96f8d6a4fa2caa3dc6a4d',1,'SpoilerBackgroundUpdater']]],
-  ['downloading_909',['Downloading',['../db/df5/classUpdateDownloader.html#af916ddc1c0e4812259ff5acb11126ebeac7e71badf20a04f36d11be557ceb7a5b',1,'UpdateDownloader']]],
+  ['downloading_909',['Downloading',['../db/df5/classUpdateDownloader.html#af916ddc1c0e4812259ff5acb11126ebeac7e71badf20a04f36d11be557ceb7a5b',1,'UpdateDownloader::Downloading'],['../da/d15/spoiler__update__state_8h.html#a53b275692d32e62a334030c1ff230e7cac7e71badf20a04f36d11be557ceb7a5b',1,'Downloading:&#160;spoiler_update_state.h']]],
   ['downloading_910',['downloading',['../d8/d3f/classDlgUpdate.html#a737a1e15513625c221dfc60408d91289',1,'DlgUpdate']]],
   ['downloadinprogress_911',['downloadInProgress',['../d1/d86/classDlgSharedDecksPreview.html#af5b4f9ede30d6362b7a16317d15aa38d',1,'DlgSharedDecksPreview']]],
   ['downloadmetadata_912',['downloadMetadata',['../d8/da9/classTagsPage.html#a166cf85a55ac8e19908b649fb4e075fd',1,'TagsPage']]],

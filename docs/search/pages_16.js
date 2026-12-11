@@ -8,7 +8,7 @@ var searchData=
   ['scopes_5',['Event Scopes',['../dc/d6c/protocol_server_message.html#event-scopes',1,'']]],
   ['screenshots_6',['Screenshots',['../dir_f0a5c21ac4bfbf816442c5f56f9383f7.html#screenshots',1,'']]],
   ['search_20syntax_20help_7',['Search Syntax Help',['../d0/dfc/card_search_syntax_help.html',1,'Card Search Syntax Help'],['../d0/dfc/card_search_syntax_help.html#card-search-syntax-help',1,'Card Search Syntax Help'],['../de/dec/deck_search_syntax_help.html',1,'Deck Search Syntax Help'],['../de/dec/deck_search_syntax_help.html#deck-search-syntax-help',1,'Deck Search Syntax Help']]],
-  ['see_20also_8',['See Also',['../d4/d5b/player_event_handler.html#see-also',1,'See Also'],['../db/d15/game_event_handler.html#see-also-1',1,'See Also']]],
+  ['see_20also_8',['See Also',['../db/d15/game_event_handler.html#see-also',1,'See Also'],['../d4/d5b/player_event_handler.html#see-also-1',1,'See Also']]],
   ['see_20the_20logs_9',['Step 3: See the logs',['../d2/d8f/enabling_debug_logs.html#step-3-see-the-logs',1,'']]],
   ['selecting_20a_20row_10',['Selecting a row',['../dir_f0a5c21ac4bfbf816442c5f56f9383f7.html#selecting-a-row',1,'']]],
   ['selector_11',['Selector',['../d7/d64/editing_decks_printings.html',1,'Printing Selector'],['../d7/d64/editing_decks_printings.html#using-the-printing-selector',1,'Using the Printing Selector']]],

@@ -12,9 +12,8 @@ var classTcpServerSocketInterface =
     [ "initTcpSession", "dd/d13/classTcpServerSocketInterface.html#aff7b8923211e2e50f5e841b30766bd7d", null ],
     [ "readClient", "dd/d13/classTcpServerSocketInterface.html#a3154613eadb2b50691fb77b7827fb733", null ],
     [ "writeToSocket", "dd/d13/classTcpServerSocketInterface.html#a94937d81a4f9d8fadd981e0e2b2800bc", null ],
+    [ "frameDecoder", "dd/d13/classTcpServerSocketInterface.html#a921d7a96d772364543515d02cb82ed6d", null ],
     [ "handshakeStarted", "dd/d13/classTcpServerSocketInterface.html#aad37687e6874b644331680542977a787", null ],
     [ "inputBuffer", "dd/d13/classTcpServerSocketInterface.html#a081149b3f4ce2b5ca0e1618eb092c04c", null ],
-    [ "messageInProgress", "dd/d13/classTcpServerSocketInterface.html#aa0661e2b8da4d97e78b303a09e72051b", null ],
-    [ "messageLength", "dd/d13/classTcpServerSocketInterface.html#add4f9e952bd0ce92b2b97be8fde9e599", null ],
     [ "socket", "dd/d13/classTcpServerSocketInterface.html#ad107e4e4607621b586b54fe2408f7629", null ]
 ];

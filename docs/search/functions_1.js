@@ -83,5 +83,6 @@ var searchData=
   ['buildtokentab_80',['buildTokenTab',['../db/d7a/classCardHoverWidget.html#aef4a55eea02db9a59a16555e0e9ceb07',1,'CardHoverWidget']]],
   ['buildui_81',['buildUi',['../df/d81/classUserInfoPopup.html#a9aa320cc3870a382159618961445ea66',1,'UserInfoPopup']]],
   ['bumpsetswithcardsindecktotopchanged_82',['bumpSetsWithCardsInDeckToTopChanged',['../d4/d4a/classCardsDisplaySettings.html#ae5a6729ce6cc52552b8819505730fcd1',1,'CardsDisplaySettings']]],
-  ['buttongrid_83',['ButtonGrid',['../dd/d1e/classButtonGrid.html#a691481a51b35c29da6d4a30e2ebdb857',1,'ButtonGrid']]]
+  ['buttonforid_83',['buttonForId',['../d6/d57/classSegmentedChoiceWidget.html#adb4796d0e36add89a2f3b676eb81472b',1,'SegmentedChoiceWidget']]],
+  ['buttongrid_84',['ButtonGrid',['../dd/d1e/classButtonGrid.html#a691481a51b35c29da6d4a30e2ebdb857',1,'ButtonGrid']]]
 ];

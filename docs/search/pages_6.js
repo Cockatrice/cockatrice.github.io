@@ -31,7 +31,7 @@ var searchData=
   ['choosing_20a_20layout_28',['Choosing a layout',['../dir_d93a61f84546f96b7fe4a47249a26f42.html#choosing-a-layout',1,'']]],
   ['ci_29',['Formatting and continuous integration (CI)',['../d1/d5a/contributing.html#formatting-and-continuous-integration-ci',1,'']]],
   ['class_30',['The CardDatabaseQuerier Class',['../da/d66/querying_the_card_database.html#the-carddatabasequerier-class',1,'']]],
-  ['classes_31',['Classes',['../d4/d5b/player_event_handler.html#related-classes',1,'Related Classes'],['../db/d15/game_event_handler.html#related-classes-1',1,'Related Classes']]],
+  ['classes_31',['Classes',['../db/d15/game_event_handler.html#related-classes',1,'Related Classes'],['../d4/d5b/player_event_handler.html#related-classes-1',1,'Related Classes']]],
   ['classic_20deck_20editor_32',['Classic Deck Editor',['../d3/d32/editing_decks_classic.html',1,'editing_decks']]],
   ['clear_20caches_33',['Clear Caches',['../d9/d7b/fixing_card_pictures.html#clear-caches',1,'']]],
   ['client_34',['Client',['../d9/d7b/fixing_card_pictures.html#restart-the-client',1,'Restart the Client'],['../d9/d7b/fixing_card_pictures.html#update-your-client',1,'Update Your Client']]],

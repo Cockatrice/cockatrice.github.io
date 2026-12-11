@@ -1,9 +1,16 @@
 var classServer__Game =
 [
+    [ "State", "df/d89/classServer__Game.html#a305e95a9f73201a546580764731763a6", [
+      [ "Forming", "df/d89/classServer__Game.html#a305e95a9f73201a546580764731763a6ac9705e51762c3b3ebcedc3fd38ebd0bd", null ],
+      [ "Running", "df/d89/classServer__Game.html#a305e95a9f73201a546580764731763a6a5bda814c4aedb126839228f1a3d92f09", null ],
+      [ "BetweenGames", "df/d89/classServer__Game.html#a305e95a9f73201a546580764731763a6a7c78600c45d5c26584f951635431921f", null ],
+      [ "Closed", "df/d89/classServer__Game.html#a305e95a9f73201a546580764731763a6a03f4a47830f97377a35321051685071e", null ]
+    ] ],
     [ "Server_Game", "df/d89/classServer__Game.html#ac00e6a75dd5af5f7aedb46e3ee111041", null ],
     [ "~Server_Game", "df/d89/classServer__Game.html#a688712ac5fe43e7d1f4e8655a0911969", null ],
     [ "addPlayer", "df/d89/classServer__Game.html#a9acaa755161544c4a8156f2a3b7b33c8", null ],
     [ "canSeePrivateEventsFor", "df/d89/classServer__Game.html#af6a757e25402c87cd994b48a80df81e1", null ],
+    [ "canTransition", "df/d89/classServer__Game.html#af588301b637008912e1a954819d4025c", null ],
     [ "checkJoin", "df/d89/classServer__Game.html#a0c92aa12ca0fff61761960786abc2d9a", null ],
     [ "containsUser", "df/d89/classServer__Game.html#a33c20fcaabce24aace489fc6db2a3975", null ],
     [ "createGameJoinedEvent", "df/d89/classServer__Game.html#acea57cbc97a75287ccf40305961f92c3", null ],
@@ -29,6 +36,7 @@ var classServer__Game =
     [ "getPlayer", "df/d89/classServer__Game.html#aa44baffa0425cc939d78aa2e7100a1da", null ],
     [ "getPlayerCount", "df/d89/classServer__Game.html#ab29a10e86bf358a04d0f7a73ad586e1a", null ],
     [ "getPlayers", "df/d89/classServer__Game.html#a540b85be4a6fdaab1ebb548a4d2424a5", null ],
+    [ "getRng", "df/d89/classServer__Game.html#a0418ed294705478999b5fde5c3c6df91", null ],
     [ "getRoom", "df/d89/classServer__Game.html#ab136e90b4b77e245419995d727daceb0", null ],
     [ "getSeatOrder", "df/d89/classServer__Game.html#a2e8948ed223329a6aad9db924f596f5a", null ],
     [ "getSecondsElapsed", "df/d89/classServer__Game.html#aa81ff567c7c1378ae86deaafe00544ae", null ],
@@ -40,6 +48,7 @@ var classServer__Game =
     [ "getSpectatorsNeedPassword", "df/d89/classServer__Game.html#a1b8c2b2a3d6af280525bd019b942a79d", null ],
     [ "getSpectatorsSeeEverything", "df/d89/classServer__Game.html#a35147a40d9e2c76756d09a785b5fd2fd", null ],
     [ "getStartingLifeTotal", "df/d89/classServer__Game.html#ab706f35eb7bf97af5d06e9cb4f4d2efb", null ],
+    [ "isGameClosed", "df/d89/classServer__Game.html#a57079ca559d652c9ac212089fc9ed72a", null ],
     [ "kickParticipant", "df/d89/classServer__Game.html#a90ab470c9629310d46b40db6b4deb60d", null ],
     [ "nextTurn", "df/d89/classServer__Game.html#a364c5a0716a166aea4cb7c60eaa96829", null ],
     [ "pingClockTimeout", "df/d89/classServer__Game.html#aed17a87fc8ae58787657b3b74b46a583", null ],
@@ -57,6 +66,7 @@ var classServer__Game =
     [ "setActivePhase", "df/d89/classServer__Game.html#a35e3ec2c25c0d6c25273bf08f421c00c", null ],
     [ "setActivePlayer", "df/d89/classServer__Game.html#ab7071e69dccc862692be181bc322c4d0", null ],
     [ "setDeckValidationStrategy", "df/d89/classServer__Game.html#afeafcef88f2b6d3b28e7ba5ba0e710c1", null ],
+    [ "setState", "df/d89/classServer__Game.html#a66bac02ce68aecfe5cd1318641e96fb3", null ],
     [ "shufflePlayerSeats", "df/d89/classServer__Game.html#ae73612c5b913ab6909fee23204585588", null ],
     [ "sigStartGameIfReady", "df/d89/classServer__Game.html#a9c53e80e9fcc25e5319e7e636bbab2ad", null ],
     [ "startGameIfReady", "df/d89/classServer__Game.html#a2df5b24f0b46029452f409710eeffd49", null ],
@@ -71,11 +81,8 @@ var classServer__Game =
     [ "currentReplay", "df/d89/classServer__Game.html#af3c6c8e8b21c4346224216bf31c16ea8", null ],
     [ "deckValidationStrategy", "df/d89/classServer__Game.html#acfdeaa2a31ade500469d5c81f91963d0", null ],
     [ "description", "df/d89/classServer__Game.html#a800a4ff3cdb0b41f611e38cd752dbce7", null ],
-    [ "firstGameStarted", "df/d89/classServer__Game.html#a270900006524df946340c5a6245f08ff", null ],
-    [ "gameClosed", "df/d89/classServer__Game.html#a0b0a1581e8b5425882728c94cdbc0afe", null ],
     [ "gameId", "df/d89/classServer__Game.html#ae0f9d79871bc0322ad74bbf894cce46d", null ],
     [ "gameMutex", "df/d89/classServer__Game.html#a9b5f59c90f9419c93a033410ea936c21", null ],
-    [ "gameStarted", "df/d89/classServer__Game.html#a281a9695767ddcbbc93e9cd22e60a999", null ],
     [ "gameTypes", "df/d89/classServer__Game.html#a031447b65b8d6218721eff6e07c2f91d", null ],
     [ "hostId", "df/d89/classServer__Game.html#ade0fdcc9e779b34c36ff5f64f5a5b145", null ],
     [ "inactivityCounter", "df/d89/classServer__Game.html#af46963b6f56681b26097211350cfcd9e", null ],
@@ -102,5 +109,6 @@ var classServer__Game =
     [ "startingLifeTotal", "df/d89/classServer__Game.html#a5f89ebb9373327db1fcc38881e0d4b77", null ],
     [ "startTime", "df/d89/classServer__Game.html#a3b48522246054bb1a1778ede620cc48a", null ],
     [ "startTimeOfThisGame", "df/d89/classServer__Game.html#a08230c6ffc6d733b4b90f7044668558a", null ],
+    [ "state", "df/d89/classServer__Game.html#a83441e9b4f76f63b927526830d266304", null ],
     [ "turnOrderReversed", "df/d89/classServer__Game.html#a3cc50b3b01135a7a389793ab963313a7", null ]
 ];

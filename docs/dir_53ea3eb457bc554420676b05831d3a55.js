@@ -19,5 +19,6 @@ var dir_53ea3eb457bc554420676b05831d3a55 =
     [ "server_room.h", "d1/d97/server__room_8h.html", "d1/d97/server__room_8h" ],
     [ "serverinfo_user_container.cpp", "d8/d43/serverinfo__user__container_8cpp.html", null ],
     [ "serverinfo_user_container.h", "d1/dcb/serverinfo__user__container_8h.html", "d1/dcb/serverinfo__user__container_8h" ],
+    [ "session_auth_state.h", "df/de6/session__auth__state_8h.html", "df/de6/session__auth__state_8h" ],
     [ "user_level.h", "db/da4/user__level_8h.html", null ]
 ];

@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;master</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-11-Development-3.2.0-beta.6</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -159,6 +159,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d7/d48/game__e
 <code>#include &lt;libcockatrice/protocol/pb/serverinfo_counter.pb.h&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../d6/d64/zone__names_8h_source.html">libcockatrice/utility/zone_names.h</a>&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for game_event_handler_test.cpp:</div>
 <div class="dyncontent">
@@ -185,11 +186,40 @@ Functions</h2></td></tr>
 <tr class="memitem:ab32e85ed77dfa7eb02855e485a2fee4e" id="r_ab32e85ed77dfa7eb02855e485a2fee4e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab32e85ed77dfa7eb02855e485a2fee4e">TEST</a> (GameEventHandlerTest, LeaveRemovesThePlayer)</td></tr>
 <tr class="memitem:a8672f1b813848e7bcb26683c81250427" id="r_a8672f1b813848e7bcb26683c81250427"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a8672f1b813848e7bcb26683c81250427">TEST</a> (GameEventHandlerTest, KickedSignalsGameClosed)</td></tr>
 <tr class="memitem:aae2d324ddbf768885d0c82ff8bc89599" id="r_aae2d324ddbf768885d0c82ff8bc89599"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aae2d324ddbf768885d0c82ff8bc89599">TEST</a> (GameEventHandlerTest, GameClosedMarksTheSessionClosed)</td></tr>
+<tr class="memitem:a9e7ef18985a2bb5f5d0cd7c2518b2c14" id="r_a9e7ef18985a2bb5f5d0cd7c2518b2c14"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9e7ef18985a2bb5f5d0cd7c2518b2c14">TEST</a> (GameEventHandlerTest, FirstStateOfARunningGameIsTheResume)</td></tr>
+<tr class="memitem:a425ca5d3e899d62d5c9da2bcd16cbb84" id="r_a425ca5d3e899d62d5c9da2bcd16cbb84"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a425ca5d3e899d62d5c9da2bcd16cbb84">TEST</a> (GameEventHandlerTest, AStartAfterTheStateIsKnownIsNotAResume)</td></tr>
+<tr class="memitem:a99e7230f7bc83ac525a6e980aa81dfb0" id="r_a99e7230f7bc83ac525a6e980aa81dfb0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a99e7230f7bc83ac525a6e980aa81dfb0">TEST</a> (GameEventHandlerTest, StateTransitionTable)</td></tr>
 <tr class="memitem:aeaef57b81cfaac6e3c5994b33b3eae11" id="r_aeaef57b81cfaac6e3c5994b33b3eae11"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aeaef57b81cfaac6e3c5994b33b3eae11">TEST</a> (GameEventHandlerTest, GameHostChangedMovesTheHostRole)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a425ca5d3e899d62d5c9da2bcd16cbb84" name="a425ca5d3e899d62d5c9da2bcd16cbb84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a425ca5d3e899d62d5c9da2bcd16cbb84">&#9670;&#160;</a></span>TEST() <span class="overload">[1/22]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST </td>
+          <td>(</td>
+          <td class="paramtype">GameEventHandlerTest</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AStartAfterTheStateIsKnownIsNotAResume</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d7/d48/game__event__handler__test_8cpp_a425ca5d3e899d62d5c9da2bcd16cbb84_cgraph.svg" width="343" height="375"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
 <a id="a6458ac94af80933522ba3bc944f80f31" name="a6458ac94af80933522ba3bc944f80f31"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6458ac94af80933522ba3bc944f80f31">&#9670;&#160;</a></span>TEST() <span class="overload">[1/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a6458ac94af80933522ba3bc944f80f31">&#9670;&#160;</a></span>TEST() <span class="overload">[2/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -215,7 +245,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="a7b07cfb5e5bb9a81944d8eb75bc21688" name="a7b07cfb5e5bb9a81944d8eb75bc21688"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7b07cfb5e5bb9a81944d8eb75bc21688">&#9670;&#160;</a></span>TEST() <span class="overload">[2/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b07cfb5e5bb9a81944d8eb75bc21688">&#9670;&#160;</a></span>TEST() <span class="overload">[3/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -241,7 +271,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="abd0cbff38d87d45494f8b141570f3e8b" name="abd0cbff38d87d45494f8b141570f3e8b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abd0cbff38d87d45494f8b141570f3e8b">&#9670;&#160;</a></span>TEST() <span class="overload">[3/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#abd0cbff38d87d45494f8b141570f3e8b">&#9670;&#160;</a></span>TEST() <span class="overload">[4/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -267,7 +297,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="acd0176bb0549cbf5f4f4a523ef2e2ccd" name="acd0176bb0549cbf5f4f4a523ef2e2ccd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acd0176bb0549cbf5f4f4a523ef2e2ccd">&#9670;&#160;</a></span>TEST() <span class="overload">[4/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#acd0176bb0549cbf5f4f4a523ef2e2ccd">&#9670;&#160;</a></span>TEST() <span class="overload">[5/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -293,7 +323,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="a9426f8f67039f78e5b54078cb851b202" name="a9426f8f67039f78e5b54078cb851b202"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9426f8f67039f78e5b54078cb851b202">&#9670;&#160;</a></span>TEST() <span class="overload">[5/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a9426f8f67039f78e5b54078cb851b202">&#9670;&#160;</a></span>TEST() <span class="overload">[6/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -319,7 +349,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="a2cf147b8d535487f8d9eb2fc4a381e96" name="a2cf147b8d535487f8d9eb2fc4a381e96"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2cf147b8d535487f8d9eb2fc4a381e96">&#9670;&#160;</a></span>TEST() <span class="overload">[6/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2cf147b8d535487f8d9eb2fc4a381e96">&#9670;&#160;</a></span>TEST() <span class="overload">[7/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -345,7 +375,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="a0099e0cfe7f7ce70a55cd0537590d9a5" name="a0099e0cfe7f7ce70a55cd0537590d9a5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0099e0cfe7f7ce70a55cd0537590d9a5">&#9670;&#160;</a></span>TEST() <span class="overload">[7/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a0099e0cfe7f7ce70a55cd0537590d9a5">&#9670;&#160;</a></span>TEST() <span class="overload">[8/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -370,8 +400,34 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
+<a id="a9e7ef18985a2bb5f5d0cd7c2518b2c14" name="a9e7ef18985a2bb5f5d0cd7c2518b2c14"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e7ef18985a2bb5f5d0cd7c2518b2c14">&#9670;&#160;</a></span>TEST() <span class="overload">[9/22]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST </td>
+          <td>(</td>
+          <td class="paramtype">GameEventHandlerTest</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">FirstStateOfARunningGameIsTheResume</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d7/d48/game__event__handler__test_8cpp_a9e7ef18985a2bb5f5d0cd7c2518b2c14_cgraph.svg" width="343" height="375"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
 <a id="ab2d73e734276a05448fe398db6d36ae7" name="ab2d73e734276a05448fe398db6d36ae7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab2d73e734276a05448fe398db6d36ae7">&#9670;&#160;</a></span>TEST() <span class="overload">[8/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2d73e734276a05448fe398db6d36ae7">&#9670;&#160;</a></span>TEST() <span class="overload">[10/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -397,7 +453,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="aae2d324ddbf768885d0c82ff8bc89599" name="aae2d324ddbf768885d0c82ff8bc89599"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aae2d324ddbf768885d0c82ff8bc89599">&#9670;&#160;</a></span>TEST() <span class="overload">[9/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aae2d324ddbf768885d0c82ff8bc89599">&#9670;&#160;</a></span>TEST() <span class="overload">[11/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -423,7 +479,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="aeaef57b81cfaac6e3c5994b33b3eae11" name="aeaef57b81cfaac6e3c5994b33b3eae11"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeaef57b81cfaac6e3c5994b33b3eae11">&#9670;&#160;</a></span>TEST() <span class="overload">[10/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aeaef57b81cfaac6e3c5994b33b3eae11">&#9670;&#160;</a></span>TEST() <span class="overload">[12/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -449,7 +505,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="a8672f1b813848e7bcb26683c81250427" name="a8672f1b813848e7bcb26683c81250427"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8672f1b813848e7bcb26683c81250427">&#9670;&#160;</a></span>TEST() <span class="overload">[11/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8672f1b813848e7bcb26683c81250427">&#9670;&#160;</a></span>TEST() <span class="overload">[13/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -475,7 +531,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="ab32e85ed77dfa7eb02855e485a2fee4e" name="ab32e85ed77dfa7eb02855e485a2fee4e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab32e85ed77dfa7eb02855e485a2fee4e">&#9670;&#160;</a></span>TEST() <span class="overload">[12/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab32e85ed77dfa7eb02855e485a2fee4e">&#9670;&#160;</a></span>TEST() <span class="overload">[14/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -501,7 +557,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="a84d4757717ea2a01dccb06d3fc3a0379" name="a84d4757717ea2a01dccb06d3fc3a0379"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a84d4757717ea2a01dccb06d3fc3a0379">&#9670;&#160;</a></span>TEST() <span class="overload">[13/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a84d4757717ea2a01dccb06d3fc3a0379">&#9670;&#160;</a></span>TEST() <span class="overload">[15/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -527,7 +583,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="adc41f121c3ceea0cc689a962a115dd45" name="adc41f121c3ceea0cc689a962a115dd45"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adc41f121c3ceea0cc689a962a115dd45">&#9670;&#160;</a></span>TEST() <span class="overload">[14/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#adc41f121c3ceea0cc689a962a115dd45">&#9670;&#160;</a></span>TEST() <span class="overload">[16/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -553,7 +609,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="abf01992afbd476bca8e8a90242d3f2d0" name="abf01992afbd476bca8e8a90242d3f2d0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abf01992afbd476bca8e8a90242d3f2d0">&#9670;&#160;</a></span>TEST() <span class="overload">[15/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#abf01992afbd476bca8e8a90242d3f2d0">&#9670;&#160;</a></span>TEST() <span class="overload">[17/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -579,7 +635,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="a17c9fe7c7faf3d5b1e2bc632f5b359f4" name="a17c9fe7c7faf3d5b1e2bc632f5b359f4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a17c9fe7c7faf3d5b1e2bc632f5b359f4">&#9670;&#160;</a></span>TEST() <span class="overload">[16/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a17c9fe7c7faf3d5b1e2bc632f5b359f4">&#9670;&#160;</a></span>TEST() <span class="overload">[18/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -605,7 +661,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="a0506f6f0af178fded73db8b449d86cd6" name="a0506f6f0af178fded73db8b449d86cd6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0506f6f0af178fded73db8b449d86cd6">&#9670;&#160;</a></span>TEST() <span class="overload">[17/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a0506f6f0af178fded73db8b449d86cd6">&#9670;&#160;</a></span>TEST() <span class="overload">[19/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -631,7 +687,7 @@ Here is the call graph for this function:</div>
 </div>
 </div>
 <a id="a744d20265127b34043e95b319f1c0ae0" name="a744d20265127b34043e95b319f1c0ae0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a744d20265127b34043e95b319f1c0ae0">&#9670;&#160;</a></span>TEST() <span class="overload">[18/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a744d20265127b34043e95b319f1c0ae0">&#9670;&#160;</a></span>TEST() <span class="overload">[20/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -656,8 +712,34 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
+<a id="a99e7230f7bc83ac525a6e980aa81dfb0" name="a99e7230f7bc83ac525a6e980aa81dfb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99e7230f7bc83ac525a6e980aa81dfb0">&#9670;&#160;</a></span>TEST() <span class="overload">[21/22]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST </td>
+          <td>(</td>
+          <td class="paramtype">GameEventHandlerTest</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">StateTransitionTable</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d7/d48/game__event__handler__test_8cpp_a99e7230f7bc83ac525a6e980aa81dfb0_cgraph.svg" width="300" height="115"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
 <a id="aa4275544e1def18c688deb955933f5c1" name="aa4275544e1def18c688deb955933f5c1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa4275544e1def18c688deb955933f5c1">&#9670;&#160;</a></span>TEST() <span class="overload">[19/19]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4275544e1def18c688deb955933f5c1">&#9670;&#160;</a></span>TEST() <span class="overload">[22/22]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

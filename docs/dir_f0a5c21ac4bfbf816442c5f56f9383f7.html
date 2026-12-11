@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;master</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-11-Development-3.2.0-beta.6</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -226,6 +226,7 @@ Screenshots</h1>
 <div class="line">&lt;<span class="keywordtype">event</span> <span class="keyword">widget</span>=<span class="stringliteral">&quot;MainWindow&quot;</span> <span class="keyword">command</span>=<span class="stringliteral">&quot;dumpTree&quot;</span> <span class="keyword">arguments</span>=<span class="stringliteral">&quot;$COCKATRICE_SCREENSHOT_DIR/widget-tree.txt&quot;</span> /&gt;</div>
 </div><!-- fragment --><p>The addressed widget is what gets grabbed, so <span class="tt"><a class="el" href="d6/d1a/classMainWindow.html">MainWindow</a></span> is the whole window and a panel's path is that panel. The format comes from the file extension. A path with no known extension is a test failure.</p>
 <p>Capture at a fixed, generous size. <span class="tt">1920x1080</span> is a safe default, and narrower windows clip columns of wide tables. A headless run renders through the offscreen platform, so the palette and layout are the real ones, but <span class="tt">raise()</span>, keyboard-grab and <span class="tt">propagateSizeHints()</span> warnings on stderr are normal.</p>
+<p>Capture scripts that exist only to produce images for a PR, or that change saved settings, live in <span class="tt">tests_gui/labs/</span>. <span class="tt">run_test.sh</span> and its <span class="tt">--all</span> glob do not pick them up; run one explicitly when a PR needs fresh screenshots.</p>
 <h2 class="doxsection"><a class="anchor" id="waiting-for-a-server"></a>
 Waiting for a server</h2>
 <p><span class="tt">pause</span> blocks, so a reply that has to arrive over the network never does. Use <span class="tt">process_events</span> with a budget that covers the round trip:</p>

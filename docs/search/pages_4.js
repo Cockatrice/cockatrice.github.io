@@ -15,7 +15,7 @@ var searchData=
   ['add_20it_20to_20the_20config_12',['2. Create the Discord webhook and add it to the config',['../dir_7bfb512e87101b177eb3569817b9fc67.html#autotoc_md2-create-the-discord-webhook-and-add-it-to-the-config',1,'']]],
   ['adding_20cards_13',['Adding Cards',['../d3/d32/editing_decks_classic.html#adding-cards',1,'Adding Cards'],['../de/d6e/editing_decks_visual.html#adding-cards-1',1,'Adding Cards']]],
   ['adding_20translations_20for_20translators_14',['Adding Translations (for translators)',['../d1/d5a/contributing.html#adding-translations-for-translators',1,'']]],
-  ['also_15',['Also',['../d4/d5b/player_event_handler.html#see-also',1,'See Also'],['../db/d15/game_event_handler.html#see-also-1',1,'See Also']]],
+  ['also_15',['Also',['../db/d15/game_event_handler.html#see-also',1,'See Also'],['../d4/d5b/player_event_handler.html#see-also-1',1,'See Also']]],
   ['an_20online_20service_16',['an online service',['../d0/d51/exporting_decks.html#from-an-online-service',1,'From an online service'],['../db/d91/importing_decks.html#from-an-online-service-1',1,'From an online service']]],
   ['analytics_17',['Deck Analytics',['../de/d6e/editing_decks_visual.html#deck-analytics',1,'']]],
   ['and_20add_20it_20to_20the_20config_18',['2. Create the Discord webhook and add it to the config',['../dir_7bfb512e87101b177eb3569817b9fc67.html#autotoc_md2-create-the-discord-webhook-and-add-it-to-the-config',1,'']]],

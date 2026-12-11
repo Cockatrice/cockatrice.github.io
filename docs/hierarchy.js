@@ -1234,6 +1234,7 @@ var hierarchy =
       [ "CompactPushButton", "d1/df1/classCompactPushButton.html", null ],
       [ "DynamicFontSizePushButton", "dd/d56/classDynamicFontSizePushButton.html", null ],
       [ "HomeStyledButton", "d4/d42/classHomeStyledButton.html", null ],
+      [ "SegmentButton", "d3/d7d/classSegmentButton.html", null ],
       [ "ToggleButton", "d0/d90/classToggleButton.html", null ]
     ] ],
     [ "QRubberBand", null, [
@@ -1428,6 +1429,7 @@ var hierarchy =
       [ "ReplayWidget", "d4/da2/classReplayWidget.html", null ],
       [ "ResizablePanel", "dc/dde/classResizablePanel.html", null ],
       [ "SegmentedBarWidget", "d9/d18/classSegmentedBarWidget.html", null ],
+      [ "SegmentedChoiceWidget", "d6/d57/classSegmentedChoiceWidget.html", null ],
       [ "SequenceEdit", "d3/d0a/classSequenceEdit.html", null ],
       [ "SetEntryWidget", "d4/d56/classSetEntryWidget.html", null ],
       [ "SetNameAndCollectorsNumberDisplayWidget", "d9/da6/classSetNameAndCollectorsNumberDisplayWidget.html", null ],
@@ -1622,6 +1624,7 @@ var hierarchy =
     [ "ScopedPluginPathHiding", "d9/d08/classScopedPluginPathHiding.html", null ],
     [ "CardSearchModel::SearchResult", "df/d87/structCardSearchModel_1_1SearchResult.html", null ],
     [ "SegmentedBarWidget::Segment", "d2/d89/structSegmentedBarWidget_1_1Segment.html", null ],
+    [ "SegmentedChoiceWidget::Segment", "dc/d33/structSegmentedChoiceWidget_1_1Segment.html", null ],
     [ "Server_Arrow", "df/d3b/classServer__Arrow.html", null ],
     [ "Server_CardZone", "dc/d3a/classServer__CardZone.html", null ],
     [ "Server_Counter", "d6/dcc/classServer__Counter.html", null ],
@@ -1760,6 +1763,7 @@ var hierarchy =
     [ "SideboardPlan", "dc/d8b/classSideboardPlan.html", null ],
     [ "peg::PackratCache::Slot", "d9/d8f/structpeg_1_1PackratCache_1_1Slot.html", null ],
     [ "peg::Context::Snapshot", "dd/de0/structpeg_1_1Context_1_1Snapshot.html", null ],
+    [ "SocketFrameDecoder", "da/d19/classSocketFrameDecoder.html", null ],
     [ "SplitCardPart", "d5/d45/classSplitCardPart.html", null ],
     [ "SelectZone::StackLayoutParams", "d0/d19/structSelectZone_1_1StackLayoutParams.html", null ],
     [ "LagMonitor::StallRecord", "d0/df7/structLagMonitor_1_1StallRecord.html", null ],

@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;master</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-11-Development-3.2.0-beta.6</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -279,10 +279,9 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a637c79cd94871ae4a23d1b47f0bb4298" id="r_a637c79cd94871ae4a23d1b47f0bb4298"><td class="memItemLeft">QElapsedTimer&#160;</td><td class="memItemRight"><a class="el" href="#a637c79cd94871ae4a23d1b47f0bb4298">sinceLastData</a></td></tr>
 <tr class="memdesc:a637c79cd94871ae4a23d1b47f0bb4298"><td class="mdescLeft">&#160;</td><td class="mdescRight">Monotonic time of the last inbound data; invalid until the transport connects.  <br /></td></tr>
 <tr class="memitem:ae83aeff84aec4a69ba37c2a3e27aa671" id="r_ae83aeff84aec4a69ba37c2a3e27aa671"><td class="memItemLeft">QByteArray&#160;</td><td class="memItemRight"><a class="el" href="#ae83aeff84aec4a69ba37c2a3e27aa671">inputBuffer</a></td></tr>
-<tr class="memitem:a7c36c7c539a666829a3cfbaf3d33f348" id="r_a7c36c7c539a666829a3cfbaf3d33f348"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7c36c7c539a666829a3cfbaf3d33f348">messageInProgress</a></td></tr>
+<tr class="memitem:ac3bf9535548009700761a8b3647908de" id="r_ac3bf9535548009700761a8b3647908de"><td class="memItemLeft"><a class="el" href="../../da/d19/classSocketFrameDecoder.html">SocketFrameDecoder</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac3bf9535548009700761a8b3647908de">frameDecoder</a></td></tr>
 <tr class="memitem:a44170334a31e9794fc8cf0e3fcdf2f26" id="r_a44170334a31e9794fc8cf0e3fcdf2f26"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a44170334a31e9794fc8cf0e3fcdf2f26">handshakeStarted</a></td></tr>
 <tr class="memitem:a3738dd28180989a557a3417e417cf7b6" id="r_a3738dd28180989a557a3417e417cf7b6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3738dd28180989a557a3417e417cf7b6">usingWebSocket</a></td></tr>
-<tr class="memitem:aee29acf1e71e072c65290c4c59269e40" id="r_aee29acf1e71e072c65290c4c59269e40"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aee29acf1e71e072c65290c4c59269e40">messageLength</a></td></tr>
 <tr class="memitem:a6bb0cc338cb5e8575f6e0a224ea65dd9" id="r_a6bb0cc338cb5e8575f6e0a224ea65dd9"><td class="memItemLeft">QTimer *&#160;</td><td class="memItemRight"><a class="el" href="#a6bb0cc338cb5e8575f6e0a224ea65dd9">timer</a></td></tr>
 <tr class="memitem:a96b6918942af86845b9736d83f3ae355" id="r_a96b6918942af86845b9736d83f3ae355"><td class="memItemLeft">QTcpSocket *&#160;</td><td class="memItemRight"><a class="el" href="#a96b6918942af86845b9736d83f3ae355">socket</a></td></tr>
 <tr class="memitem:a7a22fa82d127d27a5c27e89a6a2cba09" id="r_a7a22fa82d127d27a5c27e89a6a2cba09"><td class="memItemLeft">QWebSocket *&#160;</td><td class="memItemRight"><a class="el" href="#a7a22fa82d127d27a5c27e89a6a2cba09">websocket</a></td></tr>
@@ -300,6 +299,8 @@ Private Attributes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pub_static_methods_classAbstractClient"><td colspan="2">Static Public Member Functions inherited from <a class="el" href="../../dc/d86/classAbstractClient.html">AbstractClient</a></td></tr>
+<tr class="memitem:a3a067258fb1ac002ee79bad78ffd26d8 pub_static_methods_classAbstractClient" id="r_a3a067258fb1ac002ee79bad78ffd26d8"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="../../dc/d86/classAbstractClient.html#a3a067258fb1ac002ee79bad78ffd26d8">canTransition</a> (<a class="el" href="../../d5/db3/abstract__client_8h.html#a7e5fc64e45e1ab3af52e22eaf1c1bfc4">ClientStatus</a> from, <a class="el" href="../../d5/db3/abstract__client_8h.html#a7e5fc64e45e1ab3af52e22eaf1c1bfc4">ClientStatus</a> to)</td></tr>
+<tr class="memdesc:a3a067258fb1ac002ee79bad78ffd26d8 pub_static_methods_classAbstractClient"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the machine may move from one stage to another.  <br /></td></tr>
 <tr class="memitem:afd7538b953c3e9d204b68d076b0c6ab1 pub_static_methods_classAbstractClient" id="r_afd7538b953c3e9d204b68d076b0c6ab1"><td class="memItemLeft">static <a class="el" href="../../d8/d62/classPendingCommand.html">PendingCommand</a> *&#160;</td><td class="memItemRight"><a class="el" href="../../dc/d86/classAbstractClient.html#afd7538b953c3e9d204b68d076b0c6ab1">prepareSessionCommand</a> (const ::google::protobuf::Message &amp;cmd)</td></tr>
 <tr class="memitem:af3098410ec984a9b66bf3842abeda6d2 pub_static_methods_classAbstractClient" id="r_af3098410ec984a9b66bf3842abeda6d2"><td class="memItemLeft">static <a class="el" href="../../d8/d62/classPendingCommand.html">PendingCommand</a> *&#160;</td><td class="memItemRight"><a class="el" href="../../dc/d86/classAbstractClient.html#af3098410ec984a9b66bf3842abeda6d2">prepareRoomCommand</a> (const ::google::protobuf::Message &amp;cmd, int roomId)</td></tr>
 <tr class="memitem:a97c51fb4e9c873beb87665e2fc577b76 pub_static_methods_classAbstractClient" id="r_a97c51fb4e9c873beb87665e2fc577b76"><td class="memItemLeft">static <a class="el" href="../../d8/d62/classPendingCommand.html">PendingCommand</a> *&#160;</td><td class="memItemRight"><a class="el" href="../../dc/d86/classAbstractClient.html#a97c51fb4e9c873beb87665e2fc577b76">prepareModeratorCommand</a> (const ::google::protobuf::Message &amp;cmd)</td></tr>
@@ -387,7 +388,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_ad61e17b24b75ddd9593fe51dba1fe13d_cgraph.svg" width="100%" height="419"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_ad61e17b24b75ddd9593fe51dba1fe13d_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -715,7 +716,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a6de6c2005393b981dbcea37272165414_cgraph.svg" width="100%" height="419"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a6de6c2005393b981dbcea37272165414_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -803,7 +804,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a8227897821016665c8a6daf9234ff07a_cgraph.svg" width="100%" height="419"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a8227897821016665c8a6daf9234ff07a_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -838,7 +839,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a56ea6b47926ac4e966ecde03108e3559_cgraph.svg" width="100%" height="419"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a56ea6b47926ac4e966ecde03108e3559_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -974,7 +975,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a4ff7b1be6ca1bf72883d4da10fa8a4cc_cgraph.svg" width="100%" height="419"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a4ff7b1be6ca1bf72883d4da10fa8a4cc_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -1018,7 +1019,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_adca6b6ed7ca05254884d6386ce25940b_cgraph.svg" width="100%" height="419"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_adca6b6ed7ca05254884d6386ce25940b_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -1102,7 +1103,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a86ebfd247122c1f134fd148e8641e3b5_cgraph.svg" width="100%" height="419"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a86ebfd247122c1f134fd148e8641e3b5_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -1156,7 +1157,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_aca9cb066bf256d71ff4256a73d4d5a3d_cgraph.svg" width="100%" height="419"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_aca9cb066bf256d71ff4256a73d4d5a3d_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -1602,7 +1603,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a3782282519793c52ca08d30e164208ca_cgraph.svg" width="100%" height="519"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a3782282519793c52ca08d30e164208ca_cgraph.svg" width="100%" height="534"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -1871,7 +1872,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a39edfa79d8e7631bfaf1f38647913e37_cgraph.svg" width="100%" height="558"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a39edfa79d8e7631bfaf1f38647913e37_cgraph.svg" width="100%" height="573"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -2691,7 +2692,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a8710dd4fe1b46922cfd73f7ac710fe0a_cgraph.svg" width="100%" height="519"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a8710dd4fe1b46922cfd73f7ac710fe0a_cgraph.svg" width="100%" height="534"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -2726,7 +2727,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_aa873bed64ed305fcf985c76aaeaf9b37_cgraph.svg" width="100%" height="519"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_aa873bed64ed305fcf985c76aaeaf9b37_cgraph.svg" width="100%" height="534"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -2795,7 +2796,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_ab9ed10532e0f6bdbeb5a6b0bb078a960_cgraph.svg" width="100%" height="506"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_ab9ed10532e0f6bdbeb5a6b0bb078a960_cgraph.svg" width="100%" height="521"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -2871,7 +2872,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a74c8c7891d361a88a2c90978ca111706_cgraph.svg" width="100%" height="558"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d53/classRemoteClient_a74c8c7891d361a88a2c90978ca111706_cgraph.svg" width="100%" height="573"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -3044,6 +3045,28 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="ac3bf9535548009700761a8b3647908de" name="ac3bf9535548009700761a8b3647908de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3bf9535548009700761a8b3647908de">&#9670;&#160;</a></span>frameDecoder</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../da/d19/classSocketFrameDecoder.html">SocketFrameDecoder</a> RemoteClient::frameDecoder</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a44170334a31e9794fc8cf0e3fcdf2f26" name="a44170334a31e9794fc8cf0e3fcdf2f26"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a44170334a31e9794fc8cf0e3fcdf2f26">&#9670;&#160;</a></span>handshakeStarted</h2>
 
@@ -3175,50 +3198,6 @@ Here is the caller graph for this function:</div>
 </div><div class="memdoc">
 
 <p>Liveness and per-command limits in milliseconds, fixed at construction. </p>
-
-</div>
-</div>
-<a id="a7c36c7c539a666829a3cfbaf3d33f348" name="a7c36c7c539a666829a3cfbaf3d33f348"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7c36c7c539a666829a3cfbaf3d33f348">&#9670;&#160;</a></span>messageInProgress</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool RemoteClient::messageInProgress</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aee29acf1e71e072c65290c4c59269e40" name="aee29acf1e71e072c65290c4c59269e40"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aee29acf1e71e072c65290c4c59269e40">&#9670;&#160;</a></span>messageLength</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">int RemoteClient::messageLength</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
 
 </div>
 </div>

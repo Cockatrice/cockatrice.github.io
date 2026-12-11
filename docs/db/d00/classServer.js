@@ -1,7 +1,7 @@
 var classServer =
 [
     [ "Server", "db/d00/classServer.html#aaf98d5194faee831c6340cc736b9b879", null ],
-    [ "~Server", "db/d00/classServer.html#ae9eed370472f511f976cc44c0eebf788", null ],
+    [ "~Server", "db/d00/classServer.html#af575d2e7efe3b7130dcbffc2c163f5e6", null ],
     [ "addClient", "db/d00/classServer.html#a8f1a3803c0d49910b33dce8b6eea850d", null ],
     [ "addPersistentPlayer", "db/d00/classServer.html#a33666c211fc1a5edac79c0dfe579c502", null ],
     [ "addRoom", "db/d00/classServer.html#a79f1893e316cce06ed224fb767bb14f0", null ],
@@ -47,6 +47,7 @@ var classServer =
     [ "getPersistentPlayerReferences", "db/d00/classServer.html#aebb8ad8629c1787fbe20ea00151aa728", null ],
     [ "getRegOnlyServerEnabled", "db/d00/classServer.html#adfe5781f5009bccfc981f2c87b81fca7", null ],
     [ "getRequiredFeatures", "db/d00/classServer.html#a3a21f4db8ca75f4e35b386cd6a6be25a", null ],
+    [ "getRng", "db/d00/classServer.html#aa1113b50ba0956a70f1aa8cd463a15e4", null ],
     [ "getRooms", "db/d00/classServer.html#a490b2e13d00c34b564fc66a491e65106", null ],
     [ "getServerID", "db/d00/classServer.html#a935629c17763e02a205edfe7d6dc3d7d", null ],
     [ "getServerRequiredFeatureList", "db/d00/classServer.html#a14945b117af071bea5a3318822fd95d0", null ],
@@ -75,6 +76,7 @@ var classServer =
     [ "sendIsl_RoomEvent", "db/d00/classServer.html#af08ca7fae4454f5e29cf146cbaf3f8de", null ],
     [ "sendIsl_SessionEvent", "db/d00/classServer.html#ac812fb4e53cc5696fdf9bc34f01c02b1", null ],
     [ "setDatabaseInterface", "db/d00/classServer.html#aebcee070ce5b5291615b40fb9473bab1", null ],
+    [ "setRng", "db/d00/classServer.html#ae2fd46ad54ca8dd694e761d857467494", null ],
     [ "sigSendIslMessage", "db/d00/classServer.html#aa28ebe602475d7d26f56e047ad535dd9", null ],
     [ "clients", "db/d00/classServer.html#ab37deb1416f49d389e789aa311fdef62", null ],
     [ "clientsLock", "db/d00/classServer.html#aa2c56122788c80c1d3a0d16f514604d0", null ],
@@ -85,6 +87,7 @@ var classServer =
     [ "nextLocalGameIdMutex", "db/d00/classServer.html#ab394b8e284dbe935e2d146e1e16ffc14", null ],
     [ "persistentPlayers", "db/d00/classServer.html#a42b544cb7f0220f4ebe7918b0a8904ab", null ],
     [ "persistentPlayersLock", "db/d00/classServer.html#a215789a643f1ede10e994f6a2c0cfa95", null ],
+    [ "rng", "db/d00/classServer.html#ae0cd74392b7e9f9eaa261eb7857159a2", null ],
     [ "rooms", "db/d00/classServer.html#a92d515b40724159402494281a2cabb31", null ],
     [ "roomsLock", "db/d00/classServer.html#a7aa17366477a18015fc71d2bded63304", null ],
     [ "tcpUserCount", "db/d00/classServer.html#ad310de5b8e16f40b0740e970d3ad5036", null ],

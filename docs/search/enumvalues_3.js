@@ -66,7 +66,7 @@ var searchData=
   ['doesnotattach_63',['DoesNotAttach',['../d6/dc2/group__Cards.html#ggabc3ced840172c7b624b340e282544a4fa40c6146ad219739b0ea10f49bda3a1e7',1,'card_relation_type.h']]],
   ['done_64',['DONE',['../d6/dfc/classpqEventSource.html#a264e5e6519e245a950a498ff4e46477eadbd3c1d60a2f221e8118fcc3d531ab30',1,'pqEventSource']]],
   ['download_65',['Download',['../dd/d1d/card__update__progress_8h.html#a7c097a366913a865cefc150e0b09d892a801ab24683a4a8c433c6eb40c48bcd9d',1,'card_update_progress.h']]],
-  ['downloading_66',['Downloading',['../db/df5/classUpdateDownloader.html#af916ddc1c0e4812259ff5acb11126ebeac7e71badf20a04f36d11be557ceb7a5b',1,'UpdateDownloader']]],
+  ['downloading_66',['Downloading',['../db/df5/classUpdateDownloader.html#af916ddc1c0e4812259ff5acb11126ebeac7e71badf20a04f36d11be557ceb7a5b',1,'UpdateDownloader::Downloading'],['../da/d15/spoiler__update__state_8h.html#a53b275692d32e62a334030c1ff230e7cac7e71badf20a04f36d11be557ceb7a5b',1,'Downloading:&#160;spoiler_update_state.h']]],
   ['downloadonly_67',['DownloadOnly',['../de/d65/deck__sync__conflict_8h.html#ae55b80340240c98e3d474c39b02931baac09087d2f211c3c397566b0e95652d8b',1,'deck_sync_conflict.h']]],
   ['draw_5fcards_68',['DRAW_CARDS',['../dd/de5/structGameCommand.html#a7b8ff20e6438163dead68ec4b4116f12aae523628642c5c6b45b47a3557d66d03',1,'GameCommand::DRAW_CARDS'],['../de/d24/structGameEvent.html#ad6142321c30b15b35803d8bef1d0dc35a04afbd9eb5bc93dd058c6ed93eb01a96',1,'GameEvent::DRAW_CARDS']]],
   ['drawing_69',['Drawing',['../d2/d7a/classShortcutGroup.html#affdd23aae74fc0e49d8d79f5bc9a2ceca74116250efd8e81fcab97c474221fccd',1,'ShortcutGroup']]],

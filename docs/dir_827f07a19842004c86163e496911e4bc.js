@@ -21,6 +21,8 @@ var dir_827f07a19842004c86163e496911e4bc =
     [ "report_utils.h", "d6/d7f/report__utils_8h.html", "d6/d7f/report__utils_8h" ],
     [ "reversed_completer_model.cpp", "d5/d4b/reversed__completer__model_8cpp.html", null ],
     [ "reversed_completer_model.h", "dc/dcf/reversed__completer__model_8h.html", "dc/dcf/reversed__completer__model_8h" ],
+    [ "segmented_choice_widget.cpp", "dc/db5/segmented__choice__widget_8cpp.html", "dc/db5/segmented__choice__widget_8cpp" ],
+    [ "segmented_choice_widget.h", "df/ddf/segmented__choice__widget_8h.html", "df/ddf/segmented__choice__widget_8h" ],
     [ "sequence_edit.cpp", "d4/d4b/sequence__edit_8cpp.html", null ],
     [ "sequence_edit.h", "d5/dc6/sequence__edit_8h.html", "d5/dc6/sequence__edit_8h" ],
     [ "table_activation.cpp", "dd/d87/table__activation_8cpp.html", "dd/d87/table__activation_8cpp" ],

@@ -1,5 +1,9 @@
 var NAVTREEINDEX13 =
 {
+"d2/d16/loader__local__matching__test_8cpp.html":[5,2,0,17,38],
+"d2/d16/loader__local__matching__test_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627":[5,2,0,17,38,0],
+"d2/d1a/structCommand__SetCardCounter.html":[5,1,0,266],
+"d2/d1a/structCommand__SetCardCounter.html#a0a3ee16d8a1b93293452ab7b6c7576a6":[5,1,0,266,2],
 "d2/d1a/structCommand__SetCardCounter.html#a5f7a180cd0a6b8ca6588d204410a87d1":[5,1,0,266,4],
 "d2/d1a/structCommand__SetCardCounter.html#ab094b2b3f489efdc2784e39cd95ea87c":[5,1,0,266,1],
 "d2/d1a/structCommand__SetCardCounter.html#ad4809295ce676b093956fd849324e6d1":[5,1,0,266,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX13 =
 "d2/d23/classPlayerActions.html#afa07bfc04ec3b383ceda98d5f8bdfead":[5,1,0,714,119],
 "d2/d23/classPlayerActions.html#afaf7625cd051a4628f797589afe2c0c3":[5,1,0,714,53],
 "d2/d23/classPlayerActions.html#afbaa783b632d69dfbf97aa921ffae8da":[5,1,0,714,74],
-"d2/d23/classPlayerActions.html#afbfb42e69ec5a5cb45575e282ddd55de":[5,1,0,714,133],
-"d2/d23/classPlayerActions.html#afcafebed066ed1a52b486087d869decd":[5,1,0,714,101],
-"d2/d23/classPlayerActions.html#aff84a4fa19504cda9dd77adad8d8b8ff":[5,1,0,714,110],
-"d2/d2a/event__game__state__changed_8proto.html":[5,2,0,10,0,0,0,101],
-"d2/d2a/event__game__state__changed_8proto.html#adbedb258e13546cc707a6ebb073a3d8a":[5,2,0,10,0,0,0,101,2]
+"d2/d23/classPlayerActions.html#afbfb42e69ec5a5cb45575e282ddd55de":[5,1,0,714,133]
 };

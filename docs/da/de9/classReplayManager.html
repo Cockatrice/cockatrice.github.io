@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;master</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-11-Development-3.2.0-beta.6</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -136,6 +136,10 @@ Collaboration diagram for ReplayManager:</div>
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d5/d0b/classReplayManager__coll__graph.svg" width="599" height="480"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 <center><span class="legend">[<a target="top" href="../../graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a94cea10857fa8922a570a065bfdb5472" id="r_a94cea10857fa8922a570a065bfdb5472"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a94cea10857fa8922a570a065bfdb5472">State</a> = <a class="el" href="../../d5/d19/replay__playback__state_8h.html#a89bc6c4e552e5102fd36a646b2306963">ReplayPlaybackState</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-slots" class="groupheader"><a id="pub-slots" name="pub-slots"></a>
 Public Slots</h2></td></tr>
 <tr class="memitem:ac6d3d66c06f67992cf9f63031aacd972" id="r_ac6d3d66c06f67992cf9f63031aacd972"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac6d3d66c06f67992cf9f63031aacd972">startReplay</a> ()</td></tr>
@@ -155,6 +159,7 @@ Signals</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ad57b0f76443bc3ceb024cff0aa131cb8" id="r_ad57b0f76443bc3ceb024cff0aa131cb8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad57b0f76443bc3ceb024cff0aa131cb8">ReplayManager</a> (QObject *parent, <a class="el" href="../../d9/d75/structGameReplay.html">GameReplay</a> *replay)</td></tr>
 <tr class="memitem:a99aaa7ec7b0bbe88a2b5667dc5799420" id="r_a99aaa7ec7b0bbe88a2b5667dc5799420"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a99aaa7ec7b0bbe88a2b5667dc5799420">~ReplayManager</a> () override</td></tr>
+<tr class="memitem:a68da612efed09da34312f92b54a86f85" id="r_a68da612efed09da34312f92b54a86f85"><td class="memItemLeft"><a class="el" href="../../d5/d19/replay__playback__state_8h.html#a89bc6c4e552e5102fd36a646b2306963">State</a>&#160;</td><td class="memItemRight"><a class="el" href="#a68da612efed09da34312f92b54a86f85">getState</a> () const</td></tr>
 <tr class="memitem:a3a5a306ee1983f64f427cb4c1ede3a6d" id="r_a3a5a306ee1983f64f427cb4c1ede3a6d"><td class="memItemLeft">const <a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; int &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a3a5a306ee1983f64f427cb4c1ede3a6d">getReplayTimeline</a> () const</td></tr>
 <tr class="memitem:ad3db675c4f74e08dd6eb142f4a06adec" id="r_ad3db675c4f74e08dd6eb142f4a06adec"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ad3db675c4f74e08dd6eb142f4a06adec">getLastProcessedEventIndex</a> () const</td></tr>
 <tr class="memdesc:ad3db675c4f74e08dd6eb142f4a06adec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Index of the last event the game state has processed.  <br /></td></tr>
@@ -179,6 +184,9 @@ Private Slots</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
+<tr class="memitem:a0c83558e4568741e0374ac620205a5f7" id="r_a0c83558e4568741e0374ac620205a5f7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0c83558e4568741e0374ac620205a5f7">setState</a> (<a class="el" href="../../d5/d19/replay__playback__state_8h.html#a89bc6c4e552e5102fd36a646b2306963">State</a> next)</td></tr>
+<tr class="memitem:a5d1df116e82320315a460ead22176160" id="r_a5d1df116e82320315a460ead22176160"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5d1df116e82320315a460ead22176160">reconcileStateWithTimeline</a> ()</td></tr>
+<tr class="memdesc:a5d1df116e82320315a460ead22176160"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves Finished back to Paused when a seek leaves events to replay.  <br /></td></tr>
 <tr class="memitem:af0f5d2666baa86d0443551a73eb1a333" id="r_af0f5d2666baa86d0443551a73eb1a333"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af0f5d2666baa86d0443551a73eb1a333">skipToTime</a> (int newTime, bool doRewindBuffering, bool includeEventsAtTime=false)</td></tr>
 <tr class="memitem:adbd974a0074e4d51c41181ae946880f1" id="r_adbd974a0074e4d51c41181ae946880f1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adbd974a0074e4d51c41181ae946880f1">handleBackwardsSkip</a> (bool doRewindBuffering, bool includeEventsAtTime=false)</td></tr>
 <tr class="memdesc:adbd974a0074e4d51c41181ae946880f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handles a backwards skip in the replay timeline.  <br /></td></tr>
@@ -202,10 +210,26 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:abdb81d0cc94379d2292a7a1bb9acc2a8" id="r_abdb81d0cc94379d2292a7a1bb9acc2a8"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#abdb81d0cc94379d2292a7a1bb9acc2a8">currentProcessedTime</a> = 0</td></tr>
 <tr class="memitem:a74a4aa2f417f8de3404d51e6aa9c420d" id="r_a74a4aa2f417f8de3404d51e6aa9c420d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a74a4aa2f417f8de3404d51e6aa9c420d">currentEvent</a> = 0</td></tr>
 <tr class="memdesc:a74a4aa2f417f8de3404d51e6aa9c420d"><td class="mdescLeft">&#160;</td><td class="mdescRight">current event's index  <br /></td></tr>
+<tr class="memitem:a31066437026f5ee3d1609d874a407ee7" id="r_a31066437026f5ee3d1609d874a407ee7"><td class="memItemLeft"><a class="el" href="../../d5/d19/replay__playback__state_8h.html#a89bc6c4e552e5102fd36a646b2306963">State</a>&#160;</td><td class="memItemRight"><a class="el" href="#a31066437026f5ee3d1609d874a407ee7">state</a> = State::Paused</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This class handles all logic to do with playing back replays. </p>
-</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
+</div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
+<a id="a94cea10857fa8922a570a065bfdb5472" name="a94cea10857fa8922a570a065bfdb5472"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94cea10857fa8922a570a065bfdb5472">&#9670;&#160;</a></span>State</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="../../d5/d19/replay__playback__state_8h.html#a89bc6c4e552e5102fd36a646b2306963">ReplayManager::State</a> = <a class="el" href="../../d5/d19/replay__playback__state_8h.html#a89bc6c4e552e5102fd36a646b2306963">ReplayPlaybackState</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
 <a id="a13328112f7a27b265513526c15002286" name="a13328112f7a27b265513526c15002286"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a13328112f7a27b265513526c15002286">&#9670;&#160;</a></span>PlaybackMode</h2>
 
@@ -403,6 +427,31 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a68da612efed09da34312f92b54a86f85" name="a68da612efed09da34312f92b54a86f85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68da612efed09da34312f92b54a86f85">&#9670;&#160;</a></span>getState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d19/replay__playback__state_8h.html#a89bc6c4e552e5102fd36a646b2306963">State</a> ReplayManager::getState </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="adbd974a0074e4d51c41181ae946880f1" name="adbd974a0074e4d51c41181ae946880f1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adbd974a0074e4d51c41181ae946880f1">&#9670;&#160;</a></span>handleBackwardsSkip()</h2>
 
@@ -516,7 +565,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_ae78cc1d79eea4da908e116aec44dec25_cgraph.svg" width="499" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_ae78cc1d79eea4da908e116aec44dec25_cgraph.svg" width="100%" height="457"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -551,12 +600,49 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_afde65a10c675a130f7b4e737c1ea9ee7_cgraph.svg" width="100%" height="393"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_afde65a10c675a130f7b4e737c1ea9ee7_cgraph.svg" width="100%" height="457"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_afde65a10c675a130f7b4e737c1ea9ee7_icgraph.svg" width="100%" height="498"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a5d1df116e82320315a460ead22176160" name="a5d1df116e82320315a460ead22176160"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d1df116e82320315a460ead22176160">&#9670;&#160;</a></span>reconcileStateWithTimeline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ReplayManager::reconcileStateWithTimeline </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Moves Finished back to Paused when a seek leaves events to replay. </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_a5d1df116e82320315a460ead22176160_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_a5d1df116e82320315a460ead22176160_icgraph.svg" width="100%" height="536"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -674,6 +760,41 @@ Here is the caller graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_ab7b93089dd563304d5a895a0c8feeb55_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a0c83558e4568741e0374ac620205a5f7" name="a0c83558e4568741e0374ac620205a5f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c83558e4568741e0374ac620205a5f7">&#9670;&#160;</a></span>setState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ReplayManager::setState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d19/replay__playback__state_8h.html#a89bc6c4e552e5102fd36a646b2306963">State</a></td>          <td class="paramname"><span class="paramname"><em>next</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_a0c83558e4568741e0374ac620205a5f7_cgraph.svg" width="464" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_a0c83558e4568741e0374ac620205a5f7_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -872,6 +993,11 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_ac6d3d66c06f67992cf9f63031aacd972_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_ac6d3d66c06f67992cf9f63031aacd972_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
@@ -901,6 +1027,11 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../da/de9/classReplayManager_ad3e2bc23150728d03a8078aebc3cac04_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
@@ -1183,6 +1314,28 @@ Here is the caller graph for this function:</div>
   </td>
   <td class="mlabels-right">
 <span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a31066437026f5ee3d1609d874a407ee7" name="a31066437026f5ee3d1609d874a407ee7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31066437026f5ee3d1609d874a407ee7">&#9670;&#160;</a></span>state</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d19/replay__playback__state_8h.html#a89bc6c4e552e5102fd36a646b2306963">State</a> ReplayManager::state = State::Paused</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">

@@ -19,6 +19,7 @@ var dir_22f3dbd2c6523dbc44f741d5b9201061 =
     [ "intent_open_server_room_by_name.h", "dc/dd7/intent__open__server__room__by__name_8h.html", "dc/dd7/intent__open__server__room__by__name_8h" ],
     [ "intent_open_shared_deck.cpp", "df/db1/intent__open__shared__deck_8cpp.html", null ],
     [ "intent_open_shared_deck.h", "dc/daa/intent__open__shared__deck_8h.html", "dc/daa/intent__open__shared__deck_8h" ],
+    [ "intent_url_parser_state.h", "d0/dcc/intent__url__parser__state_8h.html", "d0/dcc/intent__url__parser__state_8h" ],
     [ "intent_wait_for_database_load.cpp", "de/d33/intent__wait__for__database__load_8cpp.html", null ],
     [ "intent_wait_for_database_load.h", "d6/dfa/intent__wait__for__database__load_8h.html", "d6/dfa/intent__wait__for__database__load_8h" ],
     [ "url_parser.cpp", "d3/d32/url__parser_8cpp.html", "d3/d32/url__parser_8cpp" ],

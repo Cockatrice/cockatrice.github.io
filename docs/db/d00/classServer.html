@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;master</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-11-Development-3.2.0-beta.6</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -142,7 +142,7 @@ Signals</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aaf98d5194faee831c6340cc736b9b879" id="r_aaf98d5194faee831c6340cc736b9b879"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aaf98d5194faee831c6340cc736b9b879">Server</a> (QObject *parent=nullptr)</td></tr>
-<tr class="memitem:ae9eed370472f511f976cc44c0eebf788" id="r_ae9eed370472f511f976cc44c0eebf788"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae9eed370472f511f976cc44c0eebf788">~Server</a> () override=default</td></tr>
+<tr class="memitem:af575d2e7efe3b7130dcbffc2c163f5e6" id="r_af575d2e7efe3b7130dcbffc2c163f5e6"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af575d2e7efe3b7130dcbffc2c163f5e6">~Server</a> () override</td></tr>
 <tr class="memitem:a5de08fbf684ccdbeb508b1fe53f38481" id="r_a5de08fbf684ccdbeb508b1fe53f38481"><td class="memItemLeft"><a class="el" href="../../d8/dc3/server_8h.html#a7343689f330031d70532c39ee54b70cd">AuthenticationResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5de08fbf684ccdbeb508b1fe53f38481">loginUser</a> (<a class="el" href="../../d0/d23/classServer__ProtocolHandler.html">Server_ProtocolHandler</a> *session, QString &amp;name, const QString &amp;password, bool passwordNeedsHash, QString &amp;reason, int &amp;secondsLeft, QString &amp;clientid, QString &amp;clientVersion, QString &amp;connectionType)</td></tr>
 <tr class="memitem:ae6405e5ad9aa11de45d5487ff6452bb4" id="r_ae6405e5ad9aa11de45d5487ff6452bb4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae6405e5ad9aa11de45d5487ff6452bb4">broadcastUserInfoUpdate</a> (<a class="el" href="../../d0/d23/classServer__ProtocolHandler.html">Server_ProtocolHandler</a> *source)</td></tr>
 <tr class="memitem:a490b2e13d00c34b564fc66a491e65106" id="r_a490b2e13d00c34b564fc66a491e65106"><td class="memItemLeft">const <a class="el" href="../../d0/d4c/classQMap.html">QMap</a>&lt; int, <a class="el" href="../../d1/d15/classServer__Room.html">Server_Room</a> * &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a490b2e13d00c34b564fc66a491e65106">getRooms</a> ()</td></tr>
@@ -188,6 +188,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a8bb6cd2411311ff0c85130d58337d94e" id="r_a8bb6cd2411311ff0c85130d58337d94e"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a8bb6cd2411311ff0c85130d58337d94e">clearFailedLogins</a> (const QString &amp;, const QString &amp;)</td></tr>
 <tr class="memdesc:a8bb6cd2411311ff0c85130d58337d94e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear any failed-login lockout for the (address, username) pair, e.g. after a successful login.  <br /></td></tr>
 <tr class="memitem:acbc52f94ef02ec5dd0a78531e5579f85" id="r_acbc52f94ef02ec5dd0a78531e5579f85"><td class="memItemLeft"><a class="el" href="../../d2/d12/classServer__DatabaseInterface.html">Server_DatabaseInterface</a> *&#160;</td><td class="memItemRight"><a class="el" href="#acbc52f94ef02ec5dd0a78531e5579f85">getDatabaseInterface</a> () const</td></tr>
+<tr class="memitem:aa1113b50ba0956a70f1aa8cd463a15e4" id="r_aa1113b50ba0956a70f1aa8cd463a15e4"><td class="memItemLeft"><a class="el" href="../../de/dba/classRNG__Abstract.html">RNG_Abstract</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aa1113b50ba0956a70f1aa8cd463a15e4">getRng</a> () const</td></tr>
+<tr class="memdesc:aa1113b50ba0956a70f1aa8cd463a15e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">The random source every game on this server draws from.  <br /></td></tr>
+<tr class="memitem:ae2fd46ad54ca8dd694e761d857467494" id="r_ae2fd46ad54ca8dd694e761d857467494"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae2fd46ad54ca8dd694e761d857467494">setRng</a> (<a class="el" href="../../de/dba/classRNG__Abstract.html">RNG_Abstract</a> *_rng)</td></tr>
+<tr class="memdesc:ae2fd46ad54ca8dd694e761d857467494"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replace the random source, e.g. with a seeded or scripted one. Takes ownership.  <br /></td></tr>
 <tr class="memitem:ab9fab8cf8b7c60aeaa4be16997e122ad" id="r_ab9fab8cf8b7c60aeaa4be16997e122ad"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ab9fab8cf8b7c60aeaa4be16997e122ad">getNextLocalGameId</a> ()</td></tr>
 <tr class="memitem:ad98f3ebec5aed55fe6ca38d92985ff72" id="r_ad98f3ebec5aed55fe6ca38d92985ff72"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad98f3ebec5aed55fe6ca38d92985ff72">sendIsl_Response</a> (const <a class="el" href="../../d1/db9/structResponse.html">Response</a> &amp;item, int serverId=-1, qint64 sessionId=-1)</td></tr>
 <tr class="memitem:ac812fb4e53cc5696fdf9bc34f01c02b1" id="r_ac812fb4e53cc5696fdf9bc34f01c02b1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac812fb4e53cc5696fdf9bc34f01c02b1">sendIsl_SessionEvent</a> (const <a class="el" href="../../d4/d0c/structSessionEvent.html">SessionEvent</a> &amp;item, int serverId=-1, qint64 sessionId=-1)</td></tr>
@@ -252,6 +256,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:ad310de5b8e16f40b0740e970d3ad5036" id="r_ad310de5b8e16f40b0740e970d3ad5036"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ad310de5b8e16f40b0740e970d3ad5036">tcpUserCount</a></td></tr>
 <tr class="memitem:ad9dbf32aa81294a5e6d0c8bb66a7e567" id="r_ad9dbf32aa81294a5e6d0c8bb66a7e567"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ad9dbf32aa81294a5e6d0c8bb66a7e567">webSocketUserCount</a></td></tr>
 <tr class="memitem:ab394b8e284dbe935e2d146e1e16ffc14" id="r_ab394b8e284dbe935e2d146e1e16ffc14"><td class="memItemLeft">QMutex&#160;</td><td class="memItemRight"><a class="el" href="#ab394b8e284dbe935e2d146e1e16ffc14">nextLocalGameIdMutex</a></td></tr>
+<tr class="memitem:ae0cd74392b7e9f9eaa261eb7857159a2" id="r_ae0cd74392b7e9f9eaa261eb7857159a2"><td class="memItemLeft">std::unique_ptr&lt; <a class="el" href="../../de/dba/classRNG__Abstract.html">RNG_Abstract</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ae0cd74392b7e9f9eaa261eb7857159a2">rng</a></td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="aaf98d5194faee831c6340cc736b9b879" name="aaf98d5194faee831c6340cc736b9b879"></a>
@@ -289,8 +294,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="ae9eed370472f511f976cc44c0eebf788" name="ae9eed370472f511f976cc44c0eebf788"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9eed370472f511f976cc44c0eebf788">&#9670;&#160;</a></span>~Server()</h2>
+<a id="af575d2e7efe3b7130dcbffc2c163f5e6" name="af575d2e7efe3b7130dcbffc2c163f5e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af575d2e7efe3b7130dcbffc2c163f5e6">&#9670;&#160;</a></span>~Server()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -314,7 +319,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d00/classServer_ae9eed370472f511f976cc44c0eebf788_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d00/classServer_af575d2e7efe3b7130dcbffc2c163f5e6_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1833,6 +1838,30 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="aa1113b50ba0956a70f1aa8cd463a15e4" name="aa1113b50ba0956a70f1aa8cd463a15e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1113b50ba0956a70f1aa8cd463a15e4">&#9670;&#160;</a></span>getRng()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../de/dba/classRNG__Abstract.html">RNG_Abstract</a> &amp; Server::getRng </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The random source every game on this server draws from. </p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d00/classServer_aa1113b50ba0956a70f1aa8cd463a15e4_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a490b2e13d00c34b564fc66a491e65106" name="a490b2e13d00c34b564fc66a491e65106"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a490b2e13d00c34b564fc66a491e65106">&#9670;&#160;</a></span>getRooms()</h2>
 
@@ -2803,6 +2832,30 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="ae2fd46ad54ca8dd694e761d857467494" name="ae2fd46ad54ca8dd694e761d857467494"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2fd46ad54ca8dd694e761d857467494">&#9670;&#160;</a></span>setRng()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Server::setRng </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/dba/classRNG__Abstract.html">RNG_Abstract</a> *</td>          <td class="paramname"><span class="paramname"><em>_rng</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Replace the random source, e.g. with a seeded or scripted one. Takes ownership. </p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../db/d00/classServer_ae2fd46ad54ca8dd694e761d857467494_icgraph.svg" width="244" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
 <a id="aa28ebe602475d7d26f56e047ad535dd9" name="aa28ebe602475d7d26f56e047ad535dd9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa28ebe602475d7d26f56e047ad535dd9">&#9670;&#160;</a></span>sigSendIslMessage</h2>
 
@@ -3030,6 +3083,28 @@ Here is the caller graph for this function:</div>
   </td>
   <td class="mlabels-right">
 <span class="mlabels"><span class="mlabel mutable">mutable</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae0cd74392b7e9f9eaa261eb7857159a2" name="ae0cd74392b7e9f9eaa261eb7857159a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0cd74392b7e9f9eaa261eb7857159a2">&#9670;&#160;</a></span>rng</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::unique_ptr&lt;<a class="el" href="../../de/dba/classRNG__Abstract.html">RNG_Abstract</a>&gt; Server::rng</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
