@@ -382,7 +382,7 @@ var searchData=
   ['localizationenabled_379',['localizationEnabled',['../db/d70/classOracleImporter.html#a30697e3ac50fb7c0b8e6aa7f6fbbfde3',1,'OracleImporter']]],
   ['localizationlanguages_380',['localizationLanguages',['../dd/dd2/classCardInfo.html#afa5ecf11b6fb90a03df543ef9489407d',1,'CardInfo']]],
   ['localizedcardentry_381',['LocalizedCardEntry',['../de/d87/structLocalizedCardEntry.html',1,'']]],
-  ['localizedchannelname_382',['localizedChannelName',['../d8/d3f/classDlgUpdate.html#a6ee5b89d4783f1a1aa703b890fb17530',1,'DlgUpdate']]],
+  ['localizedchannelname_382',['localizedChannelName',['../d3/da1/classClientUpdateWidget.html#adb37710a7ff3c054c0d6cfdd9fd80207',1,'ClientUpdateWidget']]],
   ['localizedentries_383',['localizedEntries',['../db/d70/classOracleImporter.html#af57c91cfaa9fa55480f49b0be2a0c137',1,'OracleImporter']]],
   ['localizednames_384',['localizedNames',['../dd/dd2/classCardInfo.html#a7815d6cdd97db1c0419ac59d681d9917',1,'CardInfo']]],
   ['localizedtext_385',['localizedText',['../d5/d45/classSplitCardPart.html#a3e307e5616de404d2fb11fc51d43ac64',1,'SplitCardPart']]],

@@ -7,6 +7,8 @@ var classReconnectPolicy =
     [ "budgetExhausted", "d1/d13/classReconnectPolicy.html#a70b034d5d24ea2c035bdf6ce5bc977c6", null ],
     [ "deadlineMs", "d1/d13/classReconnectPolicy.html#a508b8c75cd97cc09895ac0efe189d337", null ],
     [ "delayBeforeAttemptMs", "d1/d13/classReconnectPolicy.html#a07bb0cac7f05c17d33756c827cf86004", null ],
+    [ "remainingBudgetMs", "d1/d13/classReconnectPolicy.html#ac56a0980914a78d45d88dffc75cb91ab", null ],
+    [ "runExhausted", "d1/d13/classReconnectPolicy.html#a7076aa90d0bd1f8811f131212215d3d8", null ],
     [ "systemJitter", "d1/d13/classReconnectPolicy.html#aaa0d7df07bc57b2765b9a8b13e71eca9", null ],
     [ "BudgetMs", "d1/d13/classReconnectPolicy.html#a52fc23d76119b5b19fb51b228b380130", null ],
     [ "clock", "d1/d13/classReconnectPolicy.html#a0f7c2e2fb3794d308e957198e870619d", null ],

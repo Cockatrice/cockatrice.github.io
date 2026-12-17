@@ -26,7 +26,7 @@ var searchData=
   ['warningdialog_23',['WarningDialog',['../d4/d0d/classWarningDialog.html',1,'WarningDialog'],['../d4/d0d/classWarningDialog.html#a663f0c112d04ae81106b746e59afa8de',1,'WarningDialog::WarningDialog(const QString &amp;userName, const QString &amp;clientID, QWidget *parent=nullptr)']]],
   ['warningoption_24',['warningOption',['../d4/d0d/classWarningDialog.html#af895dabec6402434a15635f4ac5144a0',1,'WarningDialog']]],
   ['warnings_25',['warnings',['../dd/df5/classCategoryWarningCapture.html#aeb8f20109299f78803dadb6bdf992df6',1,'CategoryWarningCapture']]],
-  ['warninstalleriswaiting_26',['warnInstallerIsWaiting',['../d8/d3f/classDlgUpdate.html#abaff5c8979453c746ed7f5e5ad7f6570',1,'DlgUpdate']]],
+  ['warninstalleriswaiting_26',['warnInstallerIsWaiting',['../d3/da1/classClientUpdateWidget.html#ab56d6b2ef09aebb52c771a3ea5a5cc09',1,'ClientUpdateWidget']]],
   ['warnrequested_27',['warnRequested',['../df/d81/classUserInfoPopup.html#a12f468e0b003aa53938ceb61172091c0',1,'UserInfoPopup']]],
   ['warnscolumn_28',['warnsColumn',['../dd/d76/classAltTableDelegate.html#ac8462aed8ec445f88f9301a58431fc13',1,'AltTableDelegate']]],
   ['warnstable_29',['warnsTable',['../dd/d32/classTabAlts.html#a5f6c6562a7beebb7cc64311cf81cdf32',1,'TabAlts']]],

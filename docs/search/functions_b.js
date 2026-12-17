@@ -132,7 +132,7 @@ var searchData=
   ['localgameended_129',['localGameEnded',['../dd/d81/classTabSupervisor.html#ac0b0adf14b567736f673f25113b9d803',1,'TabSupervisor::localGameEnded()'],['../d6/d1a/classMainWindow.html#a7aee9e10e2bb6453f8f0abbaabd23a9a',1,'MainWindow::localGameEnded()']]],
   ['localgamejoined_130',['localGameJoined',['../dd/d81/classTabSupervisor.html#ad7ae9e932602258473ab1afd8e4b88a6',1,'TabSupervisor']]],
   ['localizationlanguages_131',['localizationLanguages',['../dd/dd2/classCardInfo.html#afa5ecf11b6fb90a03df543ef9489407d',1,'CardInfo']]],
-  ['localizedchannelname_132',['localizedChannelName',['../d8/d3f/classDlgUpdate.html#a6ee5b89d4783f1a1aa703b890fb17530',1,'DlgUpdate']]],
+  ['localizedchannelname_132',['localizedChannelName',['../d3/da1/classClientUpdateWidget.html#adb37710a7ff3c054c0d6cfdd9fd80207',1,'ClientUpdateWidget']]],
   ['localplayerdeckselected_133',['localPlayerDeckSelected',['../d7/db2/classGameEventHandler.html#a9bab986ec64e609845bdebaff8d6f451',1,'GameEventHandler']]],
   ['localplayerreadystatechanged_134',['localPlayerReadyStateChanged',['../d7/db2/classGameEventHandler.html#a10df6bd27269ad266de1b3a58d9c9f08',1,'GameEventHandler']]],
   ['localplayersideboardlocked_135',['localPlayerSideboardLocked',['../d7/db2/classGameEventHandler.html#aae8c6fb7131c4b7a0db58c7123ed83c5',1,'GameEventHandler']]],

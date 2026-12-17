@@ -17,7 +17,7 @@ var searchData=
   ['verifier_14',['verifier',['../dc/dbe/structPasswordVerifier.html#a741283978b5d29da5e1f2b55a5f795ee',1,'PasswordVerifier']]],
   ['version_5fno_15',['version_no',['../d4/da3/structDeckVersionInfo.html#a98e1f21c320991dbe18eccd6a367b49e',1,'DeckVersionInfo']]],
   ['versiongroupbox_16',['versionGroupBox',['../d0/d41/classGeneralSettingsPage.html#affe8c16ebbccd3f2d1bd2eecdc812a3e',1,'GeneralSettingsPage']]],
-  ['versionlabel_17',['versionLabel',['../d8/d3f/classDlgUpdate.html#ac21b81af925a7b2a9bfbf71f50a6f2e1',1,'DlgUpdate::versionLabel'],['../db/d9a/classIntroPage.html#aab708410847516ab234ab0930fc73986',1,'IntroPage::versionLabel']]],
+  ['versionlabel_17',['versionLabel',['../d3/da1/classClientUpdateWidget.html#a29698dbb9ec9a83d790d337b60772ae6',1,'ClientUpdateWidget::versionLabel'],['../db/d9a/classIntroPage.html#aab708410847516ab234ab0930fc73986',1,'IntroPage::versionLabel']]],
   ['versionno_18',['versionNo',['../dd/d92/structDeckHistoryVersion.html#add4d7ff27784a26687dfdbb745321bcc',1,'DeckHistoryVersion::versionNo'],['../d4/db2/structServer__DatabaseInterface_1_1DeckVersionRecord.html#a6447ba6caf463617b7129fd5c57d4974',1,'Server_DatabaseInterface::DeckVersionRecord::versionNo']]],
   ['versions_19',['versions',['../d4/d2e/classDlgDeckHistory.html#ad50c0304a7286d3a4fba46be99f3fc00',1,'DlgDeckHistory::versions'],['../db/d61/structResponse__DeckHistoryList.html#ac315e7544bd4aa598a4ad730c6fca243',1,'Response_DeckHistoryList::versions']]],
   ['versionslist_20',['versionsList',['../d4/d2e/classDlgDeckHistory.html#a61e4daf3b71ae924965ec1b803e59c6e',1,'DlgDeckHistory']]],

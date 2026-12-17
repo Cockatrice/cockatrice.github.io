@@ -1355,6 +1355,7 @@ var hierarchy =
       [ "CardPictureLoaderRequestStatusDisplayWidget", "db/dcd/classCardPictureLoaderRequestStatusDisplayWidget.html", null ],
       [ "CardPictureLoaderStatusBar", "d1/d8e/classCardPictureLoaderStatusBar.html", null ],
       [ "CardSizeWidget", "df/d47/classCardSizeWidget.html", null ],
+      [ "ClientUpdateWidget", "d3/da1/classClientUpdateWidget.html", null ],
       [ "ColorBar", "d1/d46/classColorBar.html", null ],
       [ "ColorIdentityWidget", "d7/d30/classColorIdentityWidget.html", null ],
       [ "ColorPie", "d9/d42/classColorPie.html", null ],
@@ -1434,6 +1435,7 @@ var hierarchy =
       [ "SetEntryWidget", "d4/d56/classSetEntryWidget.html", null ],
       [ "SetNameAndCollectorsNumberDisplayWidget", "d9/da6/classSetNameAndCollectorsNumberDisplayWidget.html", null ],
       [ "SettingsButtonWidget", "d2/dd6/classSettingsButtonWidget.html", [
+        [ "ClientUpdateQuickSettingsWidget", "d7/da7/classClientUpdateQuickSettingsWidget.html", null ],
         [ "ReplayQuickSettingsWidget", "d3/d37/classReplayQuickSettingsWidget.html", null ],
         [ "VisualDeckStorageQuickSettingsWidget", "d7/d92/classVisualDeckStorageQuickSettingsWidget.html", null ]
       ] ],
@@ -1497,6 +1499,7 @@ var hierarchy =
     [ "RateLimiter", "da/dd7/classRateLimiter.html", null ],
     [ "peg::GrammarBlob::Reader", "d8/dfc/structpeg_1_1GrammarBlob_1_1Reader.html", null ],
     [ "ReconnectPolicy", "d1/d13/classReconnectPolicy.html", null ],
+    [ "ConnectionController::ReconnectTarget", "d4/d0e/structConnectionController_1_1ReconnectTarget.html", null ],
     [ "Release", "db/d0a/classRelease.html", null ],
     [ "Server_DatabaseInterface::ReplayEntry", "db/da5/structServer__DatabaseInterface_1_1ReplayEntry.html", null ],
     [ "ReplayEventEntry", "de/d47/structReplayEventEntry.html", null ],

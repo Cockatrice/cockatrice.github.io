@@ -17,6 +17,7 @@ var dir_ff904cee2da7fc4774f8298cfe1e7610 =
     [ "server", "dir_b6678f13f2e674fd65fe1f08b8e14ad3.html", "dir_b6678f13f2e674fd65fe1f08b8e14ad3" ],
     [ "settings_page", "dir_61223312e5d500613fa4fea33474da6b.html", "dir_61223312e5d500613fa4fea33474da6b" ],
     [ "tabs", "dir_997302a10e9962ab00e284769d488188.html", "dir_997302a10e9962ab00e284769d488188" ],
+    [ "update", "dir_4f6faaac3d1df7d57b38fbb153233875.html", "dir_4f6faaac3d1df7d57b38fbb153233875" ],
     [ "utility", "dir_827f07a19842004c86163e496911e4bc.html", "dir_827f07a19842004c86163e496911e4bc" ],
     [ "visual_database_display", "dir_d1f375a61984fa4d23737ab04cddec22.html", "dir_d1f375a61984fa4d23737ab04cddec22" ],
     [ "visual_deck_editor", "dir_1984ca9e59b021f6f37be619bd1ac84d.html", "dir_1984ca9e59b021f6f37be619bd1ac84d" ],

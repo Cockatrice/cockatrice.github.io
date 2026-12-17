@@ -16,6 +16,7 @@ var classRelease =
     [ "setName", "db/d0a/classRelease.html#add0a13f9051b54451bb92aa873a5e8c1", null ],
     [ "setPublishDate", "db/d0a/classRelease.html#a9f6d5e0352984c0a534b81c279e8ed9e", null ],
     [ "BetaReleaseChannel", "db/d0a/classRelease.html#ae1127ce24f7365d500a6f2004f21c96a", null ],
+    [ "ReleaseChannel", "db/d0a/classRelease.html#ad735ff8415dcbbec354434e8b04a1702", null ],
     [ "StableReleaseChannel", "db/d0a/classRelease.html#a766907d2acecf44a80371a9d2f0647dc", null ],
     [ "changelog", "db/d0a/classRelease.html#ac87e49be2677c60e7652caaba572609e", null ],
     [ "commitHash", "db/d0a/classRelease.html#a6ed23bd95ff08ee52bfca86efbac2015", null ],

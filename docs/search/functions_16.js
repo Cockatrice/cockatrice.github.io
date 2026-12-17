@@ -7,7 +7,7 @@ var searchData=
   ['warnhistoryresponse_4',['warnHistoryResponse',['../dd/d32/classTabAlts.html#ab469d0596d4e6510a0335caf7b9baafe',1,'TabAlts']]],
   ['warningdialog_5',['WarningDialog',['../d4/d0d/classWarningDialog.html#a663f0c112d04ae81106b746e59afa8de',1,'WarningDialog']]],
   ['warnings_6',['warnings',['../dd/df5/classCategoryWarningCapture.html#aeb8f20109299f78803dadb6bdf992df6',1,'CategoryWarningCapture']]],
-  ['warninstalleriswaiting_7',['warnInstallerIsWaiting',['../d8/d3f/classDlgUpdate.html#abaff5c8979453c746ed7f5e5ad7f6570',1,'DlgUpdate']]],
+  ['warninstalleriswaiting_7',['warnInstallerIsWaiting',['../d3/da1/classClientUpdateWidget.html#ab56d6b2ef09aebb52c771a3ea5a5cc09',1,'ClientUpdateWidget']]],
   ['warnrequested_8',['warnRequested',['../df/d81/classUserInfoPopup.html#a12f468e0b003aa53938ceb61172091c0',1,'UserInfoPopup']]],
   ['warnuser_5fdialogfinished_9',['warnUser_dialogFinished',['../d7/d67/classUserContextMenu.html#a14c8d11800a7dd0a9e75b947709a686b',1,'UserContextMenu']]],
   ['warnuser_5fprocessgetwarningslistresponse_10',['warnUser_processGetWarningsListResponse',['../d7/d67/classUserContextMenu.html#a895d949638c0a8b3e08734cb0413ca96',1,'UserContextMenu']]],

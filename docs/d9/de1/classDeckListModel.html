@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-11-Development-3.2.0-beta.6</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-17-Development-3.2.0-beta.7</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -172,8 +172,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a44685d78068c6baceee1b53cc49cbf3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selects the language code for localized card names in the display role.  <br /></td></tr>
 <tr class="memitem:a42bedcaca0c194f67fd1a95884f59ff6" id="r_a42bedcaca0c194f67fd1a95884f59ff6"><td class="memItemLeft">QModelIndex&#160;</td><td class="memItemRight"><a class="el" href="#a42bedcaca0c194f67fd1a95884f59ff6">getRoot</a> () const</td></tr>
 <tr class="memdesc:a42bedcaca0c194f67fd1a95884f59ff6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the root index of the model.  <br /></td></tr>
-<tr class="memitem:a1d400b8fce69e71fffa9a5e0ae5d3df3" id="r_a1d400b8fce69e71fffa9a5e0ae5d3df3"><td class="memItemLeft">QModelIndex&#160;</td><td class="memItemRight"><a class="el" href="#a1d400b8fce69e71fffa9a5e0ae5d3df3">findCard</a> (const QString &amp;cardName, const QString &amp;zoneName, const QString &amp;providerId=&quot;&quot;, const QString &amp;cardNumber=&quot;&quot;) const</td></tr>
-<tr class="memdesc:a1d400b8fce69e71fffa9a5e0ae5d3df3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds a card by name, zone, and optional identifiers.  <br /></td></tr>
+<tr class="memitem:aa84dbc766301c482557c7a346bec4bef" id="r_aa84dbc766301c482557c7a346bec4bef"><td class="memItemLeft">QModelIndex&#160;</td><td class="memItemRight"><a class="el" href="#aa84dbc766301c482557c7a346bec4bef">findCard</a> (const QString &amp;cardName, const QString &amp;zoneName, const <a class="el" href="../../d5/d01/structPrintingRef.html">PrintingRef</a> &amp;printing={}) const</td></tr>
+<tr class="memdesc:aa84dbc766301c482557c7a346bec4bef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds a card by name, zone, and optional identifiers.  <br /></td></tr>
 <tr class="memitem:a889fd2a14a47f7433a130ac36562cb17" id="r_a889fd2a14a47f7433a130ac36562cb17"><td class="memItemLeft">QModelIndex&#160;</td><td class="memItemRight"><a class="el" href="#a889fd2a14a47f7433a130ac36562cb17">addPreferredPrintingCard</a> (const QString &amp;cardName, const QString &amp;zoneName, bool abAddAnyway)</td></tr>
 <tr class="memdesc:a889fd2a14a47f7433a130ac36562cb17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a card using the preferred printing if available.  <br /></td></tr>
 <tr class="memitem:ac31406c75864382e2499851f3c84460e" id="r_ac31406c75864382e2499851f3c84460e"><td class="memItemLeft">QModelIndex&#160;</td><td class="memItemRight"><a class="el" href="#ac31406c75864382e2499851f3c84460e">addCard</a> (const <a class="el" href="../../df/d4e/classExactCard.html">ExactCard</a> &amp;card, const QString &amp;zoneName)</td></tr>
@@ -211,11 +211,15 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a52c113839c36515c5350d8c979e00ee5" id="r_a52c113839c36515c5350d8c979e00ee5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a52c113839c36515c5350d8c979e00ee5">removeRows</a> (int row, int count, const QModelIndex &amp;parent) override</td></tr>
 <tr class="memitem:a93fc3adc648030ffc217b06ef4ce5c22" id="r_a93fc3adc648030ffc217b06ef4ce5c22"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a93fc3adc648030ffc217b06ef4ce5c22">sort</a> (int column, Qt::SortOrder order) override</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:ae909fddcbb12fdd14688e2fe243ebd24" id="r_ae909fddcbb12fdd14688e2fe243ebd24"><td class="memItemLeft">static <a class="el" href="../../d5/d01/structPrintingRef.html">PrintingRef</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae909fddcbb12fdd14688e2fe243ebd24">printingRefOf</a> (const <a class="el" href="../../d6/d90/classPrintingInfo.html">PrintingInfo</a> &amp;printingInfo)</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:aceb783126435fc113dcb903a9ef31f0f" id="r_aceb783126435fc113dcb903a9ef31f0f"><td class="memItemLeft"><a class="el" href="../../d4/d55/classInnerDecklistNode.html">InnerDecklistNode</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aceb783126435fc113dcb903a9ef31f0f">createNodeIfNeeded</a> (const QString &amp;name, <a class="el" href="../../d4/d55/classInnerDecklistNode.html">InnerDecklistNode</a> *parent)</td></tr>
 <tr class="memitem:a6da8127a70966e36d96ebf7cb4eb007d" id="r_a6da8127a70966e36d96ebf7cb4eb007d"><td class="memItemLeft">QModelIndex&#160;</td><td class="memItemRight"><a class="el" href="#a6da8127a70966e36d96ebf7cb4eb007d">nodeToIndex</a> (<a class="el" href="../../dc/dd8/classAbstractDecklistNode.html">AbstractDecklistNode</a> *node) const</td></tr>
-<tr class="memitem:acae2553ca72ba83683de08e15567f7f2" id="r_acae2553ca72ba83683de08e15567f7f2"><td class="memItemLeft"><a class="el" href="../../dd/d4f/classDecklistModelCardNode.html">DecklistModelCardNode</a> *&#160;</td><td class="memItemRight"><a class="el" href="#acae2553ca72ba83683de08e15567f7f2">findCardNode</a> (const QString &amp;cardName, const QString &amp;zoneName, const QString &amp;providerId=&quot;&quot;, const QString &amp;cardNumber=&quot;&quot;) const</td></tr>
+<tr class="memitem:a578b00219028fb35e7e2f91822e44762" id="r_a578b00219028fb35e7e2f91822e44762"><td class="memItemLeft"><a class="el" href="../../dd/d4f/classDecklistModelCardNode.html">DecklistModelCardNode</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a578b00219028fb35e7e2f91822e44762">findCardNode</a> (const QString &amp;cardName, const QString &amp;zoneName, const <a class="el" href="../../d5/d01/structPrintingRef.html">PrintingRef</a> &amp;printing) const</td></tr>
 <tr class="memitem:a0e42775d1e442263924c55f42f91bc0c" id="r_a0e42775d1e442263924c55f42f91bc0c"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0e42775d1e442263924c55f42f91bc0c">findSortedInsertRow</a> (const <a class="el" href="../../d4/d55/classInnerDecklistNode.html">InnerDecklistNode</a> *parent, const <a class="el" href="../../dd/d52/card__info_8cpp.html#a2aeb282303adffd3229122dc04327699">CardInfoPtr</a> &amp;cardInfo) const</td></tr>
 <tr class="memdesc:a0e42775d1e442263924c55f42f91bc0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines the sorted insertion row for a card.  <br /></td></tr>
 <tr class="memitem:a7fa3026290c38cedbb04425c941b20ee" id="r_a7fa3026290c38cedbb04425c941b20ee"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7fa3026290c38cedbb04425c941b20ee">emitBackgroundUpdates</a> (const QModelIndex &amp;parent)</td></tr>
@@ -933,8 +937,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="a1d400b8fce69e71fffa9a5e0ae5d3df3" name="a1d400b8fce69e71fffa9a5e0ae5d3df3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1d400b8fce69e71fffa9a5e0ae5d3df3">&#9670;&#160;</a></span>findCard()</h2>
+<a id="aa84dbc766301c482557c7a346bec4bef" name="aa84dbc766301c482557c7a346bec4bef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa84dbc766301c482557c7a346bec4bef">&#9670;&#160;</a></span>findCard()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -955,12 +959,7 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>providerId</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>cardNumber</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>&#160;) const</td>
+          <td class="paramtype">const <a class="el" href="../../d5/d01/structPrintingRef.html">PrintingRef</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>printing</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -975,8 +974,7 @@ Here is the caller graph for this function:</div>
   <table class="params">
     <tr><td class="paramname">cardName</td><td>The card's name. </td></tr>
     <tr><td class="paramname">zoneName</td><td>The zone to search in (main/side/etc.). </td></tr>
-    <tr><td class="paramname">providerId</td><td>Optional provider-specific ID. </td></tr>
-    <tr><td class="paramname">cardNumber</td><td>Optional collector number. </td></tr>
+    <tr><td class="paramname">printing</td><td>Optional printing info to match. Ignores any fields that are empty. </td></tr>
   </table>
   </dd>
 </dl>
@@ -984,18 +982,18 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_a1d400b8fce69e71fffa9a5e0ae5d3df3_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_aa84dbc766301c482557c7a346bec4bef_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_a1d400b8fce69e71fffa9a5e0ae5d3df3_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_aa84dbc766301c482557c7a346bec4bef_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
 </div>
-<a id="acae2553ca72ba83683de08e15567f7f2" name="acae2553ca72ba83683de08e15567f7f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acae2553ca72ba83683de08e15567f7f2">&#9670;&#160;</a></span>findCardNode()</h2>
+<a id="a578b00219028fb35e7e2f91822e44762" name="a578b00219028fb35e7e2f91822e44762"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a578b00219028fb35e7e2f91822e44762">&#9670;&#160;</a></span>findCardNode()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1016,12 +1014,7 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>providerId</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>cardNumber</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>&#160;) const</td>
+          <td class="paramtype">const <a class="el" href="../../d5/d01/structPrintingRef.html">PrintingRef</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>printing</em></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -1033,12 +1026,12 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_acae2553ca72ba83683de08e15567f7f2_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_a578b00219028fb35e7e2f91822e44762_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_acae2553ca72ba83683de08e15567f7f2_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_a578b00219028fb35e7e2f91822e44762_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1639,6 +1632,49 @@ Here is the call graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_abc148eac619b9e6ca14691c0d73f1395_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ae909fddcbb12fdd14688e2fe243ebd24" name="ae909fddcbb12fdd14688e2fe243ebd24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae909fddcbb12fdd14688e2fe243ebd24">&#9670;&#160;</a></span>printingRefOf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d01/structPrintingRef.html">PrintingRef</a> DeckListModel::printingRefOf </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/d90/classPrintingInfo.html">PrintingInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>printingInfo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Creates a <a class="el" href="../../d5/d01/structPrintingRef.html" title="The fields used in a decklist card entry to pinpoint a printing of a card.">PrintingRef</a> from the fields in a <a class="el" href="../../d6/d90/classPrintingInfo.html" title="Represents metadata for a specific variation of a card within a set.">PrintingInfo</a></p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">printingInfo</td><td>The printingInfo </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>A <a class="el" href="../../d5/d01/structPrintingRef.html" title="The fields used in a decklist card entry to pinpoint a printing of a card.">PrintingRef</a> of that printingInfo </dd></dl>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_ae909fddcbb12fdd14688e2fe243ebd24_cgraph.svg" width="100%" height="400"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d9/de1/classDeckListModel_ae909fddcbb12fdd14688e2fe243ebd24_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

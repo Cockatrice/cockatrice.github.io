@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-11-Development-3.2.0-beta.6</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-17-Development-3.2.0-beta.7</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -143,6 +143,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6925fe166166a4561a160754bd8717e5" id="r_a6925fe166166a4561a160754bd8717e5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6925fe166166a4561a160754bd8717e5">addSettingsWidget</a> (QWidget *toAdd) const</td></tr>
 <tr class="memitem:a3ae864e41697503427cd014b4e5f6655" id="r_a3ae864e41697503427cd014b4e5f6655"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3ae864e41697503427cd014b4e5f6655">removeSettingsWidget</a> (QWidget *toRemove) const</td></tr>
 <tr class="memitem:af619faaca025280a502384934ece2715" id="r_af619faaca025280a502384934ece2715"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af619faaca025280a502384934ece2715">adjustSizeToFitScreen</a> ()</td></tr>
+<tr class="memitem:a9a7d771aa5a45799bcb3144e254bd799" id="r_a9a7d771aa5a45799bcb3144e254bd799"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9a7d771aa5a45799bcb3144e254bd799">setContentScrollable</a> (bool scrollable)</td></tr>
+<tr class="memdesc:a9a7d771aa5a45799bcb3144e254bd799"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether oversized content gets a scroll area around it.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -157,6 +159,7 @@ Protected Attributes</h2></td></tr>
 <tr class="memitem:a7c08e8c670f4d7991c3074266bbce5b9" id="r_a7c08e8c670f4d7991c3074266bbce5b9"><td class="memItemLeft">QVBoxLayout *&#160;</td><td class="memItemRight"><a class="el" href="#a7c08e8c670f4d7991c3074266bbce5b9">containerLayout</a></td></tr>
 <tr class="memitem:a1b1472fb84aadb16d2911372792eaf35" id="r_a1b1472fb84aadb16d2911372792eaf35"><td class="memItemLeft">QScrollArea *&#160;</td><td class="memItemRight"><a class="el" href="#a1b1472fb84aadb16d2911372792eaf35">scrollArea</a> = nullptr</td></tr>
 <tr class="memitem:a953ae550aff61ea16285b39a0edad1eb" id="r_a953ae550aff61ea16285b39a0edad1eb"><td class="memItemLeft">QWidget *&#160;</td><td class="memItemRight"><a class="el" href="#a953ae550aff61ea16285b39a0edad1eb">containerWidget</a></td></tr>
+<tr class="memitem:ad0bb6cd4e284f215722b425fb489e4a7" id="r_ad0bb6cd4e284f215722b425fb489e4a7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad0bb6cd4e284f215722b425fb489e4a7">contentScrollable</a> = true</td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a13d16e33848f07c5fbc0c27762450f82" name="a13d16e33848f07c5fbc0c27762450f82"></a>
@@ -416,6 +419,39 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a9a7d771aa5a45799bcb3144e254bd799" name="a9a7d771aa5a45799bcb3144e254bd799"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a7d771aa5a45799bcb3144e254bd799">&#9670;&#160;</a></span>setContentScrollable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SettingsPopupWidget::setContentScrollable </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>scrollable</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether oversized content gets a scroll area around it. </p>
+<p>Off for a widget that already scrolls its own body, so it keeps one scrollbar and its layout instead of being cut into a viewport. </p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d1/d7d/classSettingsPopupWidget_a9a7d771aa5a45799bcb3144e254bd799_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a7c08e8c670f4d7991c3074266bbce5b9" name="a7c08e8c670f4d7991c3074266bbce5b9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7c08e8c670f4d7991c3074266bbce5b9">&#9670;&#160;</a></span>containerLayout</h2>
@@ -450,6 +486,28 @@ Here is the caller graph for this function:</div>
       <table class="memname">
         <tr>
           <td class="memname">QWidget* SettingsPopupWidget::containerWidget</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad0bb6cd4e284f215722b425fb489e4a7" name="ad0bb6cd4e284f215722b425fb489e4a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0bb6cd4e284f215722b425fb489e4a7">&#9670;&#160;</a></span>contentScrollable</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SettingsPopupWidget::contentScrollable = true</td>
         </tr>
       </table>
   </td>

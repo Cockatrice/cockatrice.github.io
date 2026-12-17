@@ -235,6 +235,8 @@ var annotated_dup =
     [ "ChatView", "dc/dea/classChatView.html", "dc/dea/classChatView" ],
     [ "CliCardDatabasePathProvider", "d5/d91/classCliCardDatabasePathProvider.html", "d5/d91/classCliCardDatabasePathProvider" ],
     [ "ClientUpdateChecker", "d3/d9f/classClientUpdateChecker.html", "d3/d9f/classClientUpdateChecker" ],
+    [ "ClientUpdateQuickSettingsWidget", "d7/da7/classClientUpdateQuickSettingsWidget.html", "d7/da7/classClientUpdateQuickSettingsWidget" ],
+    [ "ClientUpdateWidget", "d3/da1/classClientUpdateWidget.html", "d3/da1/classClientUpdateWidget" ],
     [ "CloseButton", "df/df8/classCloseButton.html", "df/df8/classCloseButton" ],
     [ "CloseHoldersResult", "d5/d50/structCloseHoldersResult.html", "d5/d50/structCloseHoldersResult" ],
     [ "CockatriceXml3Parser", "d5/dba/classCockatriceXml3Parser.html", "d5/dba/classCockatriceXml3Parser" ],

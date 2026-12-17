@@ -42,7 +42,7 @@ var searchData=
   ['normalizeanalysisurl_39',['normalizeAnalysisUrl',['../d2/d73/deck__analysis__url_8h.html#abd1b41112b3c168d6fcbc2920329462f',1,'deck_analysis_url.h']]],
   ['normalizecardname_40',['normalizeCardName',['../d9/d21/oracleimporter_8cpp.html#a72f702e6db6a3a3c7a06b389f0be3a2a',1,'oracleimporter.cpp']]],
   ['noscrollfilter_41',['NoScrollFilter',['../da/d92/classNoScrollFilter.html#a17d85f62373252a8b4a9b4ff6f581543',1,'NoScrollFilter']]],
-  ['notesshown_42',['notesShown',['../d8/d3f/classDlgUpdate.html#a54b3356ddcc276d583381f0a73c05cde',1,'DlgUpdate']]],
+  ['notesshown_42',['notesShown',['../d8/d3f/classDlgUpdate.html#a54b3356ddcc276d583381f0a73c05cde',1,'DlgUpdate::notesShown()'],['../d7/da7/classClientUpdateQuickSettingsWidget.html#ad3d8110d2abcea0f1592ee6c6190700b',1,'ClientUpdateQuickSettingsWidget::notesShown()'],['../d3/da1/classClientUpdateWidget.html#a7c72b92d7c8a5e3091f0c515541e9a7d',1,'ClientUpdateWidget::notesShown()']]],
   ['notidle_43',['notIdle',['../df/ddd/classDeckViewContainer.html#ae4fea6343deb13f6d77bae17d4cffcdc',1,'DeckViewContainer::notIdle()'],['../de/d08/classTabGame.html#ade0b13e4460c05279916d0b339e7e06a',1,'TabGame::notIdle()'],['../df/d78/classTabRoom.html#ac114fe9d507e0f731026737b850d7c03',1,'TabRoom::notIdle()']]],
   ['notifycardupdatefinishedfromtray_44',['notifyCardUpdateFinishedFromTray',['../d6/d1a/classMainWindow.html#a982bd5f537fbbf7694065923b1f97944',1,'MainWindow']]],
   ['notifychanged_45',['notifyChanged',['../dd/dd2/classCardInfo.html#abbd35a58f034dce21c62790d0e1ee61c',1,'CardInfo']]],

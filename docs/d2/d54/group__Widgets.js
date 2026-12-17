@@ -18,6 +18,8 @@ var group__Widgets =
     [ "dynamic_font_size_label.h", "d8/d2c/dynamic__font__size__label_8h.html", null ],
     [ "home_styled_button.h", "d0/d26/home__styled__button_8h.html", null ],
     [ "home_widget.h", "d9/d29/home__widget_8h.html", null ],
+    [ "client_update_quick_settings_widget.h", "d8/ddc/client__update__quick__settings__widget_8h.html", null ],
     [ "settings_button_widget.h", "d4/d5d/settings__button__widget_8h.html", null ],
-    [ "settings_popup_widget.h", "d4/d80/settings__popup__widget_8h.html", null ]
+    [ "settings_popup_widget.h", "d4/d80/settings__popup__widget_8h.html", null ],
+    [ "client_update_widget.h", "d8/d70/client__update__widget_8h.html", null ]
 ];

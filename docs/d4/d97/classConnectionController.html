@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-11-Development-3.2.0-beta.6</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-17-Development-3.2.0-beta.7</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -130,9 +130,27 @@ Inheritance diagram for ConnectionController:</div>
 <div class="dynheader">
 Collaboration diagram for ConnectionController:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/ddc/classConnectionController__coll__graph.svg" width="100%" height="596"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d2/ddc/classConnectionController__coll__graph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 <center><span class="legend">[<a target="top" href="../../graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:ReconnectTarget" id="r_ReconnectTarget"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="../../d4/d0e/structConnectionController_1_1ReconnectTarget.html">ReconnectTarget</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">In-memory last target; never persisted and never the plaintext password.  <a href="../../d4/d0e/structConnectionController_1_1ReconnectTarget.html#details">More...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a3f388e11db1d36a7ab1e2bfc7b6b47cb" id="r_a3f388e11db1d36a7ab1e2bfc7b6b47cb"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cb">ReconnectState</a> { <br />
+&#160;&#160;<a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cbae599161956d626eda4cb0a5ffb85271c">Idle</a>
+, <a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cba80154864ebe36b3db0acd51f9b10f568">Reconnecting</a>
+, <a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cba5c4c4cf7bbab0d76fe61420aee14a5ca">Recovered</a>
+, <a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cbaa1a698ed9bd0897ab0578ac2114397ff">Exhausted</a>
+, <br />
+&#160;&#160;<a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cbaa149e85a44aeec9140e92733d9ed694e">Cancelled</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:a3f388e11db1d36a7ab1e2bfc7b6b47cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the reconnect run is: silent retry, recovered, or given up.  <a href="#a3f388e11db1d36a7ab1e2bfc7b6b47cb">More...</a><br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-signals" class="groupheader"><a id="signals" name="signals"></a>
 Signals</h2></td></tr>
 <tr class="memitem:a84665bac72fae22f842236602b913fb5" id="r_a84665bac72fae22f842236602b913fb5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a84665bac72fae22f842236602b913fb5">windowTitleChanged</a> (const QString &amp;title)</td></tr>
@@ -140,6 +158,8 @@ Signals</h2></td></tr>
 <tr class="memitem:a6049f199003f29695f9dd0637fa95224" id="r_a6049f199003f29695f9dd0637fa95224"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6049f199003f29695f9dd0637fa95224">tabSupervisorStopRequested</a> ()</td></tr>
 <tr class="memitem:a06b85ace84695a3e38bc84afe5dee2e4" id="r_a06b85ace84695a3e38bc84afe5dee2e4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a06b85ace84695a3e38bc84afe5dee2e4">statusChanged</a> (<a class="el" href="../../d5/db3/abstract__client_8h.html#a7e5fc64e45e1ab3af52e22eaf1c1bfc4">ClientStatus</a> status)</td></tr>
 <tr class="memitem:a6e8254074ab622e2bd62a9f158d01a01" id="r_a6e8254074ab622e2bd62a9f158d01a01"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6e8254074ab622e2bd62a9f158d01a01">pingStatsUpdated</a> (const <a class="el" href="../../d7/d35/structLatencyTracker_1_1Stats.html">LatencyTracker::Stats</a> &amp;stats, const <a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; int &gt; &amp;samplesMs)</td></tr>
+<tr class="memitem:a8363d2f14d402ecceae3bd8ca9c17985" id="r_a8363d2f14d402ecceae3bd8ca9c17985"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8363d2f14d402ecceae3bd8ca9c17985">reconnectStateChanged</a> (<a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cb">ReconnectState</a> state, int attempt, int nextDelayMs)</td></tr>
+<tr class="memitem:a93bca69f6f493354512081b561ee5afe" id="r_a93bca69f6f493354512081b561ee5afe"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a93bca69f6f493354512081b561ee5afe">reconnected</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -151,6 +171,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a561ee23b1c44ec274a5df7bf4987365a" id="r_a561ee23b1c44ec274a5df7bf4987365a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a561ee23b1c44ec274a5df7bf4987365a">connectToServer</a> ()</td></tr>
 <tr class="memitem:af143c113c48f05d3fd71424a8b4c3117" id="r_af143c113c48f05d3fd71424a8b4c3117"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af143c113c48f05d3fd71424a8b4c3117">connectToServerDirect</a> (const QString &amp;host, unsigned int port, const QString &amp;playerName, const QString &amp;password, const QString &amp;storedVerifier=QString(), const QString &amp;saveName=QString(), bool savePassword=false)</td></tr>
 <tr class="memitem:a0e986feb4c78e2d39cf3d202bf93a7f8" id="r_a0e986feb4c78e2d39cf3d202bf93a7f8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0e986feb4c78e2d39cf3d202bf93a7f8">disconnectFromServer</a> ()</td></tr>
+<tr class="memitem:a75523b72c53ee4a24969d0b9e1c5813c" id="r_a75523b72c53ee4a24969d0b9e1c5813c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a75523b72c53ee4a24969d0b9e1c5813c">cancelReconnect</a> ()</td></tr>
+<tr class="memdesc:a75523b72c53ee4a24969d0b9e1c5813c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Abandon an active retry run and tear the session down once.  <br /></td></tr>
 <tr class="memitem:a000228756d1d995721b640f7cb21a6e5" id="r_a000228756d1d995721b640f7cb21a6e5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a000228756d1d995721b640f7cb21a6e5">refreshWindowTitle</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-slots" class="groupheader"><a id="pri-slots" name="pri-slots"></a>
@@ -169,6 +191,11 @@ Private Slots</h2></td></tr>
 <tr class="memitem:a125b5132933f4d3c3002bc65abb43540" id="r_a125b5132933f4d3c3002bc65abb43540"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a125b5132933f4d3c3002bc65abb43540">onServerShutdownEvent</a> (const <a class="el" href="../../da/d3c/structEvent__ServerShutdown.html">Event_ServerShutdown</a> &amp;event)</td></tr>
 <tr class="memitem:a2bea1daa8e4501efb1e44185421b8d50" id="r_a2bea1daa8e4501efb1e44185421b8d50"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2bea1daa8e4501efb1e44185421b8d50">onSocketError</a> (const QString &amp;errorStr, QAbstractSocket::SocketError errorCode)</td></tr>
 <tr class="memitem:aaf812f9b1463f9a51caf5c72b71f8220" id="r_aaf812f9b1463f9a51caf5c72b71f8220"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaf812f9b1463f9a51caf5c72b71f8220">onServerTimeout</a> ()</td></tr>
+<tr class="memitem:a4ecb684a3032a21ee80f6d7ebd8dfc6d" id="r_a4ecb684a3032a21ee80f6d7ebd8dfc6d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4ecb684a3032a21ee80f6d7ebd8dfc6d">onRetryTimer</a> ()</td></tr>
+<tr class="memdesc:a4ecb684a3032a21ee80f6d7ebd8dfc6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fires either at the next retry attempt or at the run's wall-clock deadline.  <br /></td></tr>
+<tr class="memitem:aac2ba91c2fd8e61cb4f6c36166a03242" id="r_aac2ba91c2fd8e61cb4f6c36166a03242"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aac2ba91c2fd8e61cb4f6c36166a03242">onTransportConnectRequested</a> ()</td></tr>
+<tr class="memdesc:aac2ba91c2fd8e61cb4f6c36166a03242"><td class="mdescLeft">&#160;</td><td class="mdescRight">Yields the retry run to a connect or disconnect it did not initiate.  <br /></td></tr>
+<tr class="memitem:a6d9115e5dba5f149f38a8f2ed8f3158b" id="r_a6d9115e5dba5f149f38a8f2ed8f3158b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6d9115e5dba5f149f38a8f2ed8f3158b">onTransportDisconnectRequested</a> ()</td></tr>
 <tr class="memitem:a178e600e168ab592b791953a4cfafe49" id="r_a178e600e168ab592b791953a4cfafe49"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a178e600e168ab592b791953a4cfafe49">onForgotPasswordSuccess</a> ()</td></tr>
 <tr class="memitem:afd0a170462724a7e580ac4b52fceac4a" id="r_afd0a170462724a7e580ac4b52fceac4a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afd0a170462724a7e580ac4b52fceac4a">onForgotPasswordError</a> (int responseCode)</td></tr>
 <tr class="memitem:a392612f0126d8c88e98e3ca85f755754" id="r_a392612f0126d8c88e98e3ca85f755754"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a392612f0126d8c88e98e3ca85f755754">onPromptForgotPasswordReset</a> ()</td></tr>
@@ -181,6 +208,17 @@ Private Slots</h2></td></tr>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:af8d1cddc05441fbe0881fa04e1afbe16" id="r_af8d1cddc05441fbe0881fa04e1afbe16"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af8d1cddc05441fbe0881fa04e1afbe16">wireClientSignals</a> ()</td></tr>
 <tr class="memitem:ab704455b3deed27da7be6139bd521966" id="r_ab704455b3deed27da7be6139bd521966"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab704455b3deed27da7be6139bd521966">updateWindowTitle</a> ()</td></tr>
+<tr class="memitem:a1c83c842270b6c14da62e71a8653932c" id="r_a1c83c842270b6c14da62e71a8653932c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1c83c842270b6c14da62e71a8653932c">startReconnect</a> ()</td></tr>
+<tr class="memitem:a489b846d4c27c0c978ca7dc7c12899a5" id="r_a489b846d4c27c0c978ca7dc7c12899a5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a489b846d4c27c0c978ca7dc7c12899a5">attemptReconnect</a> ()</td></tr>
+<tr class="memitem:af9eb05184c6a1a788a2f2e9077c8baf0" id="r_af9eb05184c6a1a788a2f2e9077c8baf0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af9eb05184c6a1a788a2f2e9077c8baf0">scheduleRetry</a> ()</td></tr>
+<tr class="memitem:a674777799010b7f34b33c28fbc867c03" id="r_a674777799010b7f34b33c28fbc867c03"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a674777799010b7f34b33c28fbc867c03">exhaustReconnect</a> ()</td></tr>
+<tr class="memitem:a2065b1a31b1a68aad6009c5f7eed2cf0" id="r_a2065b1a31b1a68aad6009c5f7eed2cf0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2065b1a31b1a68aad6009c5f7eed2cf0">abortReconnect</a> ()</td></tr>
+<tr class="memitem:a19c69b289bf0e8ec35268495d8803bce" id="r_a19c69b289bf0e8ec35268495d8803bce"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a19c69b289bf0e8ec35268495d8803bce">onReconnectSucceeded</a> ()</td></tr>
+<tr class="memitem:a06d85a16dfd1274e346c3bab0636cfc2" id="r_a06d85a16dfd1274e346c3bab0636cfc2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a06d85a16dfd1274e346c3bab0636cfc2">finalizeDisconnect</a> ()</td></tr>
+<tr class="memitem:ac93a055173f453b3c8088fd2f4253aad" id="r_ac93a055173f453b3c8088fd2f4253aad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac93a055173f453b3c8088fd2f4253aad">finishDisconnect</a> ()</td></tr>
+<tr class="memitem:a5f5e0ea69da9b6e7dbd66a854552dafa" id="r_a5f5e0ea69da9b6e7dbd66a854552dafa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5f5e0ea69da9b6e7dbd66a854552dafa">disconnectTransport</a> ()</td></tr>
+<tr class="memitem:a74115595016424415865af3bc04427b7" id="r_a74115595016424415865af3bc04427b7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a74115595016424415865af3bc04427b7">resetReconnectRun</a> ()</td></tr>
+<tr class="memitem:a512bbeb7ed08b5e61c33a3e972a18a51" id="r_a512bbeb7ed08b5e61c33a3e972a18a51"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a512bbeb7ed08b5e61c33a3e972a18a51">canReconnect</a> () const</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
@@ -195,10 +233,54 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:af1c826845b7bf42e3c0432a5d96ba8b0" id="r_af1c826845b7bf42e3c0432a5d96ba8b0"><td class="memItemLeft"><a class="el" href="../../d3/da4/classDlgConnect.html">DlgConnect</a> *&#160;</td><td class="memItemRight"><a class="el" href="#af1c826845b7bf42e3c0432a5d96ba8b0">dlgConnect</a> {nullptr}</td></tr>
 <tr class="memitem:a13a7c3ca49593b6dc52ea52a0ac82dff" id="r_a13a7c3ca49593b6dc52ea52a0ac82dff"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a13a7c3ca49593b6dc52ea52a0ac82dff">pendingSaveName</a></td></tr>
 <tr class="memitem:a48ef6fc6201e06c716af7b526a678a5a" id="r_a48ef6fc6201e06c716af7b526a678a5a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a48ef6fc6201e06c716af7b526a678a5a">pendingSavePassword</a> {false}</td></tr>
+<tr class="memitem:a34e00bb25f63115a60ad4e56a137d67a" id="r_a34e00bb25f63115a60ad4e56a137d67a"><td class="memItemLeft"><a class="el" href="../../da/d14/classSystemMonotonicClock.html">SystemMonotonicClock</a>&#160;</td><td class="memItemRight"><a class="el" href="#a34e00bb25f63115a60ad4e56a137d67a">monotonicClock</a></td></tr>
+<tr class="memitem:a96aa5791da6b46c73590e5292e6e1550" id="r_a96aa5791da6b46c73590e5292e6e1550"><td class="memItemLeft"><a class="el" href="../../d1/d13/classReconnectPolicy.html">ReconnectPolicy</a>&#160;</td><td class="memItemRight"><a class="el" href="#a96aa5791da6b46c73590e5292e6e1550">reconnectPolicy</a> {<a class="el" href="#a34e00bb25f63115a60ad4e56a137d67a">monotonicClock</a>}</td></tr>
+<tr class="memitem:a7ea54ce89a448dd7cef02f504d3a551c" id="r_a7ea54ce89a448dd7cef02f504d3a551c"><td class="memItemLeft">QTimer *&#160;</td><td class="memItemRight"><a class="el" href="#a7ea54ce89a448dd7cef02f504d3a551c">retryTimer</a> {nullptr}</td></tr>
+<tr class="memitem:a900df6ffef42efaf51575e9416fe5a7d" id="r_a900df6ffef42efaf51575e9416fe5a7d"><td class="memItemLeft"><a class="el" href="../../d4/d0e/structConnectionController_1_1ReconnectTarget.html">ReconnectTarget</a>&#160;</td><td class="memItemRight"><a class="el" href="#a900df6ffef42efaf51575e9416fe5a7d">reconnectTarget</a></td></tr>
+<tr class="memitem:a9d877668d9d9ab0e673a0761eb2637e1" id="r_a9d877668d9d9ab0e673a0761eb2637e1"><td class="memItemLeft"><a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cb">ReconnectState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9d877668d9d9ab0e673a0761eb2637e1">reconnectState</a> {<a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cbae599161956d626eda4cb0a5ffb85271c">ReconnectState::Idle</a>}</td></tr>
+<tr class="memitem:a3d216cf7a3c43464dfaaf969745361ea" id="r_a3d216cf7a3c43464dfaaf969745361ea"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a3d216cf7a3c43464dfaaf969745361ea">reconnectAttempts</a> {0}</td></tr>
+<tr class="memitem:a64093580569f7d47dad5eac97bb83f21" id="r_a64093580569f7d47dad5eac97bb83f21"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a64093580569f7d47dad5eac97bb83f21">attemptInFlight</a> {false}</td></tr>
+<tr class="memitem:a8d5f5df75ce7fb1639a1c0b0e013dbc3" id="r_a8d5f5df75ce7fb1639a1c0b0e013dbc3"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8d5f5df75ce7fb1639a1c0b0e013dbc3">tabsStarted</a> {false}</td></tr>
+<tr class="memitem:ae55e24da89e9f8495725e1cc60e97e6f" id="r_ae55e24da89e9f8495725e1cc60e97e6f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae55e24da89e9f8495725e1cc60e97e6f">disconnectHandled</a> {false}</td></tr>
+<tr class="memitem:ae70cf4fe4eac6eed11332572f9fa0bb5" id="r_ae70cf4fe4eac6eed11332572f9fa0bb5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae70cf4fe4eac6eed11332572f9fa0bb5">finalizePending</a> {false}</td></tr>
+<tr class="memitem:a190080d44f27e844381ab0f3c89ed80e" id="r_a190080d44f27e844381ab0f3c89ed80e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a190080d44f27e844381ab0f3c89ed80e">internalTransportRequest</a> {false}</td></tr>
+<tr class="memdesc:a190080d44f27e844381ab0f3c89ed80e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set around the controller's own transport calls so their signals are not read as user intent.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Owns the <a class="el" href="../../db/d53/classRemoteClient.html">RemoteClient</a> and its worker thread. Encapsulates all connection, authentication, and registration logic so that <a class="el" href="../../d6/d1a/classMainWindow.html">MainWindow</a> only needs to react to high-level signals. </p>
-</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
+<a id="a3f388e11db1d36a7ab1e2bfc7b6b47cb" name="a3f388e11db1d36a7ab1e2bfc7b6b47cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f388e11db1d36a7ab1e2bfc7b6b47cb">&#9670;&#160;</a></span>ReconnectState</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cb">ConnectionController::ReconnectState</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Where the reconnect run is: silent retry, recovered, or given up. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a3f388e11db1d36a7ab1e2bfc7b6b47cbae599161956d626eda4cb0a5ffb85271c" name="a3f388e11db1d36a7ab1e2bfc7b6b47cbae599161956d626eda4cb0a5ffb85271c"></a>Idle&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3f388e11db1d36a7ab1e2bfc7b6b47cba80154864ebe36b3db0acd51f9b10f568" name="a3f388e11db1d36a7ab1e2bfc7b6b47cba80154864ebe36b3db0acd51f9b10f568"></a>Reconnecting&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3f388e11db1d36a7ab1e2bfc7b6b47cba5c4c4cf7bbab0d76fe61420aee14a5ca" name="a3f388e11db1d36a7ab1e2bfc7b6b47cba5c4c4cf7bbab0d76fe61420aee14a5ca"></a>Recovered&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3f388e11db1d36a7ab1e2bfc7b6b47cbaa1a698ed9bd0897ab0578ac2114397ff" name="a3f388e11db1d36a7ab1e2bfc7b6b47cbaa1a698ed9bd0897ab0578ac2114397ff"></a>Exhausted&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a3f388e11db1d36a7ab1e2bfc7b6b47cbaa149e85a44aeec9140e92733d9ed694e" name="a3f388e11db1d36a7ab1e2bfc7b6b47cbaa149e85a44aeec9140e92733d9ed694e"></a>Cancelled&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a11279b95cd9a338da7d251af1f22c716" name="a11279b95cd9a338da7d251af1f22c716"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a11279b95cd9a338da7d251af1f22c716">&#9670;&#160;</a></span>ConnectionController()</h2>
 
@@ -233,7 +315,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a11279b95cd9a338da7d251af1f22c716_icgraph.svg" width="422" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a11279b95cd9a338da7d251af1f22c716_icgraph.svg" width="422" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -264,6 +346,135 @@ Here is the caller graph for this function:</div>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a2065b1a31b1a68aad6009c5f7eed2cf0" name="a2065b1a31b1a68aad6009c5f7eed2cf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2065b1a31b1a68aad6009c5f7eed2cf0">&#9670;&#160;</a></span>abortReconnect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::abortReconnect </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a2065b1a31b1a68aad6009c5f7eed2cf0_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a2065b1a31b1a68aad6009c5f7eed2cf0_icgraph.svg" width="100%" height="463"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a489b846d4c27c0c978ca7dc7c12899a5" name="a489b846d4c27c0c978ca7dc7c12899a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a489b846d4c27c0c978ca7dc7c12899a5">&#9670;&#160;</a></span>attemptReconnect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::attemptReconnect </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a489b846d4c27c0c978ca7dc7c12899a5_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a489b846d4c27c0c978ca7dc7c12899a5_icgraph.svg" width="100%" height="461"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a75523b72c53ee4a24969d0b9e1c5813c" name="a75523b72c53ee4a24969d0b9e1c5813c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75523b72c53ee4a24969d0b9e1c5813c">&#9670;&#160;</a></span>cancelReconnect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::cancelReconnect </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Abandon an active retry run and tear the session down once. </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a75523b72c53ee4a24969d0b9e1c5813c_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a75523b72c53ee4a24969d0b9e1c5813c_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a512bbeb7ed08b5e61c33a3e972a18a51" name="a512bbeb7ed08b5e61c33a3e972a18a51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a512bbeb7ed08b5e61c33a3e972a18a51">&#9670;&#160;</a></span>canReconnect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConnectionController::canReconnect </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a512bbeb7ed08b5e61c33a3e972a18a51_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="aa00f1dc8103f3dd7a6bbe7a531307776" name="aa00f1dc8103f3dd7a6bbe7a531307776"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa00f1dc8103f3dd7a6bbe7a531307776">&#9670;&#160;</a></span>client()</h2>
 
@@ -367,7 +578,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_af143c113c48f05d3fd71424a8b4c3117_cgraph.svg" width="100%" height="374"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_af143c113c48f05d3fd71424a8b4c3117_cgraph.svg" width="100%" height="441"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
@@ -394,12 +605,82 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a0e986feb4c78e2d39cf3d202bf93a7f8_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a0e986feb4c78e2d39cf3d202bf93a7f8_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a0e986feb4c78e2d39cf3d202bf93a7f8_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a5f5e0ea69da9b6e7dbd66a854552dafa" name="a5f5e0ea69da9b6e7dbd66a854552dafa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f5e0ea69da9b6e7dbd66a854552dafa">&#9670;&#160;</a></span>disconnectTransport()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::disconnectTransport </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a5f5e0ea69da9b6e7dbd66a854552dafa_cgraph.svg" width="664" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a5f5e0ea69da9b6e7dbd66a854552dafa_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a674777799010b7f34b33c28fbc867c03" name="a674777799010b7f34b33c28fbc867c03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a674777799010b7f34b33c28fbc867c03">&#9670;&#160;</a></span>exhaustReconnect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::exhaustReconnect </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a674777799010b7f34b33c28fbc867c03_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a674777799010b7f34b33c28fbc867c03_icgraph.svg" width="100%" height="466"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -430,7 +711,77 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_ac0e79dc82c78f478e449d04525cf6622_icgraph.svg" width="100%" height="425"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_ac0e79dc82c78f478e449d04525cf6622_icgraph.svg" width="100%" height="404"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a06d85a16dfd1274e346c3bab0636cfc2" name="a06d85a16dfd1274e346c3bab0636cfc2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06d85a16dfd1274e346c3bab0636cfc2">&#9670;&#160;</a></span>finalizeDisconnect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::finalizeDisconnect </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a06d85a16dfd1274e346c3bab0636cfc2_cgraph.svg" width="666" height="142"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a06d85a16dfd1274e346c3bab0636cfc2_icgraph.svg" width="100%" height="432"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ac93a055173f453b3c8088fd2f4253aad" name="ac93a055173f453b3c8088fd2f4253aad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac93a055173f453b3c8088fd2f4253aad">&#9670;&#160;</a></span>finishDisconnect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::finishDisconnect </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_ac93a055173f453b3c8088fd2f4253aad_cgraph.svg" width="435" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_ac93a055173f453b3c8088fd2f4253aad_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -487,7 +838,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a9e31945283f50071c0b23cf4402d0543_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a9e31945283f50071c0b23cf4402d0543_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -522,7 +873,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a492eaa503919d3a0fc02422af14eaa0f_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a492eaa503919d3a0fc02422af14eaa0f_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -552,12 +903,12 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a7eb49af91ddcdc2100b16dfcf5225875_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a7eb49af91ddcdc2100b16dfcf5225875_cgraph.svg" width="100%" height="494"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a7eb49af91ddcdc2100b16dfcf5225875_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a7eb49af91ddcdc2100b16dfcf5225875_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -592,7 +943,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_afd0a170462724a7e580ac4b52fceac4a_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_afd0a170462724a7e580ac4b52fceac4a_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -627,7 +978,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a178e600e168ab592b791953a4cfafe49_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a178e600e168ab592b791953a4cfafe49_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -676,7 +1027,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_ab0367ac207951b4ae981f838adc623dd_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_ab0367ac207951b4ae981f838adc623dd_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -706,7 +1057,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a02351d3de5919516ab18e64e7b8dd83a_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a02351d3de5919516ab18e64e7b8dd83a_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -741,7 +1092,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a7d026a31aba8e83d878fc69c98c06d8d_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a7d026a31aba8e83d878fc69c98c06d8d_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -776,7 +1127,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a8472dd368bf122988ecea3c404c558d2_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a8472dd368bf122988ecea3c404c558d2_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -811,7 +1162,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_acdbcee12481a3a1fa7f0381e53f19b6c_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_acdbcee12481a3a1fa7f0381e53f19b6c_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -846,7 +1197,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_ac44cbb866667627d00d44489a91cb05e_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_ac44cbb866667627d00d44489a91cb05e_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -881,7 +1232,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a392612f0126d8c88e98e3ca85f755754_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a392612f0126d8c88e98e3ca85f755754_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -913,9 +1264,49 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a63688a076a062eb3c5be982b42eb35d0_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a63688a076a062eb3c5be982b42eb35d0_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a63688a076a062eb3c5be982b42eb35d0_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a19c69b289bf0e8ec35268495d8803bce" name="a19c69b289bf0e8ec35268495d8803bce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19c69b289bf0e8ec35268495d8803bce">&#9670;&#160;</a></span>onReconnectSucceeded()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::onReconnectSucceeded </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a19c69b289bf0e8ec35268495d8803bce_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a19c69b289bf0e8ec35268495d8803bce_icgraph.svg" width="100%" height="394"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -945,7 +1336,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a8adde73087f38928de1cfd3175c925e0_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a8adde73087f38928de1cfd3175c925e0_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -975,7 +1366,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a73d9300b1966851fa41318cb870d2911_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a73d9300b1966851fa41318cb870d2911_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1019,7 +1410,44 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a1d883a34a375093849693f79133bebaf_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a1d883a34a375093849693f79133bebaf_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a4ecb684a3032a21ee80f6d7ebd8dfc6d" name="a4ecb684a3032a21ee80f6d7ebd8dfc6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ecb684a3032a21ee80f6d7ebd8dfc6d">&#9670;&#160;</a></span>onRetryTimer</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::onRetryTimer </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fires either at the next retry attempt or at the run's wall-clock deadline. </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a4ecb684a3032a21ee80f6d7ebd8dfc6d_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a4ecb684a3032a21ee80f6d7ebd8dfc6d_icgraph.svg" width="100%" height="397"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1054,7 +1482,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a125b5132933f4d3c3002bc65abb43540_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a125b5132933f4d3c3002bc65abb43540_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1089,7 +1517,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_aaf812f9b1463f9a51caf5c72b71f8220_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_aaf812f9b1463f9a51caf5c72b71f8220_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1128,7 +1556,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a2bea1daa8e4501efb1e44185421b8d50_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a2bea1daa8e4501efb1e44185421b8d50_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1158,12 +1586,85 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6fa3963d902065393535bcc8c63488bf_cgraph.svg" width="100%" height="510"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6fa3963d902065393535bcc8c63488bf_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6fa3963d902065393535bcc8c63488bf_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6fa3963d902065393535bcc8c63488bf_icgraph.svg" width="100%" height="432"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aac2ba91c2fd8e61cb4f6c36166a03242" name="aac2ba91c2fd8e61cb4f6c36166a03242"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac2ba91c2fd8e61cb4f6c36166a03242">&#9670;&#160;</a></span>onTransportConnectRequested</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::onTransportConnectRequested </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Yields the retry run to a connect or disconnect it did not initiate. </p>
+<p>The user's request wins, so the run must stop instead of reconnecting over it. </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_aac2ba91c2fd8e61cb4f6c36166a03242_cgraph.svg" width="100%" height="420"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_aac2ba91c2fd8e61cb4f6c36166a03242_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a6d9115e5dba5f149f38a8f2ed8f3158b" name="a6d9115e5dba5f149f38a8f2ed8f3158b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d9115e5dba5f149f38a8f2ed8f3158b">&#9670;&#160;</a></span>onTransportDisconnectRequested</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::onTransportDisconnectRequested </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6d9115e5dba5f149f38a8f2ed8f3158b_cgraph.svg" width="100%" height="472"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6d9115e5dba5f149f38a8f2ed8f3158b_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1198,7 +1699,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6aadb99e35dc47f6bb3b8bf94abaff9a_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6aadb99e35dc47f6bb3b8bf94abaff9a_icgraph.svg" width="100%" height="406"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1230,14 +1731,83 @@ Here is the caller graph for this function:</div>
 </table>
 </div><div class="memdoc">
 <div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6e8254074ab622e2bd62a9f158d01a01_icgraph.svg" width="100%" height="373"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a93bca69f6f493354512081b561ee5afe" name="a93bca69f6f493354512081b561ee5afe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93bca69f6f493354512081b561ee5afe">&#9670;&#160;</a></span>reconnected</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::reconnected </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6e8254074ab622e2bd62a9f158d01a01_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a93bca69f6f493354512081b561ee5afe_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6e8254074ab622e2bd62a9f158d01a01_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a93bca69f6f493354512081b561ee5afe_icgraph.svg" width="100%" height="365"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a8363d2f14d402ecceae3bd8ca9c17985" name="a8363d2f14d402ecceae3bd8ca9c17985"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8363d2f14d402ecceae3bd8ca9c17985">&#9670;&#160;</a></span>reconnectStateChanged</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::reconnectStateChanged </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cb">ReconnectState</a></td>          <td class="paramname"><span class="paramname"><em>state</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>attempt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>nextDelayMs</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a8363d2f14d402ecceae3bd8ca9c17985_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1304,6 +1874,106 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a74115595016424415865af3bc04427b7" name="a74115595016424415865af3bc04427b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74115595016424415865af3bc04427b7">&#9670;&#160;</a></span>resetReconnectRun()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::resetReconnectRun </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a74115595016424415865af3bc04427b7_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="af9eb05184c6a1a788a2f2e9077c8baf0" name="af9eb05184c6a1a788a2f2e9077c8baf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9eb05184c6a1a788a2f2e9077c8baf0">&#9670;&#160;</a></span>scheduleRetry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::scheduleRetry </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_af9eb05184c6a1a788a2f2e9077c8baf0_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_af9eb05184c6a1a788a2f2e9077c8baf0_icgraph.svg" width="100%" height="404"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a1c83c842270b6c14da62e71a8653932c" name="a1c83c842270b6c14da62e71a8653932c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c83c842270b6c14da62e71a8653932c">&#9670;&#160;</a></span>startReconnect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConnectionController::startReconnect </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a1c83c842270b6c14da62e71a8653932c_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a1c83c842270b6c14da62e71a8653932c_icgraph.svg" width="100%" height="404"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a06b85ace84695a3e38bc84afe5dee2e4" name="a06b85ace84695a3e38bc84afe5dee2e4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a06b85ace84695a3e38bc84afe5dee2e4">&#9670;&#160;</a></span>statusChanged</h2>
 
@@ -1329,7 +1999,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a06b85ace84695a3e38bc84afe5dee2e4_icgraph.svg" width="100%" height="408"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a06b85ace84695a3e38bc84afe5dee2e4_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1359,7 +2029,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a0278376078656c1b6a81971b73cbcc83_icgraph.svg" width="100%" height="408"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a0278376078656c1b6a81971b73cbcc83_icgraph.svg" width="100%" height="428"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1389,7 +2059,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6049f199003f29695f9dd0637fa95224_icgraph.svg" width="100%" height="408"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_a6049f199003f29695f9dd0637fa95224_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1489,12 +2159,34 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_af8d1cddc05441fbe0881fa04e1afbe16_icgraph.svg" width="628" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d97/classConnectionController_af8d1cddc05441fbe0881fa04e1afbe16_icgraph.svg" width="628" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a64093580569f7d47dad5eac97bb83f21" name="a64093580569f7d47dad5eac97bb83f21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64093580569f7d47dad5eac97bb83f21">&#9670;&#160;</a></span>attemptInFlight</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConnectionController::attemptInFlight {false}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a44edd760df1f8cffba20b7e81a576b14" name="a44edd760df1f8cffba20b7e81a576b14"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a44edd760df1f8cffba20b7e81a576b14">&#9670;&#160;</a></span>clientThread</h2>
 
@@ -1539,6 +2231,28 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="ae55e24da89e9f8495725e1cc60e97e6f" name="ae55e24da89e9f8495725e1cc60e97e6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae55e24da89e9f8495725e1cc60e97e6f">&#9670;&#160;</a></span>disconnectHandled</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConnectionController::disconnectHandled {false}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="af1c826845b7bf42e3c0432a5d96ba8b0" name="af1c826845b7bf42e3c0432a5d96ba8b0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af1c826845b7bf42e3c0432a5d96ba8b0">&#9670;&#160;</a></span>dlgConnect</h2>
 
@@ -1550,6 +2264,74 @@ Here is the caller graph for this function:</div>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="../../d3/da4/classDlgConnect.html">DlgConnect</a>* ConnectionController::dlgConnect {nullptr}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae70cf4fe4eac6eed11332572f9fa0bb5" name="ae70cf4fe4eac6eed11332572f9fa0bb5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae70cf4fe4eac6eed11332572f9fa0bb5">&#9670;&#160;</a></span>finalizePending</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConnectionController::finalizePending {false}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a190080d44f27e844381ab0f3c89ed80e" name="a190080d44f27e844381ab0f3c89ed80e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a190080d44f27e844381ab0f3c89ed80e">&#9670;&#160;</a></span>internalTransportRequest</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConnectionController::internalTransportRequest {false}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set around the controller's own transport calls so their signals are not read as user intent. </p>
+
+</div>
+</div>
+<a id="a34e00bb25f63115a60ad4e56a137d67a" name="a34e00bb25f63115a60ad4e56a137d67a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34e00bb25f63115a60ad4e56a137d67a">&#9670;&#160;</a></span>monotonicClock</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../da/d14/classSystemMonotonicClock.html">SystemMonotonicClock</a> ConnectionController::monotonicClock</td>
         </tr>
       </table>
   </td>
@@ -1605,6 +2387,94 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a3d216cf7a3c43464dfaaf969745361ea" name="a3d216cf7a3c43464dfaaf969745361ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d216cf7a3c43464dfaaf969745361ea">&#9670;&#160;</a></span>reconnectAttempts</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int ConnectionController::reconnectAttempts {0}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a96aa5791da6b46c73590e5292e6e1550" name="a96aa5791da6b46c73590e5292e6e1550"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96aa5791da6b46c73590e5292e6e1550">&#9670;&#160;</a></span>reconnectPolicy</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d1/d13/classReconnectPolicy.html">ReconnectPolicy</a> ConnectionController::reconnectPolicy {<a class="el" href="#a34e00bb25f63115a60ad4e56a137d67a">monotonicClock</a>}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9d877668d9d9ab0e673a0761eb2637e1" name="a9d877668d9d9ab0e673a0761eb2637e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d877668d9d9ab0e673a0761eb2637e1">&#9670;&#160;</a></span>reconnectState</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cb">ReconnectState</a> ConnectionController::reconnectState {<a class="el" href="#a3f388e11db1d36a7ab1e2bfc7b6b47cbae599161956d626eda4cb0a5ffb85271c">ReconnectState::Idle</a>}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a900df6ffef42efaf51575e9416fe5a7d" name="a900df6ffef42efaf51575e9416fe5a7d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a900df6ffef42efaf51575e9416fe5a7d">&#9670;&#160;</a></span>reconnectTarget</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d0e/structConnectionController_1_1ReconnectTarget.html">ReconnectTarget</a> ConnectionController::reconnectTarget</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a89b871e5698a83bcca2472c82595b50d" name="a89b871e5698a83bcca2472c82595b50d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a89b871e5698a83bcca2472c82595b50d">&#9670;&#160;</a></span>remoteClient</h2>
 
@@ -1627,6 +2497,28 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a7ea54ce89a448dd7cef02f504d3a551c" name="a7ea54ce89a448dd7cef02f504d3a551c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ea54ce89a448dd7cef02f504d3a551c">&#9670;&#160;</a></span>retryTimer</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QTimer* ConnectionController::retryTimer {nullptr}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a24d9fe3a8efff40d255de32e0f12b95b" name="a24d9fe3a8efff40d255de32e0f12b95b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a24d9fe3a8efff40d255de32e0f12b95b">&#9670;&#160;</a></span>serverShutdownMessageBox</h2>
 
@@ -1638,6 +2530,28 @@ Here is the caller graph for this function:</div>
       <table class="memname">
         <tr>
           <td class="memname">QMessageBox ConnectionController::serverShutdownMessageBox</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8d5f5df75ce7fb1639a1c0b0e013dbc3" name="a8d5f5df75ce7fb1639a1c0b0e013dbc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d5f5df75ce7fb1639a1c0b0e013dbc3">&#9670;&#160;</a></span>tabsStarted</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConnectionController::tabsStarted {false}</td>
         </tr>
       </table>
   </td>

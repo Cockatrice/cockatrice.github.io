@@ -58,7 +58,7 @@ var searchData=
   ['markdatabasesaved_55',['markDatabaseSaved',['../d5/dba/classOracleWizard.html#a2e74023da964196f37b6b684391c95d0',1,'OracleWizard']]],
   ['markgameclosed_56',['markGameClosed',['../d3/df3/classGameState.html#a0f91e74736a13cd6b7a2525f72a444d0',1,'GameState']]],
   ['markgamestateknown_57',['markGameStateKnown',['../d3/df3/classGameState.html#a4283740c34d77fa7f2c2258e99423fc5',1,'GameState']]],
-  ['marknotesshown_58',['markNotesShown',['../d8/d3f/classDlgUpdate.html#accf8db57d0149cba04d50c618aa1c247',1,'DlgUpdate']]],
+  ['marknotesshown_58',['markNotesShown',['../d3/da1/classClientUpdateWidget.html#a07a9e64e75ce42b5fc9b499e77bc88e6',1,'ClientUpdateWidget']]],
   ['markpasswordresetemaildelivered_59',['markPasswordResetEmailDelivered',['../d2/d12/classServer__DatabaseInterface.html#a188aeb8a25b6d9db443ba64c680d9c70',1,'Server_DatabaseInterface::markPasswordResetEmailDelivered()'],['../d3/d76/classServatrice__DatabaseInterface.html#a7d20a56b75cc47cf860049fc678f9f0c',1,'Servatrice_DatabaseInterface::markPasswordResetEmailDelivered()']]],
   ['markreportcommentnotified_60',['markReportCommentNotified',['../d2/d12/classServer__DatabaseInterface.html#ac773e83bb7779c58f16992e2c921c79f',1,'Server_DatabaseInterface::markReportCommentNotified()'],['../d3/d76/classServatrice__DatabaseInterface.html#ae5d946e79e702dca4eb5ee74bdda4013',1,'Servatrice_DatabaseInterface::markReportCommentNotified()']]],
   ['markreportnotified_61',['markReportNotified',['../d2/d12/classServer__DatabaseInterface.html#a5300607a19b4ee0ec2578f90974f3127',1,'Server_DatabaseInterface::markReportNotified()'],['../d3/d76/classServatrice__DatabaseInterface.html#aeea332b04c51651218626b34cb2db2a6',1,'Servatrice_DatabaseInterface::markReportNotified()']]],
