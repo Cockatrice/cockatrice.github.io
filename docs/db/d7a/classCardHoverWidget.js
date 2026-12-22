@@ -90,7 +90,6 @@ var classCardHoverWidget =
     [ "navInfoBtn", "db/d7a/classCardHoverWidget.html#a9a4417835d2aa95203b9b0cf87ad4eb3", null ],
     [ "navMainBtn", "db/d7a/classCardHoverWidget.html#a616d6d8955d39c729c09482ebebc7bc8", null ],
     [ "navMoveBtn", "db/d7a/classCardHoverWidget.html#a7b549115a6814e81a0b0ad5bbba61dab", null ],
-    [ "navNameLabel", "db/d7a/classCardHoverWidget.html#a57c991e2a69d3d47fa1e20f70749ab58", null ],
     [ "navTokenBtn", "db/d7a/classCardHoverWidget.html#acd189a2176a7e0de73ae4c4833b5b364", null ],
     [ "pic", "db/d7a/classCardHoverWidget.html#a99b4124f4792546e2811b16d341ba736", null ],
     [ "popupOnRight", "db/d7a/classCardHoverWidget.html#a15a8c4280a0b945e45e928a85beca2f9", null ],

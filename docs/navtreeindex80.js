@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"dc/d2e/pqNativeFileDialogEventTranslator_8h_source.html":[5,2,0,2,0,37],
 "dc/d31/draw__probability__config_8h.html":[5,2,0,0,1,4,7,1,0,0,1],
 "dc/d31/draw__probability__config_8h_source.html":[5,2,0,0,1,4,7,1,0,0,1],
 "dc/d32/classTabsSettings.html":[5,1,0,1077],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "dc/d48/event__server__complete__list_8proto.html":[5,2,0,10,0,0,0,121],
 "dc/d48/event__server__complete__list_8proto.html#adbedb258e13546cc707a6ebb073a3d8a":[5,2,0,10,0,0,0,121,2],
 "dc/d48/mocks_8cpp.html":[5,2,0,17,1,5],
-"dc/d49/server__spectator_8h.html":[5,2,0,9,0,0,1,1,0,27],
-"dc/d49/server__spectator_8h_source.html":[5,2,0,9,0,0,1,1,0,27]
+"dc/d49/server__spectator_8h.html":[5,2,0,9,0,0,1,1,0,27]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX59 =
 {
+"d9/d36/classAppearanceSettings.html#a2139cc949bf84361fd1fb5e5e7c2a94b":[5,1,0,36,22],
+"d9/d36/classAppearanceSettings.html#a2a952aeb152254b8be582fda64574331":[5,1,0,36,11],
 "d9/d36/classAppearanceSettings.html#a3adf8887424672df857025963856b8fd":[5,1,0,36,16],
 "d9/d36/classAppearanceSettings.html#a40d7670a4cb2ee243d32d3219fd7e5f8":[5,1,0,36,0],
 "d9/d36/classAppearanceSettings.html#a471c499821e36c56b44087bf16e66c60":[5,1,0,36,17],
@@ -247,7 +249,5 @@ var NAVTREEINDEX59 =
 "d9/d6f/structEvent__DelCounter.html#a16ae96abd37d2ef40946f60ddd3b1d1e":[5,1,0,463,1],
 "d9/d70/event__draw__cards_8proto.html":[5,2,0,10,0,0,0,93],
 "d9/d70/event__draw__cards_8proto.html#adbedb258e13546cc707a6ebb073a3d8a":[5,2,0,10,0,0,0,93,2],
-"d9/d71/card__database__visual__display__model_8cpp.html":[5,2,0,8,0,0,0,7],
-"d9/d71/card__database__visual__display__model_8cpp.html#ab97a595c6a746bc740453329e94ecb23":[5,2,0,8,0,0,0,7,0],
-"d9/d71/structCommand__GameSay_1_1GameCommand.html":[5,1,0,203,0]
+"d9/d71/card__database__visual__display__model_8cpp.html":[5,2,0,8,0,0,0,7]
 };

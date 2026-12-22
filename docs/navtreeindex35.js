@@ -1,5 +1,6 @@
 var NAVTREEINDEX35 =
 {
+"d5/d88/classUserConnection__Information.html#a17a047d4403a912ba087624b4923b81e":[5,1,0,1111,3],
 "d5/d88/classUserConnection__Information.html#a1944fa37c77e590d96c4fe84a9bbbc00":[5,1,0,1111,11],
 "d5/d88/classUserConnection__Information.html#a2784f8906375b7b95c92f17f0267649f":[5,1,0,1111,5],
 "d5/d88/classUserConnection__Information.html#a2c9912f6ee5d17ae233d9ea39174849e":[5,1,0,1111,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX35 =
 "d5/da8/structServer__DatabaseInterface_1_1DeckListFileRecord.html#ae305c4eaf539b47f1faaec23b8ffe22f":[5,1,0,947,1,2],
 "d5/da8/structServer__DatabaseInterface_1_1DeckListFileRecord.html#af3c6b3e5cda0e4ebfb04970a91bc131c":[5,1,0,947,1,5],
 "d5/dab/visual__deck__storage__sort__widget_8h.html":[4,1,0,5,1,6],
-"d5/dab/visual__deck__storage__sort__widget_8h.html":[4,3,2,0,0,1,6],
-"d5/dac/classPlaymatSettingsDialog.html":[5,1,0,736]
+"d5/dab/visual__deck__storage__sort__widget_8h.html":[4,3,2,0,0,1,6]
 };

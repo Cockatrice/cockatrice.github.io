@@ -1,5 +1,6 @@
 var NAVTREEINDEX34 =
 {
+"d5/d67/classLatencyStatusWidget.html#a03e541566974c1a3dc9cc56c655e2a68":[5,1,0,621,4],
 "d5/d67/classLatencyStatusWidget.html#a0699a536391b1fd76bb233a53fceacbb":[5,1,0,621,10],
 "d5/d67/classLatencyStatusWidget.html#a2649bcae64bd48a36feaafeca8b91cac":[5,1,0,621,1],
 "d5/d67/classLatencyStatusWidget.html#a2a64ef5c03042c4950b2d9efc5d5258d":[5,1,0,621,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "d5/d88/classSettingsCache.html#afd0994e63760cd607dcf2eefdbe1b78a":[5,1,0,1008,75],
 "d5/d88/classSettingsCache.html#aff74a0ec3754a542fb4ddc3b31f61954":[5,1,0,1008,64],
 "d5/d88/classUserConnection__Information.html":[5,1,0,1111],
-"d5/d88/classUserConnection__Information.html#a1248fbdd83be98c688ff92a4b16739a3":[5,1,0,1111,1],
-"d5/d88/classUserConnection__Information.html#a17a047d4403a912ba087624b4923b81e":[5,1,0,1111,3]
+"d5/d88/classUserConnection__Information.html#a1248fbdd83be98c688ff92a4b16739a3":[5,1,0,1111,1]
 };

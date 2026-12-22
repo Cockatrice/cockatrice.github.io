@@ -1,5 +1,6 @@
 var NAVTREEINDEX40 =
 {
+"d6/d3d/classCardSet.html#a7a8b69b1e7d68bfc8e49ec8259f6185a":[4,2,1,1,14],
 "d6/d3d/classCardSet.html#a7d63cec5e717b0c76b9d016f20606cd9":[4,2,1,1,11],
 "d6/d3d/classCardSet.html#a80339545c8846e0b4366b5552219f6c7":[4,2,1,1,25],
 "d6/d3d/classCardSet.html#a8d3a54189a50cfc0ab78afce1762d2ac":[4,2,1,1,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX40 =
 "d6/d65/serverinfo__user__alt_8proto.html":[5,2,0,10,0,0,0,212],
 "d6/d65/serverinfo__user__alt_8proto.html#adbedb258e13546cc707a6ebb073a3d8a":[5,2,0,10,0,0,0,212,1],
 "d6/d65/serverinfo__user__alt_8proto_source.html":[5,2,0,10,0,0,0,212],
-"d6/d66/structCommand__SetPlaymat.html":[5,1,0,271],
-"d6/d66/structCommand__SetPlaymat.html#a0c6ec8caf8181bf8e751fc281cf05ab8":[5,1,0,271,1]
+"d6/d66/structCommand__SetPlaymat.html":[5,1,0,271]
 };

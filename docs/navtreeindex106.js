@@ -1,5 +1,6 @@
 var NAVTREEINDEX106 =
 {
+"df/d8f/classTokenDisplayModel.html#aea1d9d16b3b82ea187cea7ca25a673a6":[5,1,0,1097,0],
 "df/d8f/mana__devotion__widget_8cpp.html":[5,2,0,0,1,4,7,1,0,3,4],
 "df/d90/classUnzipPrivate.html":[5,1,0,1104],
 "df/d90/classUnzipPrivate.html#a01fc0d3f05e9ebc1f87e60e15dc08f77":[5,1,0,1104,31],
@@ -248,6 +249,5 @@ var NAVTREEINDEX106 =
 "df/da8/classPlayerDialogs.html#a0ca08deabcb5f2a8a6448c29cc3bf0fe":[5,1,0,719,20],
 "df/da8/classPlayerDialogs.html#a11e4cf1347b05caec20fed1ccdd7d2f2":[5,1,0,719,15],
 "df/da8/classPlayerDialogs.html#a2305f4839323aa821eacb87fb6f173b5":[5,1,0,719,17],
-"df/da8/classPlayerDialogs.html#a2e6ea180bccb6f21bdd896a4e6ee15ca":[5,1,0,719,22],
-"df/da8/classPlayerDialogs.html#a3227114d248aeec813c5e5c81a05e100":[5,1,0,719,2]
+"df/da8/classPlayerDialogs.html#a2e6ea180bccb6f21bdd896a4e6ee15ca":[5,1,0,719,22]
 };

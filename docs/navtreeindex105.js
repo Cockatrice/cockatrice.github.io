@@ -1,5 +1,6 @@
 var NAVTREEINDEX105 =
 {
+"df/d78/structCommanderSpellbookVariantResult.html#a6dcdde45812deaba31b289ac9a4240fa":[5,1,0,292,14],
 "df/d78/structCommanderSpellbookVariantResult.html#a75faec7a85488f84b41ca89e6c565764":[5,1,0,292,4],
 "df/d78/structCommanderSpellbookVariantResult.html#a764add91a9d2523cd1280937b029deda":[5,1,0,292,5],
 "df/d78/structCommanderSpellbookVariantResult.html#a887ae139d28d7125dfc214f24aeb1c73":[5,1,0,292,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX105 =
 "df/d8d/image__redirect__chain__test_8cpp.html#ae736ea0a22dc80373535a6fa00a179c1":[5,2,0,17,32,5],
 "df/d8f/classTokenDisplayModel.html":[5,1,0,1097],
 "df/d8f/classTokenDisplayModel.html#a5410777c9638050ebbb8d4919a6cd419":[5,1,0,1097,2],
-"df/d8f/classTokenDisplayModel.html#ac22988bbdfcd9556dbecac42511d184e":[5,1,0,1097,1],
-"df/d8f/classTokenDisplayModel.html#aea1d9d16b3b82ea187cea7ca25a673a6":[5,1,0,1097,0]
+"df/d8f/classTokenDisplayModel.html#ac22988bbdfcd9556dbecac42511d184e":[5,1,0,1097,1]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX56 =
 {
+"d8/dc1/classUserListPainter.html#af22f31dfbdb21d7b7c278d27cdd59ec9":[5,1,0,1121,15],
+"d8/dc1/classUserListPainter.html#af40706de62e9aeaf9eba8f86e288839e":[5,1,0,1121,2],
 "d8/dc1/player__target_8h.html":[4,4,0,4,0,6],
 "d8/dc2/structCommand__RemoveFromList_1_1SessionCommand.html":[5,1,0,237,0],
 "d8/dc2/structCommand__RemoveFromList_1_1SessionCommand.html#a7a647cf956f1282531a351e3db9b1b01":[5,1,0,237,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX56 =
 "d8/de9/structSessionCommand.html#a0003a7eb3a8f42234cb435bfebdcd700a3c8413098fbd8f31fc414b367045a5f8":[5,1,0,996,0,45],
 "d8/de9/structSessionCommand.html#a0003a7eb3a8f42234cb435bfebdcd700a3eaa479299d1c2316bec9fe1ea8e583c":[5,1,0,996,0,46],
 "d8/de9/structSessionCommand.html#a0003a7eb3a8f42234cb435bfebdcd700a4062fe14871048becbd6ba40411336f3":[5,1,0,996,0,36],
-"d8/de9/structSessionCommand.html#a0003a7eb3a8f42234cb435bfebdcd700a4929a6236a2be6be8e246f18cd1afccf":[5,1,0,996,0,1],
-"d8/de9/structSessionCommand.html#a0003a7eb3a8f42234cb435bfebdcd700a4d4eb95d257f77f4da456907b7a4bcf5":[5,1,0,996,0,3],
-"d8/de9/structSessionCommand.html#a0003a7eb3a8f42234cb435bfebdcd700a5341d375b48f5705921693b9d311507e":[5,1,0,996,0,19]
+"d8/de9/structSessionCommand.html#a0003a7eb3a8f42234cb435bfebdcd700a4929a6236a2be6be8e246f18cd1afccf":[5,1,0,996,0,1]
 };

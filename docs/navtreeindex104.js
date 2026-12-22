@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"df/d53/classVisualDeckStorageSortFilterProxyModel.html#a15594cdc717571097bdbe0b4caac9cf8":[5,1,0,1150,22],
 "df/d53/classVisualDeckStorageSortFilterProxyModel.html#a242e3df24d0aa262afd7e7efa170177b":[5,1,0,1150,5],
 "df/d53/classVisualDeckStorageSortFilterProxyModel.html#a34c0f4823347abf0d21080564d67916e":[5,1,0,1150,1],
 "df/d53/classVisualDeckStorageSortFilterProxyModel.html#a34c0f4823347abf0d21080564d67916ea1e53c85a2aca2b7b3b4119b569c1c009":[5,1,0,1150,1,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "df/d78/structCommanderSpellbookVariantResult.html#a4ce41c93a8edf9c55554bcefb5db0eba":[5,1,0,292,3],
 "df/d78/structCommanderSpellbookVariantResult.html#a4eba3b8cf4ea6cc5f0779069eb81ee39":[5,1,0,292,8],
 "df/d78/structCommanderSpellbookVariantResult.html#a509b1b96c0a36add3e27420013288e8b":[5,1,0,292,17],
-"df/d78/structCommanderSpellbookVariantResult.html#a62d3de3b6af5823b7648a525375e501d":[5,1,0,292,18],
-"df/d78/structCommanderSpellbookVariantResult.html#a6dcdde45812deaba31b289ac9a4240fa":[5,1,0,292,14]
+"df/d78/structCommanderSpellbookVariantResult.html#a62d3de3b6af5823b7648a525375e501d":[5,1,0,292,18]
 };

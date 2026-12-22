@@ -1,5 +1,7 @@
 var NAVTREEINDEX55 =
 {
+"d8/d9f/classDeckCardZoneDisplayWidget.html#a32f8fd124c9e4f11da6de1d656e101db":[5,1,0,320,5],
+"d8/d9f/classDeckCardZoneDisplayWidget.html#a3864404c99bdc19c74bf44d516a390a7":[5,1,0,320,6],
 "d8/d9f/classDeckCardZoneDisplayWidget.html#a3e1ce47b0ae2198936d4f18929a1fde7":[5,1,0,320,19],
 "d8/d9f/classDeckCardZoneDisplayWidget.html#a429a66ff6d0fdafa75773442adf82e87":[5,1,0,320,8],
 "d8/d9f/classDeckCardZoneDisplayWidget.html#a450095dd20206e5d03b8a4cd74b2799e":[5,1,0,320,7],
@@ -172,8 +174,8 @@ var NAVTREEINDEX55 =
 "d8/db5/pqTest_8h_source.html":[5,2,0,2,0,1,0,8],
 "d8/db9/card__info__picture__with__text__overlay__widget_8cpp.html":[5,2,0,0,1,4,7,0,18],
 "d8/db9/group__RemoteDeckStorageWidgets.html":[4,1,0,6],
-"d8/db9/group__RemoteDeckStorageWidgets.html":[4,3,2,1,0],
 "d8/db9/group__RemoteDeckStorageWidgets.html":[4,3,2,2,1],
+"d8/db9/group__RemoteDeckStorageWidgets.html":[4,3,2,1,0],
 "d8/db9/structCommand__ReplaySubmitCode.html":[5,1,0,246],
 "d8/db9/structCommand__ReplaySubmitCode.html#a62b7f78008d37cb8402c6d3598a38a29":[5,1,0,246,1],
 "d8/dba/card__database__model_8h.html":[4,2,4,0,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX55 =
 "d8/dc1/classUserListPainter.html#a9b5d289ecf06628a18838ee39f7dfe2e":[5,1,0,1121,5],
 "d8/dc1/classUserListPainter.html#aab839b6abfbf01ac492b3e871d475664":[5,1,0,1121,6],
 "d8/dc1/classUserListPainter.html#ab8bc912e1b7f212b100b032bdcc37ddd":[5,1,0,1121,8],
-"d8/dc1/classUserListPainter.html#aeecacb2990e9816fd513bbeb0db65d39":[5,1,0,1121,7],
-"d8/dc1/classUserListPainter.html#af22f31dfbdb21d7b7c278d27cdd59ec9":[5,1,0,1121,15],
-"d8/dc1/classUserListPainter.html#af40706de62e9aeaf9eba8f86e288839e":[5,1,0,1121,2]
+"d8/dc1/classUserListPainter.html#aeecacb2990e9816fd513bbeb0db65d39":[5,1,0,1121,7]
 };

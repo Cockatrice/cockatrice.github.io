@@ -1,5 +1,6 @@
 var NAVTREEINDEX38 =
 {
+"d5/de7/classDeckListModelCopyLimits.html#aba963d29b44fdfe063987833d6dc835d":[5,1,0,341,0],
 "d5/de7/classDeckListModelCopyLimits.html#af25d5f606f642cb151a779da8f72e0b1":[5,1,0,341,1],
 "d5/de7/classManaboxJsonParser.html":[5,1,0,649],
 "d5/de7/classManaboxJsonParser.html#a18acd8813b045d375e9477c19fdd53e4":[5,1,0,649,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX38 =
 "d6/d1a/classMainWindow.html#a69eba5deafcd5de1febe1c467096fdc9":[5,1,0,645,61],
 "d6/d1a/classMainWindow.html#a6a20a6f36883d30498c02d350ecb6374":[5,1,0,645,149],
 "d6/d1a/classMainWindow.html#a6f1d07830269a5e660c767fce3ea4ee0":[5,1,0,645,67],
-"d6/d1a/classMainWindow.html#a6fa16541842f8056bf6389d67d456fc9":[5,1,0,645,120],
-"d6/d1a/classMainWindow.html#a723444b0da64109e26c3318017cca896":[5,1,0,645,47]
+"d6/d1a/classMainWindow.html#a6fa16541842f8056bf6389d67d456fc9":[5,1,0,645,120]
 };

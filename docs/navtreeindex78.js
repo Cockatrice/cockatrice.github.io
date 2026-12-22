@@ -1,5 +1,6 @@
 var NAVTREEINDEX78 =
 {
+"db/dc8/classDlgLoadDeckFromClipboard.html#ac85d4e2942b6cfd0eb7d93a12b2bc194":[5,1,0,398,2],
 "db/dc8/classDlgLoadDeckFromClipboard.html#af4179eb5770881c1d60e814da6ac3837":[5,1,0,398,4],
 "db/dc9/hand__zone__logic_8h.html":[4,4,1,1,1],
 "db/dca/dlg__startup__card__check_8h.html":[4,1,0,0,0,1,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX78 =
 "db/df8/classDecklistNodeTree.html#ae89bd4a8d1778422b90f5c481756c8b9":[5,1,0,343,9],
 "db/df8/classDecklistNodeTree.html#af7dfde574f1fa1043bce8c49dc097401":[5,1,0,343,23],
 "db/df8/event__move__card_8proto.html":[5,2,0,10,0,0,0,109],
-"db/df8/event__move__card_8proto.html#adbedb258e13546cc707a6ebb073a3d8a":[5,2,0,10,0,0,0,109,2],
-"db/df9/classPlayerCounter.html":[5,1,0,718]
+"db/df8/event__move__card_8proto.html#adbedb258e13546cc707a6ebb073a3d8a":[5,2,0,10,0,0,0,109,2]
 };

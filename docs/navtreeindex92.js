@@ -1,5 +1,6 @@
 var NAVTREEINDEX92 =
 {
+"dd/db4/structpeg_1_1SetupFirstSets.html":[5,0,0,34,56],
 "dd/db4/structpeg_1_1SetupFirstSets.html":[5,1,0,6,55],
 "dd/db4/structpeg_1_1SetupFirstSets.html#a0e9e95bfe3e6083e9415ad192474ba9e":[5,0,0,34,56,0],
 "dd/db4/structpeg_1_1SetupFirstSets.html#a0e9e95bfe3e6083e9415ad192474ba9e":[5,1,0,6,55,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX92 =
 "dd/dd3/structCommand__KickFromGame.html":[5,1,0,221],
 "dd/dd3/structCommand__KickFromGame.html#ab50d04a9d552a51cf87b8bc60b50acff":[5,1,0,221,1],
 "dd/dd4/structCommand__RoomSay.html":[5,1,0,264],
-"dd/dd4/structServer__DatabaseInterface_1_1ReportCategoryCountRecord.html":[5,1,0,947,11],
-"dd/dd4/structServer__DatabaseInterface_1_1ReportCategoryCountRecord.html#a209b57482d2bc5032bc7ab2aed613edb":[5,1,0,947,11,1]
+"dd/dd4/structServer__DatabaseInterface_1_1ReportCategoryCountRecord.html":[5,1,0,947,11]
 };

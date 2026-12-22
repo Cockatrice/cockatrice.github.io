@@ -1,5 +1,6 @@
 var NAVTREEINDEX93 =
 {
+"dd/dd4/structServer__DatabaseInterface_1_1ReportCategoryCountRecord.html#a209b57482d2bc5032bc7ab2aed613edb":[5,1,0,947,11,1],
 "dd/dd4/structServer__DatabaseInterface_1_1ReportCategoryCountRecord.html#addb235c58b34d9e9dd4eddcc196bc00c":[5,1,0,947,11,0],
 "dd/dd6/classDeckEditorFilterDockWidget.html":[5,1,0,326],
 "dd/dd6/classDeckEditorFilterDockWidget.html#a190b3b5ce7c5a55b201e57690810a821":[5,1,0,326,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX93 =
 "dd/dea/classAbstractServerSocketInterface.html#a38a2fb1022677c463e936d83ec12169a":[5,1,0,22,26],
 "dd/dea/classAbstractServerSocketInterface.html#a3d5058e1822fc7977c75e2f76b33ea58":[5,1,0,22,52],
 "dd/dea/classAbstractServerSocketInterface.html#a3eda94b460cc36774b94f0bb44bff4a3":[5,1,0,22,25],
-"dd/dea/classAbstractServerSocketInterface.html#a3f329c4840150c46ef60b448dfb1d362":[5,1,0,22,80],
-"dd/dea/classAbstractServerSocketInterface.html#a41b3034c0494a8e0728ccbdcd5806acf":[5,1,0,22,59]
+"dd/dea/classAbstractServerSocketInterface.html#a3f329c4840150c46ef60b448dfb1d362":[5,1,0,22,80]
 };

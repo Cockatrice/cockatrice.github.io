@@ -1,5 +1,6 @@
 var NAVTREEINDEX31 =
 {
+"d4/ddf/at__risk__data__warning_8cpp.html#ad9fc97431d39b3484b909e410cc8238a":[5,2,0,0,1,4,8,1],
 "d4/de0/local__server_8h.html":[4,5,2,1],
 "d4/de2/appearance__settings_8h.html":[4,7,1,3],
 "d4/de4/structDrawProbabilityConfig.html":[5,1,0,421],
@@ -248,6 +249,5 @@ var NAVTREEINDEX31 =
 "d5/d0e/classServatrice.html#ab2cfacfe9a8d7eb2bf932b3b3baa3ab6":[5,1,0,931,51],
 "d5/d0e/classServatrice.html#ab4741f50bc3fc87817e81f5478f39982":[5,1,0,931,139],
 "d5/d0e/classServatrice.html#ab693618f2c25a1599a09dad0e2512646":[5,1,0,931,43],
-"d5/d0e/classServatrice.html#abab014a1225d39a90f904988e2d5995a":[5,1,0,931,80],
-"d5/d0e/classServatrice.html#abcaff54e2bcc64d13fe46ce8c278fb23":[5,1,0,931,131]
+"d5/d0e/classServatrice.html#abab014a1225d39a90f904988e2d5995a":[5,1,0,931,80]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX69 =
 {
+"da/d9d/edhrec__top__tags__api__response_8h.html":[4,3,2,2,2,0,9],
+"da/d9d/edhrec__top__tags__api__response_8h.html":[4,3,2,3,0,0,9],
 "da/d9d/edhrec__top__tags__api__response_8h.html":[4,5,1,0,0,9],
 "da/d9e/player__area_8h.html":[4,4,0,4,0,4],
 "da/da0/classHandCounter.html":[5,1,0,570],
@@ -247,7 +249,5 @@ var NAVTREEINDEX69 =
 "da/dbe/classSettingsView.html#a333174a0ef170b3737225dd0f7ff78f1":[5,1,0,1018,4],
 "da/dbe/classSettingsView.html#a429ad5548529617ef07007a185865a48":[5,1,0,1018,11],
 "da/dbe/classSettingsView.html#a44b35c49a5ba07c3e657a8b7397a047e":[5,1,0,1018,31],
-"da/dbe/classSettingsView.html#a4b22f39018ca1c051b4d88f6d2636683":[5,1,0,1018,1],
-"da/dbe/classSettingsView.html#a50084b24409a7ebfad12a2a0c95d637e":[5,1,0,1018,21],
-"da/dbe/classSettingsView.html#a50fb201c2c37c929c6e248ddda9a7d89":[5,1,0,1018,36]
+"da/dbe/classSettingsView.html#a4b22f39018ca1c051b4d88f6d2636683":[5,1,0,1018,1]
 };

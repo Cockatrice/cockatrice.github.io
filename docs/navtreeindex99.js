@@ -1,5 +1,6 @@
 var NAVTREEINDEX99 =
 {
+"de/d94/classExpression.html":[5,1,0,510],
 "de/d94/classExpression.html#a5eb71c0aeaec4c39653ef5c0f98fe016":[5,1,0,510,1],
 "de/d94/classExpression.html#a81382544fb0acdf8d90fa8e3674e58e7":[5,1,0,510,4],
 "de/d94/classExpression.html#aeda47fef358b57212d6f626cb3c1f9dc":[5,1,0,510,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX99 =
 "de/daa/classDlgTurnOrder.html#ad0804d8386364c4fd97c7cbaa63138d4":[5,1,0,416,2],
 "de/daa/classDlgTurnOrder.html#ae8171883b27f4201a59bea33f83e204f":[5,1,0,416,13],
 "de/daa/classDlgTurnOrder.html#af82c50a7e1e111375d1387393e3532b3":[5,1,0,416,7],
-"de/daa/classDlgTurnOrder.html#afd7a511f38d3edf8bb28c45985cde7dd":[5,1,0,416,11],
-"de/daa/get__text__with__max_8cpp.html":[5,2,0,0,1,4,7,18,11]
+"de/daa/classDlgTurnOrder.html#afd7a511f38d3edf8bb28c45985cde7dd":[5,1,0,416,11]
 };

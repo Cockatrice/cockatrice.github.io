@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"db/df9/classPlayerCounter.html":[5,1,0,718],
 "db/df9/classPlayerCounter.html#a10394261e9601e924d0bcbb4e6b0d86f":[5,1,0,718,5],
 "db/df9/classPlayerCounter.html#a109b8cab9e1491a0292b58090ef7dc28":[5,1,0,718,0],
 "db/df9/classPlayerCounter.html#a1279922bc170d20f3db21141db1e448d":[5,1,0,718,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "dc/d2c/classLibraryEdgeMarker.html#a80bef1040b82a093835d803f10b3544a":[5,1,0,625,3],
 "dc/d2c/classLibraryEdgeMarker.html#ab9e8e0da5faa9d6de7ffc673dfefab4e":[5,1,0,625,5],
 "dc/d2c/classLibraryEdgeMarker.html#ac4f6d7049fe4cd5cc1fc2d6669800b04":[5,1,0,625,0],
-"dc/d2e/pqNativeFileDialogEventTranslator_8h.html":[5,2,0,2,0,37],
-"dc/d2e/pqNativeFileDialogEventTranslator_8h_source.html":[5,2,0,2,0,37]
+"dc/d2e/pqNativeFileDialogEventTranslator_8h.html":[5,2,0,2,0,37]
 };

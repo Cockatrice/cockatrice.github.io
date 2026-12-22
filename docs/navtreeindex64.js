@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"d9/dfa/classpqTestUtility.html#a39b14f342811281222468c265cd9bc99":[5,1,0,798,30],
+"d9/dfa/classpqTestUtility.html#a41b8effff322c03756f7c4a6f67b6851":[5,1,0,798,32],
 "d9/dfa/classpqTestUtility.html#a4340b67d2deead86a11831dc9b39dc95":[5,1,0,798,49],
 "d9/dfa/classpqTestUtility.html#a43f39a8a025dcb228402a3b196f7ffbd":[5,1,0,798,8],
 "d9/dfa/classpqTestUtility.html#a45dc6a5a1b961c558d6620bdb6b5054a":[5,1,0,798,51],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "da/d1e/classVisualDeckEditorWidget.html#a240b81b963f58a4912736ebaad3ef09b":[5,1,0,1144,12],
 "da/d1e/classVisualDeckEditorWidget.html#a24197f83c873b1cbd6b7f2877a99e7c7":[5,1,0,1144,42],
 "da/d1e/classVisualDeckEditorWidget.html#a241de5f6dd9a0cd49cc226e1998153b0":[5,1,0,1144,13],
-"da/d1e/classVisualDeckEditorWidget.html#a29f8cc1863b5a2aa56cd826721333078":[5,1,0,1144,41],
-"da/d1e/classVisualDeckEditorWidget.html#a2b89132573d339b1760d6d4706daf77a":[5,1,0,1144,48],
-"da/d1e/classVisualDeckEditorWidget.html#a2bc82a251baf0191c60e8a7b71b4ac72":[5,1,0,1144,19]
+"da/d1e/classVisualDeckEditorWidget.html#a29f8cc1863b5a2aa56cd826721333078":[5,1,0,1144,41]
 };

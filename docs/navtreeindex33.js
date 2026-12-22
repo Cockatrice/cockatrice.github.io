@@ -1,5 +1,6 @@
 var NAVTREEINDEX33 =
 {
+"d5/d43/card__database__view_8h_source.html":[5,2,0,0,1,4,7,2,1],
 "d5/d43/pqTreeViewEventTranslator_8h.html":[5,2,0,2,0,54],
 "d5/d43/pqTreeViewEventTranslator_8h_source.html":[5,2,0,2,0,54],
 "d5/d43/step__indicator__widget_8h.html":[5,2,0,0,1,4,7,9,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX33 =
 "d5/d66/completer__utils_8cpp.html#a5bdbe941e7fb9790c01d38b84861441e":[5,2,0,0,1,4,7,18,6,1],
 "d5/d66/completer__utils_8cpp.html#ad248696ca96b85f39879a5796f1e8e22":[5,2,0,0,1,4,7,18,6,0],
 "d5/d66/completer__utils_8cpp.html#af19d3d81fc8d6fb54ae7fba7b36cdbee":[5,2,0,0,1,4,7,18,6,2],
-"d5/d67/classLatencyStatusWidget.html":[5,1,0,621],
-"d5/d67/classLatencyStatusWidget.html#a03e541566974c1a3dc9cc56c655e2a68":[5,1,0,621,4]
+"d5/d67/classLatencyStatusWidget.html":[5,1,0,621]
 };

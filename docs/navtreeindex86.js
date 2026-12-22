@@ -1,5 +1,6 @@
 var NAVTREEINDEX86 =
 {
+"dc/ded/classDynamicFontSizeLabel.html#ad332f44b7eeb27469dd290e32dbf9207":[5,1,0,425,7],
 "dc/ded/classDynamicFontSizeLabel.html#ae22dbb465cfe67685e112c7319a0710a":[5,1,0,425,5],
 "dc/ded/classTableZoneLogic.html":[5,1,0,1068],
 "dc/ded/classTableZoneLogic.html#a21bc37b0e4a6d99c0d46de3ef9254b31":[5,1,0,1068,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX86 =
 "dd/d1e/classButtonGrid.html#a1080e63d958182d3343f551391ae9203":[5,1,0,75,5],
 "dd/d1e/classButtonGrid.html#a3719c5434bea3c440baf2cc10dda5e40":[5,1,0,75,6],
 "dd/d1e/classButtonGrid.html#a691481a51b35c29da6d4a30e2ebdb857":[5,1,0,75,0],
-"dd/d1e/classButtonGrid.html#a7373d1abc5a07acc306deaa472efad8f":[5,1,0,75,2],
-"dd/d1e/classButtonGrid.html#aa3808db0efdf616503fb1c915f65d15f":[5,1,0,75,4]
+"dd/d1e/classButtonGrid.html#a7373d1abc5a07acc306deaa472efad8f":[5,1,0,75,2]
 };

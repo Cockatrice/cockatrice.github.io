@@ -1,5 +1,6 @@
 var NAVTREEINDEX107 =
 {
+"df/da8/classPlayerDialogs.html#a3227114d248aeec813c5e5c81a05e100":[5,1,0,719,2],
 "df/da8/classPlayerDialogs.html#a5317e7be8d98b553cc7f4e9b6fdd9523":[5,1,0,719,10],
 "df/da8/classPlayerDialogs.html#a57b7f9d4eacaf3746f1717e054ca5010":[5,1,0,719,7],
 "df/da8/classPlayerDialogs.html#a646ab86143f78ff1f7eb5c6f69c2f20d":[5,1,0,719,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX107 =
 "df/dc5/classpqComboBoxEventTranslator.html":[5,1,0,759],
 "df/dc5/classpqComboBoxEventTranslator.html#a0d3281ddfe898f67005e882472d0fc13":[5,1,0,759,0],
 "df/dc5/classpqComboBoxEventTranslator.html#a1f0883974100c09f9b8ab0e52045e463":[5,1,0,759,9],
-"df/dc5/classpqComboBoxEventTranslator.html#a5bbf8980355a611137216d58d3e8edb5":[5,1,0,759,2],
-"df/dc5/classpqComboBoxEventTranslator.html#a657c1a307f874ecc9f09d28b2b715169":[5,1,0,759,8]
+"df/dc5/classpqComboBoxEventTranslator.html#a5bbf8980355a611137216d58d3e8edb5":[5,1,0,759,2]
 };

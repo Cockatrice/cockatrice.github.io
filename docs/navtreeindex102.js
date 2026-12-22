@@ -1,5 +1,6 @@
 var NAVTREEINDEX102 =
 {
+"de/df3/structResponse__DeckDownload.html#ac7aea09aa4a1d36bd6ad4f5e0ff84d6f":[5,1,0,870,1],
 "de/df3/structResponse__DeckDownload.html#aed27e23e813aa181e459d1b771266d18":[5,1,0,870,2],
 "de/df6/deck__stats__interface_8cpp.html":[5,2,0,0,1,0,2,1,1],
 "de/df8/printing__selector__card__sorting__widget_8cpp.html":[5,2,0,0,1,4,7,11,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX102 =
 "df/d30/classpeg_1_1ParserGenerator_1_1SyntaxErrorException.html#ad39cfca49fd993e715578828c87b36b7":[5,0,0,34,59,3,2],
 "df/d30/classpeg_1_1ParserGenerator_1_1SyntaxErrorException.html#ad39cfca49fd993e715578828c87b36b7":[5,1,0,6,58,3,2],
 "df/d30/classpeg_1_1ParserGenerator_1_1SyntaxErrorException.html#ae91e68f297279b7f0f999559ab3dadbf":[5,0,0,34,59,3,1],
-"df/d30/classpeg_1_1ParserGenerator_1_1SyntaxErrorException.html#ae91e68f297279b7f0f999559ab3dadbf":[5,1,0,6,58,3,1],
-"df/d30/classpeg_1_1ParserGenerator_1_1SyntaxErrorException.html#aef19e211dc57ae24393d7ee286c24b4e":[5,0,0,34,59,3,0]
+"df/d30/classpeg_1_1ParserGenerator_1_1SyntaxErrorException.html#ae91e68f297279b7f0f999559ab3dadbf":[5,1,0,6,58,3,1]
 };

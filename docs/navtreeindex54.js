@@ -1,5 +1,7 @@
 var NAVTREEINDEX54 =
 {
+"d8/d91/structCommand__DeckDel.html":[5,1,0,177],
+"d8/d91/structCommand__DeckDel.html#a0c365482d17ab0634112100110cb027e":[5,1,0,177,1],
 "d8/d92/game__type__map_8h.html":[5,2,0,0,1,4,7,14,11],
 "d8/d92/game__type__map_8h.html#af118a85eae94b82c8525f2b158b09535":[5,2,0,0,1,4,7,14,11,0],
 "d8/d92/game__type__map_8h_source.html":[5,2,0,0,1,4,7,14,11],
@@ -247,7 +249,5 @@ var NAVTREEINDEX54 =
 "d8/d9f/classDeckCardZoneDisplayWidget.html#a25159e245edc7f37e636086097bcaa92":[5,1,0,320,28],
 "d8/d9f/classDeckCardZoneDisplayWidget.html#a2680a4ce837b1ed318bd1ef3824cb1ab":[5,1,0,320,24],
 "d8/d9f/classDeckCardZoneDisplayWidget.html#a2920a3ed55433d87d748e9704bbf819f":[5,1,0,320,23],
-"d8/d9f/classDeckCardZoneDisplayWidget.html#a3203ca39c3144eeea4d1a45fd39c56ac":[5,1,0,320,27],
-"d8/d9f/classDeckCardZoneDisplayWidget.html#a32f8fd124c9e4f11da6de1d656e101db":[5,1,0,320,5],
-"d8/d9f/classDeckCardZoneDisplayWidget.html#a3864404c99bdc19c74bf44d516a390a7":[5,1,0,320,6]
+"d8/d9f/classDeckCardZoneDisplayWidget.html#a3203ca39c3144eeea4d1a45fd39c56ac":[5,1,0,320,27]
 };

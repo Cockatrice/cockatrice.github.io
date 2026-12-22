@@ -1,5 +1,7 @@
 var NAVTREEINDEX58 =
 {
+"d9/d08/view__zone__widget_8h.html":[4,4,0,4,1,7],
+"d9/d09/replay__manager__state__test_8cpp.html":[4,8,6],
 "d9/d0b/playmat__resolver_8h.html":[5,2,0,4,0,0,17],
 "d9/d0b/playmat__resolver_8h.html#aa6af7aa8bf02538e1c694e4967956f91":[5,2,0,4,0,0,17,0],
 "d9/d0b/playmat__resolver_8h.html#acddc7acbfe257e554150d8422acb2b18":[5,2,0,4,0,0,17,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX58 =
 "d9/d35/classCardPictureLoaderWorkerWork.html#afd089911d98f940e58167f9110968f44":[4,1,1,5,5],
 "d9/d35/classCardPictureLoaderWorkerWork.html#afd089911d98f940e58167f9110968f44":[4,2,0,5,5],
 "d9/d36/classAppearanceSettings.html":[5,1,0,36],
-"d9/d36/classAppearanceSettings.html#a08fb2b89a5536b5d64f57d27e4a6f94a":[5,1,0,36,2],
-"d9/d36/classAppearanceSettings.html#a2139cc949bf84361fd1fb5e5e7c2a94b":[5,1,0,36,22],
-"d9/d36/classAppearanceSettings.html#a2a952aeb152254b8be582fda64574331":[5,1,0,36,11]
+"d9/d36/classAppearanceSettings.html#a08fb2b89a5536b5d64f57d27e4a6f94a":[5,1,0,36,2]
 };

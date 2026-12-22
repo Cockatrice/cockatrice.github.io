@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"d9/d71/card__database__visual__display__model_8cpp.html#ab97a595c6a746bc740453329e94ecb23":[5,2,0,8,0,0,0,7,0],
+"d9/d71/structCommand__GameSay_1_1GameCommand.html":[5,1,0,203,0],
 "d9/d71/structCommand__GameSay_1_1GameCommand.html#a96e3e837bdffb2cce9c3a9614173ec70":[5,1,0,203,0,0],
 "d9/d72/commander__spellbook__deck__request_8cpp.html":[5,2,0,0,1,4,7,16,0,1,0,4],
 "d9/d74/classEdhrecDeckApiResponse.html":[5,1,0,446],
@@ -247,7 +249,5 @@ var NAVTREEINDEX60 =
 "d9/da4/interface__card__preference__provider_8h.html":[5,2,0,7,0,0,2],
 "d9/da4/interface__card__preference__provider_8h_source.html":[5,2,0,7,0,0,2],
 "d9/da5/classpqSpinBoxEventTranslatorTester.html":[5,1,0,790],
-"d9/da5/classpqSpinBoxEventTranslatorTester.html#a05b630e125aa2023073dfd8b8ce1b37a":[5,1,0,790,17],
-"d9/da5/classpqSpinBoxEventTranslatorTester.html#a179e20a48383eaf5ac3587ce1ca685bd":[5,1,0,790,6],
-"d9/da5/classpqSpinBoxEventTranslatorTester.html#a2a0e797a4cdb5c56b12877ce07cf5be1":[5,1,0,790,9]
+"d9/da5/classpqSpinBoxEventTranslatorTester.html#a05b630e125aa2023073dfd8b8ce1b37a":[5,1,0,790,17]
 };

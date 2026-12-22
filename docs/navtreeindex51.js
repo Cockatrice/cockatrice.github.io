@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"d8/d02/classFeatureIntroBadge.html#a6957a9a62198f65f77ac7186ab719c0b":[5,1,0,514,1],
 "d8/d02/classFeatureIntroBadge.html#aa34a6fa87a58f7e8fd50556b0a513ef9":[5,1,0,514,3],
 "d8/d02/classFeatureIntroBadge.html#ab813e7fbcee71ec70f4d2b9382d1a15f":[5,1,0,514,0],
 "d8/d02/group__ConnectionDialogs.html":[4,1,0,0,0,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "d8/d33/structCommand__RemoveUserAvatar_1_1ModeratorCommand.html#ad858a6c9cd4d74b20824f7722e966e53":[5,1,0,238,0,0],
 "d8/d35/dlg__my__reports_8cpp.html":[5,2,0,0,1,4,7,4,44],
 "d8/d35/group__Network.html":[4,5],
-"d8/d36/visual__deck__editor__widget_8h.html":[4,3,1,3],
-"d8/d39/counter__limits_8h.html":[5,2,0,14,0,0,3]
+"d8/d36/visual__deck__editor__widget_8h.html":[4,3,1,3]
 };

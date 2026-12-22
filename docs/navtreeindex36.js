@@ -1,5 +1,6 @@
 var NAVTREEINDEX36 =
 {
+"d5/dac/classPlaymatSettingsDialog.html":[5,1,0,736],
 "d5/dac/classPlaymatSettingsDialog.html#a01707a40b93f9191d0dbac1a3b2760d0":[5,1,0,736,25],
 "d5/dac/classPlaymatSettingsDialog.html#a070633235bd3f25aa8222b91ec92ffad":[5,1,0,736,19],
 "d5/dac/classPlaymatSettingsDialog.html#a07afd929b577e6dbb8abacdd47f11388":[5,1,0,736,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX36 =
 "d5/dbb/structpeg_1_1scope__exit.html#ab02718b4e5c04059f8861f9e9e057e1c":[5,1,0,6,1,4],
 "d5/dbb/structpeg_1_1scope__exit.html#abecc3f4fbf503f7cf523cb5b54984aea":[5,0,0,34,2,5],
 "d5/dbb/structpeg_1_1scope__exit.html#abecc3f4fbf503f7cf523cb5b54984aea":[5,1,0,6,1,5],
-"d5/dbb/structpeg_1_1scope__exit.html#adeb78c7c73c2eb024845c856e3923217":[5,0,0,34,2,6],
-"d5/dbb/structpeg_1_1scope__exit.html#adeb78c7c73c2eb024845c856e3923217":[5,1,0,6,1,6]
+"d5/dbb/structpeg_1_1scope__exit.html#adeb78c7c73c2eb024845c856e3923217":[5,0,0,34,2,6]
 };

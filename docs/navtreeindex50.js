@@ -1,5 +1,6 @@
 var NAVTREEINDEX50 =
 {
+"d7/dd6/classPlayerMenu.html#a959d7d816ae9103d931ec8d2902b6b4d":[5,1,0,728,7],
 "d7/dd6/classPlayerMenu.html#a9a00f5b64d80f42c1559a4bfe6914526":[5,1,0,728,19],
 "d7/dd6/classPlayerMenu.html#aa179e8ad3f740c6fba49ae2ceb3775b1":[5,1,0,728,8],
 "d7/dd6/classPlayerMenu.html#ac0598367f937d065bd9053f855840179":[5,1,0,728,26],
@@ -248,6 +249,5 @@ var NAVTREEINDEX50 =
 "d8/d01/structServer__DatabaseInterface_1_1DeckFileData.html#a9ac69307c3da05e88ca7cbbe9029e933":[5,1,0,947,2,6],
 "d8/d01/structServer__DatabaseInterface_1_1DeckFileData.html#ad910ae381a95e946b74e8751ee7c9e0e":[5,1,0,947,2,2],
 "d8/d02/classFeatureIntroBadge.html":[5,1,0,514],
-"d8/d02/classFeatureIntroBadge.html#a3da28839c53bf9135e1ae4d834332cc4":[5,1,0,514,2],
-"d8/d02/classFeatureIntroBadge.html#a6957a9a62198f65f77ac7186ab719c0b":[5,1,0,514,1]
+"d8/d02/classFeatureIntroBadge.html#a3da28839c53bf9135e1ae4d834332cc4":[5,1,0,514,2]
 };

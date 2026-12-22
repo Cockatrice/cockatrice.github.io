@@ -1,5 +1,6 @@
 var NAVTREEINDEX32 =
 {
+"d5/d0e/classServatrice.html#abcaff54e2bcc64d13fe46ce8c278fb23":[5,1,0,931,131],
 "d5/d0e/classServatrice.html#abe6c746eb8d754fdf92bb55bc206c18a":[5,1,0,931,164],
 "d5/d0e/classServatrice.html#ac098e504ae78d781a6832a98fb4e32a2":[5,1,0,931,173],
 "d5/d0e/classServatrice.html#ac5fee7a2e7366aacf87ea191332c670d":[5,1,0,931,134],
@@ -248,6 +249,5 @@ var NAVTREEINDEX32 =
 "d5/d3d/password__hash__test_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627":[5,2,0,17,42,0],
 "d5/d42/structResponse__ListUsers.html":[5,1,0,887],
 "d5/d42/structResponse__ListUsers.html#a167a24c5a0b85c469cf46f5ebce4d04c":[5,1,0,887,1],
-"d5/d43/card__database__view_8h.html":[5,2,0,0,1,4,7,2,1],
-"d5/d43/card__database__view_8h_source.html":[5,2,0,0,1,4,7,2,1]
+"d5/d43/card__database__view_8h.html":[5,2,0,0,1,4,7,2,1]
 };

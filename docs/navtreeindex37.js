@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"d5/dbb/structpeg_1_1scope__exit.html#adeb78c7c73c2eb024845c856e3923217":[5,1,0,6,1,6],
 "d5/dbc/user__list__panel__widget_8cpp.html":[5,2,0,0,1,4,7,14,2,22],
 "d5/dbd/custom__zone__menu_8cpp.html":[5,2,0,0,1,3,4,0,3],
 "d5/dbf/deck__list__node__tree_8h.html":[5,2,0,4,0,0,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "d5/de7/classDeckListModelCopyLimits.html#a112298b116e0076ad4e3e5cb300284e0":[5,1,0,341,5],
 "d5/de7/classDeckListModelCopyLimits.html#a1e7b466d99f3cb49146b18c9ce333fa5":[5,1,0,341,3],
 "d5/de7/classDeckListModelCopyLimits.html#a4067f449d42a3dd554e4840785d45a04":[5,1,0,341,4],
-"d5/de7/classDeckListModelCopyLimits.html#a7848f5787826a4aff521554b0e2bb72c":[5,1,0,341,2],
-"d5/de7/classDeckListModelCopyLimits.html#aba963d29b44fdfe063987833d6dc835d":[5,1,0,341,0]
+"d5/de7/classDeckListModelCopyLimits.html#a7848f5787826a4aff521554b0e2bb72c":[5,1,0,341,2]
 };

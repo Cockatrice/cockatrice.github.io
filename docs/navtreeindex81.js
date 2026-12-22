@@ -1,5 +1,6 @@
 var NAVTREEINDEX81 =
 {
+"dc/d49/server__spectator_8h_source.html":[5,2,0,9,0,0,1,1,0,27],
 "dc/d4b/arrow__target_8cpp.html":[5,2,0,0,1,3,0,12],
 "dc/d4d/custom_card_pictures.html":[0,0,7],
 "dc/d4d/custom_card_pictures.html#custom-card-database-picurl":[0,0,7,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX81 =
 "dc/d63/classTabDeckEditorVisual.html#af65c4ade9485855b3f003088abc9c95c":[4,1,0,4,0,2,6],
 "dc/d63/classTabDeckEditorVisual.html#af65c4ade9485855b3f003088abc9c95c":[4,3,1,0,2,6],
 "dc/d63/classTabDeckEditorVisual.html#af65c4ade9485855b3f003088abc9c95c":[4,3,1,1,0,2,6],
-"dc/d63/classTokenPreviewWidget.html":[5,1,0,1101],
-"dc/d63/classTokenPreviewWidget.html#a0875ca849bd1ef0bbcd06baaa7a1c0e9":[5,1,0,1101,4]
+"dc/d63/classTokenPreviewWidget.html":[5,1,0,1101]
 };

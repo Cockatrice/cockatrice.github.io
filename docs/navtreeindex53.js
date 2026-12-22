@@ -1,5 +1,7 @@
 var NAVTREEINDEX53 =
 {
+"d8/d62/classPendingCommand.html#a4c22919b01a759831028af37c8f793c4":[5,1,0,703,8],
+"d8/d62/classPendingCommand.html#a592d604b15abf4153c4b401484396324":[5,1,0,703,2],
 "d8/d62/classPendingCommand.html#abfe09fdbfcd0830f72fcc57b01eca3e2":[5,1,0,703,9],
 "d8/d62/classPendingCommand.html#ae378679748817aaa01534f12159cd5b7":[5,1,0,703,5],
 "d8/d62/classPendingCommand.html#ae81d58d0613d371933f65752b28d9216":[5,1,0,703,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX53 =
 "d8/d8e/classManaSymbolWidget.html#ae4090f2e0e4469c6e55047ca7e3e7db3":[5,1,0,664,3],
 "d8/d8e/classManaSymbolWidget.html#aee8168f16cd98bb6109af1409ccb1312":[5,1,0,664,13],
 "d8/d8e/classManaSymbolWidget.html#af3b9d0c0677785e6f05fe468cc254a97":[5,1,0,664,10],
-"d8/d8e/classManaSymbolWidget.html#af6955a9dcbc06e0a19a5867d77f1d613":[5,1,0,664,2],
-"d8/d91/structCommand__DeckDel.html":[5,1,0,177],
-"d8/d91/structCommand__DeckDel.html#a0c365482d17ab0634112100110cb027e":[5,1,0,177,1]
+"d8/d8e/classManaSymbolWidget.html#af6955a9dcbc06e0a19a5867d77f1d613":[5,1,0,664,2]
 };

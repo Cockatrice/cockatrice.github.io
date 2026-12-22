@@ -1,5 +1,7 @@
 var NAVTREEINDEX62 =
 {
+"d9/dcc/classSpoilerBackgroundUpdater.html#a957892ae342b045b3a8f9b6411fe21a1":[5,1,0,1042,21],
+"d9/dcc/classSpoilerBackgroundUpdater.html#a9e5ee4d37e216bead21e6822b2573ba6":[5,1,0,1042,17],
 "d9/dcc/classSpoilerBackgroundUpdater.html#aadebbb948ea66e4425661434168ead5f":[5,1,0,1042,24],
 "d9/dcc/classSpoilerBackgroundUpdater.html#ab01086ef03bdc941105635d51649ebb9":[5,1,0,1042,19],
 "d9/dcc/classSpoilerBackgroundUpdater.html#ab8af3d876a3dac4f2da8bbebfe44eb47":[5,1,0,1042,29],
@@ -247,7 +249,5 @@ var NAVTREEINDEX62 =
 "d9/de1/classDeckListModel.html#abc148eac619b9e6ca14691c0d73f1395":[4,3,0,5,37],
 "d9/de1/classDeckListModel.html#abc4f073d38fb12cf2dcd1c3949615db6":[4,3,0,5,41],
 "d9/de1/classDeckListModel.html#ac31406c75864382e2499851f3c84460e":[4,3,0,5,3],
-"d9/de1/classDeckListModel.html#aceb783126435fc113dcb903a9ef31f0f":[4,3,0,5,13],
-"d9/de1/classDeckListModel.html#acf9b31e662afe4a86fbb2b4cc98f759a":[4,3,0,5,57],
-"d9/de1/classDeckListModel.html#ad0abbec6eacb2e42ea95ed23080de242":[4,3,0,5,27]
+"d9/de1/classDeckListModel.html#aceb783126435fc113dcb903a9ef31f0f":[4,3,0,5,13]
 };

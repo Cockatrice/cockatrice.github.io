@@ -1,5 +1,7 @@
 var NAVTREEINDEX65 =
 {
+"da/d1e/classVisualDeckEditorWidget.html#a2b89132573d339b1760d6d4706daf77a":[5,1,0,1144,48],
+"da/d1e/classVisualDeckEditorWidget.html#a2bc82a251baf0191c60e8a7b71b4ac72":[5,1,0,1144,19],
 "da/d1e/classVisualDeckEditorWidget.html#a2cbfe7c71ca5d4dbab2b25f2955cd22b":[5,1,0,1144,8],
 "da/d1e/classVisualDeckEditorWidget.html#a33fbeb7ddf717fb50c1f6890dae68880":[5,1,0,1144,49],
 "da/d1e/classVisualDeckEditorWidget.html#a3da6597ad42d6158e3e1a700c6bebbc7":[5,1,0,1144,47],
@@ -247,7 +249,5 @@ var NAVTREEINDEX65 =
 "da/d3b/classUserListWidget.html#a04e0fb8b644f6b7f1bbccc52296aa0f5":[5,1,0,1125,18],
 "da/d3b/classUserListWidget.html#a07597f9d44a03ecf736264983c306240":[5,1,0,1125,84],
 "da/d3b/classUserListWidget.html#a08c6b6d78c02282556f6d69957dd524f":[5,1,0,1125,68],
-"da/d3b/classUserListWidget.html#a0befc4d9d5a63a09920d5e2245c886ae":[5,1,0,1125,62],
-"da/d3b/classUserListWidget.html#a174e6f6b95d07955d45eaa065024def3":[5,1,0,1125,3],
-"da/d3b/classUserListWidget.html#a177f14d4026cfa7a09dae10e0b395663":[5,1,0,1125,48]
+"da/d3b/classUserListWidget.html#a0befc4d9d5a63a09920d5e2245c886ae":[5,1,0,1125,62]
 };

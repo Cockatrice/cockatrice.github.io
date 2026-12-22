@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"db/d01/feature__intro__actions__test_8cpp.html":[5,2,0,17,4,0],
+"db/d02/structSFMT__T.html":[5,1,0,1020],
 "db/d02/structSFMT__T.html#a7bf9ad40f20e770d1e703b70248a5386":[5,1,0,1020,1],
 "db/d02/structSFMT__T.html#adff6ae93dbd68c2f74a96b99367aba24":[5,1,0,1020,0],
 "db/d03/card__database__manager_8h.html":[5,2,0,3,0,0,0,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "db/d21/classEdhrecCommanderApiResponse.html#a2c7829ec89dd77781abdee1f82aaf7d5":[4,5,1,0,0,13,1],
 "db/d21/classEdhrecCommanderApiResponse.html#a59ac854c84112fb7030b3e7414e91d81":[4,3,2,2,2,0,13,6],
 "db/d21/classEdhrecCommanderApiResponse.html#a59ac854c84112fb7030b3e7414e91d81":[4,3,2,3,0,0,13,6],
-"db/d21/classEdhrecCommanderApiResponse.html#a59ac854c84112fb7030b3e7414e91d81":[4,5,1,0,0,13,6],
-"db/d21/classEdhrecCommanderApiResponse.html#a6052ec3f70778dd8f890dfd39192b80c":[4,3,2,2,2,0,13,3],
-"db/d21/classEdhrecCommanderApiResponse.html#a6052ec3f70778dd8f890dfd39192b80c":[4,3,2,3,0,0,13,3]
+"db/d21/classEdhrecCommanderApiResponse.html#a59ac854c84112fb7030b3e7414e91d81":[4,5,1,0,0,13,6]
 };

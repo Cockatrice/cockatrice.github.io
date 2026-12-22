@@ -1,5 +1,6 @@
 var NAVTREEINDEX96 =
 {
+"de/d23/namespaceDeckLinkToApiTransformer.html#a15829804ecf369317209e8dbd4d45319":[5,0,0,17,8],
 "de/d23/namespaceDeckLinkToApiTransformer.html#a3db155dfbb3fb857dba5041d72dea623":[5,0,0,17,9],
 "de/d23/namespaceDeckLinkToApiTransformer.html#a8cf4d972f85f2f98059b918f6d8460cf":[5,0,0,17,2],
 "de/d23/namespaceDeckLinkToApiTransformer.html#a975381d4207738d8ea5cafe5745d6bd4":[5,0,0,17,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX96 =
 "de/d3d/classTabbedDeckViewContainer.html#a0152d6e069fe32016d56776e3db9bae5":[5,1,0,1055,2],
 "de/d3d/classTabbedDeckViewContainer.html#a35117579c96e4d69d9e2e5b2c543d3f4":[5,1,0,1055,4],
 "de/d3d/classTabbedDeckViewContainer.html#a384205ea0fac856853032a1df49c4431":[5,1,0,1055,0],
-"de/d3d/classTabbedDeckViewContainer.html#a3f68d18e7c903cfac1faa8f55230ba98":[5,1,0,1055,7],
-"de/d3d/classTabbedDeckViewContainer.html#a72cb49e91a46f166ac0f1bbe9b40c2fa":[5,1,0,1055,3]
+"de/d3d/classTabbedDeckViewContainer.html#a3f68d18e7c903cfac1faa8f55230ba98":[5,1,0,1055,7]
 };

@@ -1,6 +1,7 @@
 var settings__migration_8cpp =
 [
     [ "appearanceMaxFontSizeMigrationPending", "d8/d3d/settings__migration_8cpp.html#a0b0bb341e11b52c5ed3d2bc5eac8224c", null ],
+    [ "findFontsSectionInsertLine", "d8/d3d/settings__migration_8cpp.html#a8fda299ece84de1c82d045c2bb97945f", null ],
     [ "fontsTomlHasExplicitCardTextMax", "d8/d3d/settings__migration_8cpp.html#a6c8ebf636079284b969a57a593a505d8", null ],
     [ "gameFiltersCamelCaseMigrationPending", "d8/d3d/settings__migration_8cpp.html#a666f57a1dfe31afed94084ee45161c24", null ],
     [ "hasPendingGlobalIniSettings", "d8/d3d/settings__migration_8cpp.html#ace8e511ed4f74ce7424f06c9c5d9ddb3", null ],

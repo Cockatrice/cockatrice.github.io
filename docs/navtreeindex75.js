@@ -1,5 +1,7 @@
 var NAVTREEINDEX75 =
 {
+"db/d5f/classDlgSettings.html#a03af1fc6fa43f727b969bb759a36d329":[5,1,0,409,2],
+"db/d5f/classDlgSettings.html#a15578ff9a5952e97be5bb64df6075b4e":[5,1,0,409,0],
 "db/d5f/classDlgSettings.html#a212d395eb8f597d800d9ec1edb6de9f2":[5,1,0,409,20],
 "db/d5f/classDlgSettings.html#a2bcfbe880a2f1dbebb207fd9c810bc27":[5,1,0,409,12],
 "db/d5f/classDlgSettings.html#a305bc364671124dcb9ce48ac5ad7d785":[5,1,0,409,6],
@@ -224,13 +226,13 @@ var NAVTREEINDEX75 =
 "db/d7a/classCardHoverWidget.html#a0fd8b9d1a44700fd93833c6eb43fdc10":[5,1,0,103,57],
 "db/d7a/classCardHoverWidget.html#a12204e7525c042c42b638e6e30365db7":[5,1,0,103,32],
 "db/d7a/classCardHoverWidget.html#a159a11944096f73a9eb6a38a051b32c2":[5,1,0,103,12],
-"db/d7a/classCardHoverWidget.html#a15a8c4280a0b945e45e928a85beca2f9":[5,1,0,103,93],
+"db/d7a/classCardHoverWidget.html#a15a8c4280a0b945e45e928a85beca2f9":[5,1,0,103,92],
 "db/d7a/classCardHoverWidget.html#a17fc6f174226b26e87c5b32845608a8e":[5,1,0,103,63],
 "db/d7a/classCardHoverWidget.html#a1ead92360528fb4b9a4ec4de24faf371":[5,1,0,103,60],
 "db/d7a/classCardHoverWidget.html#a1fb72b167bc6d8315e2edb869a846a6c":[5,1,0,103,70],
 "db/d7a/classCardHoverWidget.html#a203f8455fcd6c9fc3afcc2b40b2c6da9":[5,1,0,103,72],
 "db/d7a/classCardHoverWidget.html#a2152aa704092ce9f90de69b846480ef2":[5,1,0,103,75],
-"db/d7a/classCardHoverWidget.html#a22cc430093027fd13eef39fd6f72c774":[5,1,0,103,100],
+"db/d7a/classCardHoverWidget.html#a22cc430093027fd13eef39fd6f72c774":[5,1,0,103,99],
 "db/d7a/classCardHoverWidget.html#a244870473876b2228137647a97db3bda":[5,1,0,103,47],
 "db/d7a/classCardHoverWidget.html#a25d3e7297a2aca701fffd1f2e7809a27":[5,1,0,103,35],
 "db/d7a/classCardHoverWidget.html#a29cfa786c634e96599d551331b6c78ef":[5,1,0,103,68],
@@ -239,15 +241,13 @@ var NAVTREEINDEX75 =
 "db/d7a/classCardHoverWidget.html#a304f8d0671cd156a19a8e6644c96bcf8":[5,1,0,103,40],
 "db/d7a/classCardHoverWidget.html#a38c81829bdff2ab937df74fd2d2b8b81":[5,1,0,103,2],
 "db/d7a/classCardHoverWidget.html#a3a5cad290899cac633ae7734d8ee4014":[5,1,0,103,21],
-"db/d7a/classCardHoverWidget.html#a3d3e733c0bd4436d4fb5315cd3eec6eb":[5,1,0,103,96],
+"db/d7a/classCardHoverWidget.html#a3d3e733c0bd4436d4fb5315cd3eec6eb":[5,1,0,103,95],
 "db/d7a/classCardHoverWidget.html#a41bfc46802ff1652e0e30e886985567c":[5,1,0,103,58],
 "db/d7a/classCardHoverWidget.html#a46e171b027af32336102e8ba0491d4a3":[5,1,0,103,30],
 "db/d7a/classCardHoverWidget.html#a4a52850b09e77078ae89b79b81dbb15a":[5,1,0,103,42],
 "db/d7a/classCardHoverWidget.html#a4b3b468795a2863f5c5db18e4ba3303a":[5,1,0,103,49],
-"db/d7a/classCardHoverWidget.html#a4f59c81670f0ddf364626268bdc1a076":[5,1,0,103,104],
+"db/d7a/classCardHoverWidget.html#a4f59c81670f0ddf364626268bdc1a076":[5,1,0,103,103],
 "db/d7a/classCardHoverWidget.html#a52981ac1213261b613559ae23d8cb01a":[5,1,0,103,52],
 "db/d7a/classCardHoverWidget.html#a551a481d7edb27b038ec3c5429344e2e":[5,1,0,103,3],
-"db/d7a/classCardHoverWidget.html#a56a6335d06f54a8f07fea030b22354bc":[5,1,0,103,31],
-"db/d7a/classCardHoverWidget.html#a57c991e2a69d3d47fa1e20f70749ab58":[5,1,0,103,90],
-"db/d7a/classCardHoverWidget.html#a596aca9af9318e65bcd6190496d0439c":[5,1,0,103,11]
+"db/d7a/classCardHoverWidget.html#a56a6335d06f54a8f07fea030b22354bc":[5,1,0,103,31]
 };

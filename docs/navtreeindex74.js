@@ -1,5 +1,7 @@
 var NAVTREEINDEX74 =
 {
+"db/d43/classEdhrecApiResponseCardContainer.html#a8deb5c334a6c620f259d6770ac989785":[5,1,0,428,7],
+"db/d43/classEdhrecApiResponseCardContainer.html#a8f4ddb8bf5bbf354f14ca056389853ae":[5,1,0,428,0],
 "db/d43/classEdhrecApiResponseCardContainer.html#a98b70295486faa9739b1379462e41118":[5,1,0,428,5],
 "db/d43/classEdhrecApiResponseCardContainer.html#aac118fd5c07e81a35e22a9fe37683744":[5,1,0,428,2],
 "db/d43/classEdhrecApiResponseCardContainer.html#aac70c4ef2aae1a663d74c4c5f8240c09":[5,1,0,428,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX74 =
 "db/d5d/classTabArchidekt.html#aff479defa71d268e3238f6d336174b3a":[5,1,0,1054,9],
 "db/d5d/user__list__proxy_8h.html":[4,1,11],
 "db/d5e/raise__on__hover_8cpp.html":[5,2,0,14,0,0,23],
-"db/d5f/classDlgSettings.html":[5,1,0,409],
-"db/d5f/classDlgSettings.html#a03af1fc6fa43f727b969bb759a36d329":[5,1,0,409,2],
-"db/d5f/classDlgSettings.html#a15578ff9a5952e97be5bb64df6075b4e":[5,1,0,409,0]
+"db/d5f/classDlgSettings.html":[5,1,0,409]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"d6/d66/structCommand__SetPlaymat.html#a0c6ec8caf8181bf8e751fc281cf05ab8":[5,1,0,271,1],
 "d6/d67/serverinfo__playerproperties_8proto.html":[5,2,0,10,0,0,0,204],
 "d6/d67/serverinfo__playerproperties_8proto.html#adbedb258e13546cc707a6ebb073a3d8a":[5,2,0,10,0,0,0,204,2],
 "d6/d67/serverinfo__playerproperties_8proto_source.html":[5,2,0,10,0,0,0,204],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "d6/d8c/zip_8cpp.html#a482a9a7e2edd2d07b6be085afc8c7dae":[5,2,0,15,0,1,3,19],
 "d6/d8c/zip_8cpp.html#a4caecff39d2b9fb7c676c7a9eb5c9f00":[5,2,0,15,0,1,3,33],
 "d6/d8c/zip_8cpp.html#a620e764517f67824fcd6a35a5bf2e371":[5,2,0,15,0,1,3,41],
-"d6/d8c/zip_8cpp.html#a62437c70c4f7d91af8ea117d864bcb50":[5,2,0,15,0,1,3,14],
-"d6/d8c/zip_8cpp.html#a6429e40902109384addb87b221c04142":[5,2,0,15,0,1,3,5]
+"d6/d8c/zip_8cpp.html#a62437c70c4f7d91af8ea117d864bcb50":[5,2,0,15,0,1,3,14]
 };

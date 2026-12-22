@@ -1,5 +1,6 @@
 var NAVTREEINDEX84 =
 {
+"dc/d9f/carddatabase__test_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627":[5,2,0,17,1,0,0],
 "dc/da1/response__deck__download_8proto.html":[5,2,0,10,0,0,0,148],
 "dc/da1/response__deck__download_8proto.html#adbedb258e13546cc707a6ebb073a3d8a":[5,2,0,10,0,0,0,148,2],
 "dc/da2/structBarData.html":[5,1,0,67],
@@ -248,6 +249,5 @@ var NAVTREEINDEX84 =
 "dc/dcc/classDeckEditorPrintingSelectorDockWidget.html#ad49c999de82894351ef960db3b5801f2":[5,1,0,328,4],
 "dc/dcc/classDeckEditorPrintingSelectorDockWidget.html#ad5bc6609aa6138f6ac2db3e4e78af286":[5,1,0,328,0],
 "dc/dcc/classDeckEditorPrintingSelectorDockWidget.html#adb8f9361ae71b1c8e728c5fd28430674":[5,1,0,328,8],
-"dc/dcc/deck__editor__filter__dock__widget_8cpp.html":[5,2,0,0,1,4,7,2,10],
-"dc/dcc/dlg__login__prompt_8cpp.html":[5,2,0,0,1,4,7,4,40]
+"dc/dcc/deck__editor__filter__dock__widget_8cpp.html":[5,2,0,0,1,4,7,2,10]
 };

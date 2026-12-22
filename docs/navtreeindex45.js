@@ -1,5 +1,6 @@
 var NAVTREEINDEX45 =
 {
+"d6/df6/structpeg_1_1OpeSignature.html#afa53f0565c910b6f950f8fc0871942fb":[5,0,0,34,49,17],
 "d6/df6/structpeg_1_1OpeSignature.html#afa53f0565c910b6f950f8fc0871942fb":[5,1,0,6,48,17],
 "d6/df8/classDeckEditorPrintingSelectorHost.html":[5,1,0,329],
 "d6/df8/classDeckEditorPrintingSelectorHost.html#a2ed9bb5039b4a7be866cdb77b56fe22c":[5,1,0,329,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX45 =
 "d7/d24/structEvent__Join_1_1GameEvent.html":[5,1,0,475,0],
 "d7/d24/structEvent__Join_1_1GameEvent.html#af7cf311b5371bb5e0f3be1aa71075bf8":[5,1,0,475,0,0],
 "d7/d25/classRemoteReplayList__TreeModel_1_1MatchNode.html":[5,1,0,851,1],
-"d7/d25/classRemoteReplayList__TreeModel_1_1MatchNode.html#a0d64f51ddbee8f89337dc22ce93b5077":[5,1,0,851,1,0],
-"d7/d25/classRemoteReplayList__TreeModel_1_1MatchNode.html#a20d8237ab789ec119945fde03a7edccf":[5,1,0,851,1,1]
+"d7/d25/classRemoteReplayList__TreeModel_1_1MatchNode.html#a0d64f51ddbee8f89337dc22ce93b5077":[5,1,0,851,1,0]
 };

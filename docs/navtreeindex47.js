@@ -1,5 +1,6 @@
 var NAVTREEINDEX47 =
 {
+"d7/d66/card__database_8h_source.html":[5,2,0,3,0,0,0,2],
 "d7/d66/classSoundEngine.html":[5,1,0,1038],
 "d7/d66/classSoundEngine.html#a256073c12847ed925e2d72092ecffe68":[5,1,0,1038,11],
 "d7/d66/classSoundEngine.html#a38542d6aff0e4d7e29e635a0955b93d2":[5,1,0,1038,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX47 =
 "d7/d92/classVisualDeckStorageQuickSettingsWidget.html#a84e3296aa1e122ca0bfc1c0fa0597c86":[5,1,0,1147,14],
 "d7/d92/classVisualDeckStorageQuickSettingsWidget.html#a8d332a28cd96e6699181eb6b59b1fe45":[5,1,0,1147,38],
 "d7/d92/classVisualDeckStorageQuickSettingsWidget.html#a8dae091edd63491f3242ec39c788319f":[5,1,0,1147,13],
-"d7/d92/classVisualDeckStorageQuickSettingsWidget.html#a8e90b1721d4ebfefd95b5d00a62980b3":[5,1,0,1147,33],
-"d7/d92/classVisualDeckStorageQuickSettingsWidget.html#a8f28e39030c45cdc768b9dc2f2b527b8":[5,1,0,1147,21]
+"d7/d92/classVisualDeckStorageQuickSettingsWidget.html#a8e90b1721d4ebfefd95b5d00a62980b3":[5,1,0,1147,33]
 };

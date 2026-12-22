@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"d7/d92/classVisualDeckStorageQuickSettingsWidget.html#a8f28e39030c45cdc768b9dc2f2b527b8":[5,1,0,1147,21],
 "d7/d92/classVisualDeckStorageQuickSettingsWidget.html#a949b930fc50cc62562e915e29184c190":[5,1,0,1147,0],
 "d7/d92/classVisualDeckStorageQuickSettingsWidget.html#a949b930fc50cc62562e915e29184c190a9c168a972d2b25655bb1eb86cdb184f2":[5,1,0,1147,0,1],
 "d7/d92/classVisualDeckStorageQuickSettingsWidget.html#a949b930fc50cc62562e915e29184c190ae7185a7e19c4c6f3c567ecd88f664c8a":[5,1,0,1147,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "d7/db2/classGameEventHandler.html#a6f02d78d37926022e3e6f85af5a43abf":[5,1,0,548,55],
 "d7/db2/classGameEventHandler.html#a6f97ea2cf2372af6cf66fe87bc85e80b":[5,1,0,548,40],
 "d7/db2/classGameEventHandler.html#a715540b411b7b4e091b21e745026d7cf":[5,1,0,548,76],
-"d7/db2/classGameEventHandler.html#a740b327f0c86dced20205ac30bc4eaff":[5,1,0,548,43],
-"d7/db2/classGameEventHandler.html#a7738ec99a5a2340a62d6a27bf5809015":[5,1,0,548,9]
+"d7/db2/classGameEventHandler.html#a740b327f0c86dced20205ac30bc4eaff":[5,1,0,548,43]
 };

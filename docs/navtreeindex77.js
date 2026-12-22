@@ -1,5 +1,6 @@
 var NAVTREEINDEX77 =
 {
+"db/d9f/classGameScene.html#ae045236fa9f29cb75d7856eafeef24c9":[4,4,0,4,11,36],
 "db/d9f/classGameScene.html#ae181dc43301d23990e2468f9e105e5b8":[4,4,0,4,11,40],
 "db/d9f/classGameScene.html#ae2e5611fb17fb8a05684fb387e2d810d":[4,4,0,4,11,47],
 "db/d9f/classGameScene.html#aed1c8cf2917daa1dd9804199703d2230":[4,4,0,4,11,68],
@@ -248,6 +249,5 @@ var NAVTREEINDEX77 =
 "db/dc8/classDlgLoadDeckFromClipboard.html":[5,1,0,398],
 "db/dc8/classDlgLoadDeckFromClipboard.html#a25393b12a16e202526a2248bc3c33cd8":[5,1,0,398,1],
 "db/dc8/classDlgLoadDeckFromClipboard.html#a656d1da693e496f5d879a6fa53459438":[5,1,0,398,3],
-"db/dc8/classDlgLoadDeckFromClipboard.html#ac04726913d749034449f3e8b8e5c111a":[5,1,0,398,0],
-"db/dc8/classDlgLoadDeckFromClipboard.html#ac85d4e2942b6cfd0eb7d93a12b2bc194":[5,1,0,398,2]
+"db/dc8/classDlgLoadDeckFromClipboard.html#ac04726913d749034449f3e8b8e5c111a":[5,1,0,398,0]
 };
