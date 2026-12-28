@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-21-Development-3.2.0-beta.8</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -125,6 +125,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('dc/d55/namespa
 Classes</h2></td></tr>
 <tr class="memitem:Debouncer" id="r_Debouncer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="../../d0/d58/classQtUtils_1_1Debouncer.html">Debouncer</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the most recent <a class="el" href="../../d0/d58/classQtUtils_1_1Debouncer.html#aad923bac0ba5bbb18978cd5bb45572a8" title="Schedules newCallback, replacing any callback not run yet.">call()</a> after a period without further calls.  <a href="../../d0/d58/classQtUtils_1_1Debouncer.html#details">More...</a><br /></td></tr>
+<tr class="memitem:PopupPlacement" id="r_PopupPlacement"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="../../d8/de4/structQtUtils_1_1PopupPlacement.html">PopupPlacement</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a popup ended up after <a class="el" href="#ae29d3ad4c3c0f90a9c26fb97a7fd2b37" title="Places a popup of popupSize beside anchor, keeping it on screen.">placePopupBeside()</a>.  <a href="../../d8/de4/structQtUtils_1_1PopupPlacement.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -132,6 +134,10 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#aa97021f3e39461ce5ae27fc3d1e464d4a43f6615bbb2c40a5306ff804094420b1">Immediate</a>
  }</td></tr>
 <tr class="memdesc:aa97021f3e39461ce5ae27fc3d1e464d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">How <a class="el" href="#a3c92b2e557b54d9b6de8a59d69d58f13" title="Removes and deletes every item in l, recursing into nested layouts.">clearLayoutRec()</a> disposes of the widgets it removes.  <a href="#aa97021f3e39461ce5ae27fc3d1e464d4">More...</a><br /></td></tr>
+<tr class="memitem:a11854ea90281f6335a0c04508c477c80" id="r_a11854ea90281f6335a0c04508c477c80"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a11854ea90281f6335a0c04508c477c80">PopupVerticalPlacement</a> { <a class="el" href="#a11854ea90281f6335a0c04508c477c80ad1e725e61ca70f03c634471edae1f3f3">AlignTop</a>
+, <a class="el" href="#a11854ea90281f6335a0c04508c477c80a7e4aeb969693cec442a241616c43969f">BelowAnchor</a>
+ }</td></tr>
+<tr class="memdesc:a11854ea90281f6335a0c04508c477c80"><td class="mdescLeft">&#160;</td><td class="mdescRight">How <a class="el" href="#ae29d3ad4c3c0f90a9c26fb97a7fd2b37" title="Places a popup of popupSize beside anchor, keeping it on screen.">placePopupBeside()</a> aligns the popup vertically to its anchor.  <a href="#a11854ea90281f6335a0c04508c477c80">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -157,6 +163,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab79350bd62a8775f8d527314a760865b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns <code class="param">font</code> with bold styling enabled.  <br /></td></tr>
 <tr class="memitem:af5b7d6ad806bfa3f97930d1767e7e356" id="r_af5b7d6ad806bfa3f97930d1767e7e356"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#af5b7d6ad806bfa3f97930d1767e7e356">confirm</a> (QWidget *parent, const QString &amp;title, const QString &amp;text, QMessageBox::StandardButton defaultButton=QMessageBox::NoButton)</td></tr>
 <tr class="memdesc:af5b7d6ad806bfa3f97930d1767e7e356"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows a Yes/No confirmation dialog and returns true when the user confirms.  <br /></td></tr>
+<tr class="memitem:ae29d3ad4c3c0f90a9c26fb97a7fd2b37" id="r_ae29d3ad4c3c0f90a9c26fb97a7fd2b37"><td class="memItemLeft"><a class="el" href="../../d8/de4/structQtUtils_1_1PopupPlacement.html">PopupPlacement</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae29d3ad4c3c0f90a9c26fb97a7fd2b37">placePopupBeside</a> (const QRect &amp;anchor, const QSize &amp;popupSize, const QRect &amp;screen, int gap, int verticalOffset=0, <a class="el" href="#a11854ea90281f6335a0c04508c477c80">PopupVerticalPlacement</a> verticalPlacement=<a class="el" href="#a11854ea90281f6335a0c04508c477c80ad1e725e61ca70f03c634471edae1f3f3">PopupVerticalPlacement::AlignTop</a>)</td></tr>
+<tr class="memdesc:ae29d3ad4c3c0f90a9c26fb97a7fd2b37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Places a popup of <code class="param">popupSize</code> beside <code class="param">anchor</code>, keeping it on <code class="param">screen</code>.  <br /></td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="aa97021f3e39461ce5ae27fc3d1e464d4" name="aa97021f3e39461ce5ae27fc3d1e464d4"></a>
@@ -184,6 +192,36 @@ Functions</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aa97021f3e39461ce5ae27fc3d1e464d4a4ed71db54748b36eeb398876b0c747ac" name="aa97021f3e39461ce5ae27fc3d1e464d4a4ed71db54748b36eeb398876b0c747ac"></a>Deferred&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa97021f3e39461ce5ae27fc3d1e464d4a43f6615bbb2c40a5306ff804094420b1" name="aa97021f3e39461ce5ae27fc3d1e464d4a43f6615bbb2c40a5306ff804094420b1"></a>Immediate&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a11854ea90281f6335a0c04508c477c80" name="a11854ea90281f6335a0c04508c477c80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11854ea90281f6335a0c04508c477c80">&#9670;&#160;</a></span>PopupVerticalPlacement</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a11854ea90281f6335a0c04508c477c80">QtUtils::PopupVerticalPlacement</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>How <a class="el" href="#ae29d3ad4c3c0f90a9c26fb97a7fd2b37" title="Places a popup of popupSize beside anchor, keeping it on screen.">placePopupBeside()</a> aligns the popup vertically to its anchor. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a11854ea90281f6335a0c04508c477c80ad1e725e61ca70f03c634471edae1f3f3" name="a11854ea90281f6335a0c04508c477c80ad1e725e61ca70f03c634471edae1f3f3"></a>AlignTop&#160;</td><td class="fielddoc"><p>Top edges aligned (plus <code class="param">verticalOffset</code>); flips above at the screen bottom. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a11854ea90281f6335a0c04508c477c80a7e4aeb969693cec442a241616c43969f" name="a11854ea90281f6335a0c04508c477c80a7e4aeb969693cec442a241616c43969f"></a>BelowAnchor&#160;</td><td class="fielddoc"><p>Clear of the anchor's bottom edge by the placement gap, like a row-attached popup; flips above the anchor at the screen bottom. </p>
+</td></tr>
 </table>
 
 </div>
@@ -608,6 +646,81 @@ Here is the call graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dc/d55/namespaceQtUtils_abd15d9469d2efdb0961a488b0be43c09_icgraph.svg" width="238" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae29d3ad4c3c0f90a9c26fb97a7fd2b37" name="ae29d3ad4c3c0f90a9c26fb97a7fd2b37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae29d3ad4c3c0f90a9c26fb97a7fd2b37">&#9670;&#160;</a></span>placePopupBeside()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/de4/structQtUtils_1_1PopupPlacement.html">PopupPlacement</a> QtUtils::placePopupBeside </td>
+          <td>(</td>
+          <td class="paramtype">const QRect &amp;</td>          <td class="paramname"><span class="paramname"><em>anchor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QSize &amp;</td>          <td class="paramname"><span class="paramname"><em>popupSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QRect &amp;</td>          <td class="paramname"><span class="paramname"><em>screen</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>gap</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>verticalOffset</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a11854ea90281f6335a0c04508c477c80">PopupVerticalPlacement</a></td>          <td class="paramname"><span class="paramname"><em>verticalPlacement</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="#a11854ea90281f6335a0c04508c477c80ad1e725e61ca70f03c634471edae1f3f3">PopupVerticalPlacement::AlignTop</a></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Places a popup of <code class="param">popupSize</code> beside <code class="param">anchor</code>, keeping it on <code class="param">screen</code>. </p>
+<p>Shared card-popup placement helper. The popup goes <code class="param">gap</code> to the right of the anchor and lines up with its top edge (moved down by <code class="param">verticalOffset</code>); if it would run off the screen's right edge, it flips to the left of the anchor. Vertically it either lines up with the anchor's top edge or, for <a class="el" href="#a11854ea90281f6335a0c04508c477c80a7e4aeb969693cec442a241616c43969f">PopupVerticalPlacement::BelowAnchor</a>, sits <code class="param">gap</code> below its bottom edge. If it would overflow the screen's bottom edge, it flips above the anchor. As a last resort the position is clamped to <code class="param">screen</code>, so the popup stays fully visible even when it fits on neither side.</p>
+<p>Passing a zero-size anchor places the popup relative to that point instead of beside a box. The cursor-driven card zoom uses this so the popup starts <code class="param">gap</code> to the right of the cursor and <code class="param">verticalOffset</code> below it (or <code class="param">gap</code> below it for BelowAnchor).</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">anchor</td><td>Anchor rect in global coordinates. </td></tr>
+    <tr><td class="paramname">popupSize</td><td>Size of the popup. </td></tr>
+    <tr><td class="paramname">screen</td><td>Screen area the popup must stay inside, in global coordinates. </td></tr>
+    <tr><td class="paramname">gap</td><td>Space between the anchor and the popup; also used as the vertical gap for BelowAnchor. </td></tr>
+    <tr><td class="paramname">verticalOffset</td><td>Pixels to move the popup down from the anchor's top edge. Used with AlignTop only; pass 0 to align the top edges. The cursor zoom passes <code class="param">gap</code> here so the popup starts below the cursor too. </td></tr>
+    <tr><td class="paramname">verticalPlacement</td><td>Vertical alignment policy. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The popup's top-left corner and which side of the anchor it is on. </dd></dl>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dc/d55/namespaceQtUtils_ae29d3ad4c3c0f90a9c26fb97a7fd2b37_cgraph.svg" width="204" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dc/d55/namespaceQtUtils_ae29d3ad4c3c0f90a9c26fb97a7fd2b37_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

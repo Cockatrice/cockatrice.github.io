@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-21-Development-3.2.0-beta.8</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -164,7 +164,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:abcb27e1c4032890bab851f296f1017ed" id="r_abcb27e1c4032890bab851f296f1017ed"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abcb27e1c4032890bab851f296f1017ed">requestClose</a> ()</td></tr>
 <tr class="memdesc:abcb27e1c4032890bab851f296f1017ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asks the graphics view showing this zone to close itself.  <br /></td></tr>
 <tr class="memitem:a4a82ba85e7a8da88252fca7716e61ab7" id="r_a4a82ba85e7a8da88252fca7716e61ab7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4a82ba85e7a8da88252fca7716e61ab7">clearCards</a> ()</td></tr>
-<tr class="memdesc:a4a82ba85e7a8da88252fca7716e61ab7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all cards from the view, without touching anything else. Used in replay rewind.  <br /></td></tr>
+<tr class="memdesc:a4a82ba85e7a8da88252fca7716e61ab7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all cards from the view, without touching anything else.  <br /></td></tr>
 <tr class="memitem:a3d9c365ed68144924f406590b73a85f9" id="r_a3d9c365ed68144924f406590b73a85f9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3d9c365ed68144924f406590b73a85f9">getCloseEmptyCardView</a> () const</td></tr>
 <tr class="memitem:a92f3d221b8945f8c9b3e11fbe0a07bdc" id="r_a92f3d221b8945f8c9b3e11fbe0a07bdc"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a92f3d221b8945f8c9b3e11fbe0a07bdc">getNumberCards</a> () const</td></tr>
 <tr class="memitem:a6daf220de4dd06d43dae8f5f8cb59c4f" id="r_a6daf220de4dd06d43dae8f5f8cb59c4f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6daf220de4dd06d43dae8f5f8cb59c4f">getRevealZone</a> () const</td></tr>
@@ -201,6 +201,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4486e20c42f98b7a36170e08557862f5 pub_methods_classCardZoneLogic" id="r_a4486e20c42f98b7a36170e08557862f5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="../../d1/df9/classCardZoneLogic.html#a4486e20c42f98b7a36170e08557862f5">getHasCardAttr</a> () const</td></tr>
 <tr class="memitem:a30ac2b3ddd578e6e9b1010fcb14fa07c pub_methods_classCardZoneLogic" id="r_a30ac2b3ddd578e6e9b1010fcb14fa07c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="../../d1/df9/classCardZoneLogic.html#a30ac2b3ddd578e6e9b1010fcb14fa07c">getIsShufflable</a> () const</td></tr>
 <tr class="memitem:a6cdc498f0d6fb5d6a9897340d9502881 pub_methods_classCardZoneLogic" id="r_a6cdc498f0d6fb5d6a9897340d9502881"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="../../d1/df9/classCardZoneLogic.html#a6cdc498f0d6fb5d6a9897340d9502881">clearContents</a> ()</td></tr>
+<tr class="memitem:a0ead50e2fc754db9105f61a1a40cbe78 pub_methods_classCardZoneLogic" id="r_a0ead50e2fc754db9105f61a1a40cbe78"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="../../d1/df9/classCardZoneLogic.html#a0ead50e2fc754db9105f61a1a40cbe78">clearViews</a> ()</td></tr>
+<tr class="memdesc:a0ead50e2fc754db9105f61a1a40cbe78 pub_methods_classCardZoneLogic"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the cards from all views of this zone, which hold their own copies of the zone's cards.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -407,11 +409,11 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Removes all cards from the view, without touching anything else. Used in replay rewind. </p>
+<p>Removes all cards from the view, without touching anything else. </p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d8/d70/classZoneViewZoneLogic_a4a82ba85e7a8da88252fca7716e61ab7_cgraph.svg" width="412" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d8/d70/classZoneViewZoneLogic_a4a82ba85e7a8da88252fca7716e61ab7_cgraph.svg" width="416" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>

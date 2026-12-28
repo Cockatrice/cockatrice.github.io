@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-21-Development-3.2.0-beta.8</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -122,10 +122,16 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d6/d2f/player_
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../d4/d21/game__test__fixture_8h_source.html">game_test_fixture.h</a>&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
+<code>#include &lt;QObject&gt;</code><br />
 <code>#include &lt;QSignalSpy&gt;</code><br />
 <code>#include &lt;QString&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../dc/d6d/card__state_8h_source.html">libcockatrice/game/board/card_state.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d6/dd4/view__zone__logic_8h_source.html">libcockatrice/game/zones/view_zone_logic.h</a>&gt;</code><br />
+<code>#include &lt;libcockatrice/protocol/pb/serverinfo_card.pb.h&gt;</code><br />
+<code>#include &lt;libcockatrice/protocol/pb/serverinfo_player.pb.h&gt;</code><br />
+<code>#include &lt;libcockatrice/protocol/pb/serverinfo_zone.pb.h&gt;</code><br />
 <code>#include &lt;<a class="el" href="../../dc/d89/card__ref_8h_source.html">libcockatrice/utility/card_ref.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="../../d6/d64/zone__names_8h_source.html">libcockatrice/utility/zone_names.h</a>&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for player_logic_test.cpp:</div>
 <div class="dyncontent">
@@ -135,10 +141,13 @@ Include dependency graph for player_logic_test.cpp:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ab65d3cbd246a5d92d11892bd83a0612e" id="r_ab65d3cbd246a5d92d11892bd83a0612e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab65d3cbd246a5d92d11892bd83a0612e">TEST</a> (PlayerLogicTest, ClearCardsToDeleteSkipsCardsDestroyedWhileDialogWasOpen)</td></tr>
+<tr class="memitem:aecfbad0bc7fb5941965aba113f87aa6e" id="r_aecfbad0bc7fb5941965aba113f87aa6e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aecfbad0bc7fb5941965aba113f87aa6e">TEST</a> (PlayerLogicTest, NewGameStateReplacesTheCardsInZoneViews)</td></tr>
+<tr class="memitem:a2b52f77e1474ab02de59331f32d53fba" id="r_a2b52f77e1474ab02de59331f32d53fba"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2b52f77e1474ab02de59331f32d53fba">TEST</a> (PlayerLogicTest, NewGameStateKeepsTheCardsInLibraryViews)</td></tr>
+<tr class="memitem:ac3f7775f48c69da29762a91c2e424d0b" id="r_ac3f7775f48c69da29762a91c2e424d0b"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac3f7775f48c69da29762a91c2e424d0b">TEST</a> (PlayerLogicTest, ConcedingEmptiesZoneViews)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="ab65d3cbd246a5d92d11892bd83a0612e" name="ab65d3cbd246a5d92d11892bd83a0612e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab65d3cbd246a5d92d11892bd83a0612e">&#9670;&#160;</a></span>TEST()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab65d3cbd246a5d92d11892bd83a0612e">&#9670;&#160;</a></span>TEST() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -159,6 +168,84 @@ Functions</h2></td></tr>
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d6/d2f/player__logic__test_8cpp_ab65d3cbd246a5d92d11892bd83a0612e_cgraph.svg" width="100%" height="591"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ac3f7775f48c69da29762a91c2e424d0b" name="ac3f7775f48c69da29762a91c2e424d0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3f7775f48c69da29762a91c2e424d0b">&#9670;&#160;</a></span>TEST() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST </td>
+          <td>(</td>
+          <td class="paramtype">PlayerLogicTest</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ConcedingEmptiesZoneViews</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d6/d2f/player__logic__test_8cpp_ac3f7775f48c69da29762a91c2e424d0b_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a2b52f77e1474ab02de59331f32d53fba" name="a2b52f77e1474ab02de59331f32d53fba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b52f77e1474ab02de59331f32d53fba">&#9670;&#160;</a></span>TEST() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST </td>
+          <td>(</td>
+          <td class="paramtype">PlayerLogicTest</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">NewGameStateKeepsTheCardsInLibraryViews</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d6/d2f/player__logic__test_8cpp_a2b52f77e1474ab02de59331f32d53fba_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aecfbad0bc7fb5941965aba113f87aa6e" name="aecfbad0bc7fb5941965aba113f87aa6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecfbad0bc7fb5941965aba113f87aa6e">&#9670;&#160;</a></span>TEST() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST </td>
+          <td>(</td>
+          <td class="paramtype">PlayerLogicTest</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">NewGameStateReplacesTheCardsInZoneViews</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d6/d2f/player__logic__test_8cpp_aecfbad0bc7fb5941965aba113f87aa6e_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

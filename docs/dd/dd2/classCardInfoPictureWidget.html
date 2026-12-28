@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-21-Development-3.2.0-beta.8</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -166,6 +166,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aade095f602086f04c24e5ee469af2003"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provides the recommended size for the widget based on the scale factor.  <br /></td></tr>
 <tr class="memitem:ad0ce91745a1991cf7777ec4587848dc8" id="r_ad0ce91745a1991cf7777ec4587848dc8"><td class="memItemLeft">QRect&#160;</td><td class="memItemRight"><a class="el" href="#ad0ce91745a1991cf7777ec4587848dc8">artRect</a> () const</td></tr>
 <tr class="memdesc:ad0ce91745a1991cf7777ec4587848dc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rect of the drawn artwork inside this widget.  <br /></td></tr>
+<tr class="memitem:a11408024e80640c0a45599ff4d4f82ea" id="r_a11408024e80640c0a45599ff4d4f82ea"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a11408024e80640c0a45599ff4d4f82ea">setStretchToFill</a> (bool enabled)</td></tr>
+<tr class="memdesc:a11408024e80640c0a45599ff4d4f82ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stretches the pixmap to fill the widget instead of keeping its aspect ratio.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -215,6 +217,8 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a721424202bc4b3094f55ac93b3b2c5c4" id="r_a721424202bc4b3094f55ac93b3b2c5c4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a721424202bc4b3094f55ac93b3b2c5c4">pixmapDirty</a></td></tr>
 <tr class="memitem:a6171d09a9393db3ca1783d272da10239" id="r_a6171d09a9393db3ca1783d272da10239"><td class="memItemLeft">QRect&#160;</td><td class="memItemRight"><a class="el" href="#a6171d09a9393db3ca1783d272da10239">artRectCache</a></td></tr>
 <tr class="memdesc:a6171d09a9393db3ca1783d272da10239"><td class="mdescLeft">&#160;</td><td class="mdescRight">Last drawn artwork rect, in widget coordinates; empty until the first paint.  <br /></td></tr>
+<tr class="memitem:a686d5c9b73980436da7b54dbd4ea8839" id="r_a686d5c9b73980436da7b54dbd4ea8839"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a686d5c9b73980436da7b54dbd4ea8839">stretchToFill</a> = false</td></tr>
+<tr class="memdesc:a686d5c9b73980436da7b54dbd4ea8839"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fill the widget with the pixmap (ignoring its aspect ratio) instead of letterboxing.  <br /></td></tr>
 <tr class="memitem:a15f58dd7c60f8ef8747917e9f1d939a1" id="r_a15f58dd7c60f8ef8747917e9f1d939a1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a15f58dd7c60f8ef8747917e9f1d939a1">hoverToZoomEnabled</a></td></tr>
 <tr class="memitem:a64ee1b338dbbd7e41ed1c1ed31ad29f6" id="r_a64ee1b338dbbd7e41ed1c1ed31ad29f6"><td class="memItemLeft"><a class="el" href="../../d1/d0c/classCardInfoPictureEnlargedWidget.html">CardInfoPictureEnlargedWidget</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a64ee1b338dbbd7e41ed1c1ed31ad29f6">enlargedPixmapWidget</a> = nullptr</td></tr>
 <tr class="memitem:a9e32ec7c4891a815a31a6fd83270a4dd" id="r_a9e32ec7c4891a815a31a6fd83270a4dd"><td class="memItemLeft">QTimer *&#160;</td><td class="memItemRight"><a class="el" href="#a9e32ec7c4891a815a31a6fd83270a4dd">hoverTimer</a></td></tr>
@@ -1185,6 +1189,36 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a11408024e80640c0a45599ff4d4f82ea" name="a11408024e80640c0a45599ff4d4f82ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11408024e80640c0a45599ff4d4f82ea">&#9670;&#160;</a></span>setStretchToFill()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CardInfoPictureWidget::setStretchToFill </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>enabled</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Stretches the pixmap to fill the widget instead of keeping its aspect ratio. </p>
+<p>The hover panel sizes its picture widget to the board card's own 72:102 aspect and fills it, so the panel picture matches the zoomed board card pixel for pixel and the swap between them does not move the artwork. </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dd2/classCardInfoPictureWidget_a11408024e80640c0a45599ff4d4f82ea_cgraph.svg" width="394" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dd2/classCardInfoPictureWidget_a11408024e80640c0a45599ff4d4f82ea_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a2d5c8086c7fe7043298a1efa65b2e7a3" name="a2d5c8086c7fe7043298a1efa65b2e7a3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2d5c8086c7fe7043298a1efa65b2e7a3">&#9670;&#160;</a></span>showEnlargedPixmap()</h2>
 
@@ -1294,7 +1328,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dd2/classCardInfoPictureWidget_aade095f602086f04c24e5ee469af2003_icgraph.svg" width="456" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dd2/classCardInfoPictureWidget_aade095f602086f04c24e5ee469af2003_icgraph.svg" width="456" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -1578,6 +1612,30 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a686d5c9b73980436da7b54dbd4ea8839" name="a686d5c9b73980436da7b54dbd4ea8839"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a686d5c9b73980436da7b54dbd4ea8839">&#9670;&#160;</a></span>stretchToFill</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool CardInfoPictureWidget::stretchToFill = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fill the widget with the pixmap (ignoring its aspect ratio) instead of letterboxing. </p>
 
 </div>
 </div>

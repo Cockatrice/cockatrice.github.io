@@ -1,5 +1,6 @@
 var dir_59425e443f801f1f2fd8bbe4959a3ccf =
 [
+    [ "card_actions", "dir_135f72ade9647c4391082aea020a220a.html", "dir_135f72ade9647c4391082aea020a220a" ],
     [ "card_zone_algorithms", "dir_8f4b2aea3386f9b38fbc7d7881941e11.html", "dir_8f4b2aea3386f9b38fbc7d7881941e11" ],
     [ "carddatabase", "dir_b0c312031cf4adbf4e3892130f945cb7.html", "dir_b0c312031cf4adbf4e3892130f945cb7" ],
     [ "deck_list_model", "dir_79922911da8e915023df66acf621875b.html", "dir_79922911da8e915023df66acf621875b" ],
@@ -24,6 +25,7 @@ var dir_59425e443f801f1f2fd8bbe4959a3ccf =
     [ "deck_content_hash_test.cpp", "d0/d24/deck__content__hash__test_8cpp.html", "d0/d24/deck__content__hash__test_8cpp" ],
     [ "deck_diff_test.cpp", "d0/d32/deck__diff__test_8cpp.html", "d0/d32/deck__diff__test_8cpp" ],
     [ "deck_hash_performance_test.cpp", "d6/d42/deck__hash__performance__test_8cpp.html", "d6/d42/deck__hash__performance__test_8cpp" ],
+    [ "deck_list_statistics_analyzer_test.cpp", "de/d12/deck__list__statistics__analyzer__test_8cpp.html", "de/d12/deck__list__statistics__analyzer__test_8cpp" ],
     [ "deck_state_manager_test.cpp", "d1/d38/deck__state__manager__test_8cpp.html", "d1/d38/deck__state__manager__test_8cpp" ],
     [ "deck_sync_profile_test.cpp", "da/d19/deck__sync__profile__test_8cpp.html", "da/d19/deck__sync__profile__test_8cpp" ],
     [ "deck_sync_sidecar_test.cpp", "d2/d65/deck__sync__sidecar__test_8cpp.html", "d2/d65/deck__sync__sidecar__test_8cpp" ],
@@ -46,6 +48,7 @@ var dir_59425e443f801f1f2fd8bbe4959a3ccf =
     [ "payload_paths_test.cpp", "d0/dea/payload__paths__test_8cpp.html", "d0/dea/payload__paths__test_8cpp" ],
     [ "playmat_resolver_test.cpp", "d3/ddc/playmat__resolver__test_8cpp.html", "d3/ddc/playmat__resolver__test_8cpp" ],
     [ "private_chat_paging_test.cpp", "df/d8b/private__chat__paging__test_8cpp.html", "df/d8b/private__chat__paging__test_8cpp" ],
+    [ "qt_utils_placement_test.cpp", "da/de8/qt__utils__placement__test_8cpp.html", "da/de8/qt__utils__placement__test_8cpp" ],
     [ "random_reveal_test.cpp", "d0/d2e/random__reveal__test_8cpp.html", "d0/d2e/random__reveal__test_8cpp" ],
     [ "rate_limiter_test.cpp", "d2/d8a/rate__limiter__test_8cpp.html", "d2/d8a/rate__limiter__test_8cpp" ],
     [ "reconnect_policy_test.cpp", "d3/d90/reconnect__policy__test_8cpp.html", "d3/d90/reconnect__policy__test_8cpp" ],

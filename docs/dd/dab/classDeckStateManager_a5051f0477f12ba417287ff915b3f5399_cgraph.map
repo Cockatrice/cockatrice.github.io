@@ -1,34 +1,136 @@
 <map id="DeckStateManager::moveCardToZone" name="DeckStateManager::moveCardToZone">
-<area shape="rect" id="Node000001" title="Moves all copies of the card at the given index to the given zone. No&#45;ops if the index is invalid,..." alt="" coords="5,180,226,224"/>
-<area shape="rect" id="Node000002" href="$d8/dbe/classCardDatabaseQuerier.html#aadf83692b2220aedcfb3e9b36070acb7" title="Retrieves a card by its exact name." alt="" coords="309,85,470,130"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,177,273,139,305,131,300,134,275,144,175,181"/>
-<area shape="rect" id="Node000003" href="$dd/dab/classDeckStateManager.html#af9605fa385a46caeb763bfc988eef0c2" title="Modifies the cards in the deck, in a wrapped operation that is saved to the history." alt="" coords="274,153,505,181"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="225,185,269,182,264,184,227,190"/>
-<area shape="rect" id="Node000012" href="$dc/db4/classCardDatabaseManager.html#a7dc153d2d7691d69916d2154a05c5ed1" title="Returns the CardDatabaseQuerier of the singleton database." alt="" coords="304,209,474,254"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="226,211,298,220,293,222,226,216"/>
-<area shape="rect" id="Node000016" href="$d4/d55/classInnerDecklistNode.html#a0b5a2e95bbf05f6d153f222dcb00a5cc" title="Translate an internal name into a user&#45;visible name." alt="" coords="302,278,477,323"/>
-<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="170,222,275,263,304,275,298,275,273,268,169,227"/>
-<area shape="rect" id="Node000004" href="$dd/dab/classDeckStateManager.html#a231fc809c22df91ea071a89409da316a" title="Handles updating state and emitting signals whenever the cards are modified." alt="" coords="553,70,752,115"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="460,150,504,139,583,117,578,119,506,144,462,155"/>
-<area shape="rect" id="Node000010" href="$dc/d3c/classDeckListHistoryManager.html#adec8ee4cde3fe51e7d4ce867849ddf52" title=" " alt="" coords="562,142,743,187"/>
-<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="505,163,556,165,551,166,506,169"/>
-<area shape="rect" id="Node000005" href="$dd/dab/classDeckStateManager.html#aa6c164ba04db772603ab41a92219b17f" title=" " alt="" coords="802,5,1039,33"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="721,67,800,43,845,35,840,36,801,48,723,72"/>
-<area shape="rect" id="Node000006" href="$dd/dab/classDeckStateManager.html#acb83f1b33c5e6b4daf99e917b7c46aa9" title=" " alt="" coords="800,57,1041,85"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="752,82,794,81,789,82,753,87"/>
-<area shape="rect" id="Node000007" href="$dd/dab/classDeckStateManager.html#a2b8582ad1977ed94c3fee0062f890786" title="Sets the new isModified state, emitting a signal if the state changed. This class will automatically ..." alt="" coords="806,109,1035,137"/>
-<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="753,101,800,109,795,109,753,107"/>
-<area shape="rect" id="Node000008" href="$dd/dab/classDeckStateManager.html#a0cdd2896b20e4e113abcf9cc2fc051ed" title=" " alt="" coords="1089,101,1309,146"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1035,121,1083,123,1077,123,1036,126"/>
-<area shape="rect" id="Node000009" href="$dd/dab/classDeckStateManager.html#a42b6a4c085c3b89cafb68d05a3043d78" title="Checks if the deck has been modified since it was last saved." alt="" coords="1357,109,1577,137"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1309,121,1351,123,1346,123,1310,126"/>
-<area shape="rect" id="Node000011" href="$dc/d3c/classDeckListHistoryManager.html#a01e787adc79e867d294a11cdd64f7908" title=" " alt="" coords="828,161,1013,206"/>
-<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="744,168,822,176,817,176,744,173"/>
-<area shape="rect" id="Node000013" href="$dc/db4/classCardDatabaseManager.html#ad3973b040eb93df3be6bd2e790c53d59" title="Returns the singleton CardDatabase instance." alt="" coords="568,212,738,256"/>
-<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="475,229,562,233,556,233,475,235"/>
-<area shape="rect" id="Node000014" href="$d5/d45/classCardDatabase.html#affe0baec75387712dc3a93199b56fc08" title="Returns the querier for performing card lookups." alt="" coords="574,280,732,308"/>
-<area shape="poly" id="edge13_Node000012_Node000014" title=" " alt="" coords="475,249,586,277,581,278,475,254"/>
-<area shape="rect" id="Node000015" href="$d5/d45/classCardDatabase.html#ac86d4003efc8430ad7363557149e0e5a" title=" " alt="" coords="814,272,1027,316"/>
-<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="732,291,808,294,802,294,733,296"/>
-<area shape="poly" id="edge15_Node000015_Node000015" title=" " alt="" coords="870,269,868,261,877,252,894,247,921,245,957,249,968,255,973,264,968,262,965,259,956,255,920,250,895,252,880,257,873,263,874,273"/>
+<area shape="rect" id="Node000001" title="Moves all copies of the card at the given index to the given zone. No&#45;ops if the index is invalid,..." alt="" coords="5,1336,226,1380"/>
+<area shape="rect" id="Node000002" href="$dd/dab/classDeckStateManager.html#a08a76a25766e29f5095b921d5bc867cd" title="Moves all copies of every movable card in the given indexes to the target zone. Invalid indexes,..." alt="" coords="274,1336,501,1380"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,1355,267,1356,263,1359,227,1360"/>
+<area shape="rect" id="Node000003" href="$d9/de1/classDeckListModel.html#ac31406c75864382e2499851f3c84460e" title="Adds an ExactCard to the specified zone." alt="" coords="872,555,1051,582"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="395,1334,452,1200,496,1113,547,1027,597,956,652,887,765,759,866,654,941,586,937,590,870,658,769,762,656,891,602,960,551,1030,500,1115,456,1202,399,1336"/>
+<area shape="rect" id="Node000035" href="$d9/de1/classDeckListModel.html#a0f1a16328bef79628489b3384cf9377b" title="Rebuilds the model tree from the underlying node tree." alt="" coords="1154,905,1352,933"/>
+<area shape="poly" id="edge81_Node000002_Node000035" title=" " alt="" coords="406,1333,466,1271,505,1236,548,1205,633,1154,722,1108,814,1067,903,1030,1067,971,1193,935,1188,937,1069,976,905,1035,816,1072,725,1113,635,1159,550,1209,508,1240,469,1275,410,1337"/>
+<area shape="rect" id="Node000039" href="$dc/db4/classCardDatabaseManager.html#a7dc153d2d7691d69916d2154a05c5ed1" title="Returns the CardDatabaseQuerier of the singleton database." alt="" coords="1719,1140,1889,1184"/>
+<area shape="poly" id="edge80_Node000002_Node000039" title=" " alt="" coords="435,1333,489,1310,548,1290,662,1258,752,1238,843,1227,960,1223,1254,1223,1454,1221,1541,1214,1652,1198,1720,1186,1715,1187,1653,1203,1541,1219,1454,1226,1254,1228,960,1228,843,1232,752,1243,663,1264,550,1295,491,1315,438,1337"/>
+<area shape="rect" id="Node000072" href="$d9/de1/classDeckListModel.html#a889fd2a14a47f7433a130ac36562cb17" title="Adds a card using the preferred printing if available." alt="" coords="566,1305,776,1350"/>
+<area shape="poly" id="edge68_Node000002_Node000072" title=" " alt="" coords="501,1343,561,1338,556,1340,502,1348"/>
+<area shape="rect" id="Node000074" href="$dd/dab/classDeckStateManager.html#a84d97a7569f3bbb99a97265b9d0df974" title=" " alt="" coords="549,1373,793,1401"/>
+<area shape="poly" id="edge75_Node000002_Node000074" title=" " alt="" coords="501,1367,543,1373,538,1374,502,1372"/>
+<area shape="rect" id="Node000075" href="$dd/dab/classDeckStateManager.html#a231fc809c22df91ea071a89409da316a" title="Handles updating state and emitting signals whenever the cards are modified." alt="" coords="572,1482,771,1527"/>
+<area shape="poly" id="edge76_Node000002_Node000075" title=" " alt="" coords="433,1378,621,1477,616,1479,432,1383"/>
+<area shape="rect" id="Node000081" href="$dc/d3c/classDeckListHistoryManager.html#adec8ee4cde3fe51e7d4ce867849ddf52" title=" " alt="" coords="580,1552,762,1596"/>
+<area shape="poly" id="edge82_Node000002_Node000081" title=" " alt="" coords="403,1378,428,1414,462,1457,503,1500,550,1537,575,1552,570,1551,548,1541,500,1504,458,1460,424,1417,402,1383"/>
+<area shape="rect" id="Node000083" href="$d4/d55/classInnerDecklistNode.html#a0b5a2e95bbf05f6d153f222dcb00a5cc" title="Translate an internal name into a user&#45;visible name." alt="" coords="584,1621,759,1666"/>
+<area shape="poly" id="edge84_Node000002_Node000083" title=" " alt="" coords="398,1378,419,1427,451,1489,495,1552,521,1581,551,1606,578,1624,573,1623,547,1611,518,1585,491,1556,447,1492,415,1430,396,1383"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="912,554,904,546,911,536,930,530,962,528,1007,534,1017,541,1017,550,1012,548,1013,543,1005,539,961,533,931,535,914,540,910,545,917,554"/>
+<area shape="rect" id="Node000004" href="$d9/de1/classDeckListModel.html#a050afffcc543e063c9eecc4fda084f7d" title="Emitted whenever a card is added to the deck, regardless of whether it&#39;s an entirely new card or an e..." alt="" coords="1149,5,1357,33"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="960,554,965,468,972,404,986,332,1007,256,1036,181,1076,111,1100,78,1128,49,1151,35,1147,39,1131,53,1104,82,1080,114,1041,183,1012,258,991,333,978,405,970,468,965,555"/>
+<area shape="rect" id="Node000005" href="$d9/de1/classDeckListModel.html#a668baf2a150e168e25b0188f0877a74d" title=" " alt="" coords="1458,56,1619,84"/>
+<area shape="poly" id="edge41_Node000003_Node000005" title=" " alt="" coords="960,553,964,471,972,411,985,344,1006,274,1035,206,1076,144,1100,117,1128,93,1152,81,1185,72,1268,62,1362,59,1451,63,1447,65,1362,65,1268,67,1186,77,1154,86,1131,97,1104,121,1080,148,1040,209,1011,276,990,345,977,411,970,471,965,555"/>
+<area shape="rect" id="Node000009" href="$d9/de1/classDeckListModel.html#a6da8127a70966e36d96ebf7cb4eb007d" title=" " alt="" coords="1956,157,2163,185"/>
+<area shape="poly" id="edge42_Node000003_Node000009" title=" " alt="" coords="962,553,972,487,983,441,999,389,1021,337,1049,286,1084,240,1128,202,1157,187,1193,174,1282,156,1388,145,1506,141,1746,146,1949,160,1944,162,1746,151,1506,146,1389,150,1282,161,1194,179,1159,192,1131,207,1088,243,1053,289,1025,339,1004,391,988,442,977,488,967,555"/>
+<area shape="rect" id="Node000010" href="$d9/de1/classDeckListModel.html#a21a5c3bdf3dd67b1b0bf6de39c24d92b" title="Emitted whenever a new card node is added." alt="" coords="1132,107,1374,134"/>
+<area shape="poly" id="edge12_Node000003_Node000010" title=" " alt="" coords="962,553,972,482,998,373,1020,313,1048,254,1084,198,1128,150,1153,136,1149,140,1131,155,1088,202,1052,256,1024,315,1003,375,977,483,967,555"/>
+<area shape="rect" id="Node000011" href="$d9/de1/classDeckListModel.html#aceb783126435fc113dcb903a9ef31f0f" title=" " alt="" coords="1438,209,1638,254"/>
+<area shape="poly" id="edge14_Node000003_Node000011" title=" " alt="" coords="963,553,976,494,1005,408,1027,362,1054,317,1088,277,1128,245,1163,226,1201,213,1240,204,1280,199,1358,198,1432,207,1427,209,1358,203,1280,204,1241,209,1203,218,1166,231,1131,249,1092,281,1059,320,1032,364,1010,410,981,495,968,555"/>
+<area shape="rect" id="Node000016" href="$d9/de1/classDeckListModel.html#a3b3448445b238d8ed10203d302b2a039" title="Emitted whenever the deck hash changes due to modifications in the model." alt="" coords="1130,259,1376,286"/>
+<area shape="poly" id="edge22_Node000003_Node000016" title=" " alt="" coords="965,553,982,504,1015,433,1037,395,1063,359,1094,325,1128,296,1145,288,1141,292,1131,300,1097,328,1068,362,1042,398,1020,436,987,506,969,556"/>
+<area shape="rect" id="Node000017" href="$dd/d4f/classDecklistModelCardNode.html#a4643bccf4855fd761324fde67b08ec3c" title="Constructs a model node wrapping a DecklistCardNode." alt="" coords="1445,352,1631,396"/>
+<area shape="poly" id="edge23_Node000003_Node000017" title=" " alt="" coords="986,552,1050,518,1129,482,1208,454,1289,430,1439,394,1434,396,1291,435,1210,459,1131,487,1052,522,989,556"/>
+<area shape="rect" id="Node000019" href="$d9/de1/classDeckListModel.html#a4a2fe2b0098a76b175b947bf5996c457" title="Recursively emits the dataChanged signal for the given node and all parent nodes." alt="" coords="1143,334,1362,379"/>
+<area shape="poly" id="edge26_Node000003_Node000019" title=" " alt="" coords="971,553,1032,479,1077,434,1128,396,1162,381,1158,384,1131,400,1081,438,1036,482,975,556"/>
+<area shape="rect" id="Node000020" href="$d1/df7/deck__list__model_8cpp.html#adfbc7d5fedb5a4dbcfd38142a364f490" title="Extract the value from the card that is used for the group criteria." alt="" coords="1443,444,1633,472"/>
+<area shape="poly" id="edge29_Node000003_Node000020" title=" " alt="" coords="1011,552,1129,522,1289,492,1437,471,1432,473,1290,497,1130,527,1014,556"/>
+<area shape="rect" id="Node000021" href="$d4/d55/classInnerDecklistNode.html#afd51a62d6260cc1b410b98b64a9a7e96" title="Find a direct child node by name." alt="" coords="1464,565,1613,610"/>
+<area shape="poly" id="edge31_Node000003_Node000021" title=" " alt="" coords="1051,569,1457,583,1452,586,1052,574"/>
+<area shape="rect" id="Node000023" href="$d9/de1/classDeckListModel.html#a0e42775d1e442263924c55f42f91bc0c" title="Determines the sorted insertion row for a card." alt="" coords="1442,496,1634,540"/>
+<area shape="poly" id="edge34_Node000003_Node000023" title=" " alt="" coords="1050,558,1437,525,1432,528,1052,563"/>
+<area shape="rect" id="Node000024" href="$db/da5/namespaceDeckListModelCustomZones.html#afe5e8a39c051c0654817a1c132e6edfe" title="Finds a custom zone in the shadow tree by deck&#45;unique name." alt="" coords="1149,630,1356,675"/>
+<area shape="poly" id="edge36_Node000003_Node000024" title=" " alt="" coords="1012,580,1167,626,1162,628,1013,586"/>
+<area shape="rect" id="Node000025" href="$df/d4e/classExactCard.html#a77f77bc1db16d709cfd65efd4fed9b60" title="Returns the underlying CardInfoPtr." alt="" coords="1722,745,1886,773"/>
+<area shape="poly" id="edge38_Node000003_Node000025" title=" " alt="" coords="977,580,1041,634,1084,663,1131,685,1206,707,1272,718,1331,721,1387,719,1504,711,1573,712,1653,721,1746,742,1741,743,1652,726,1573,717,1504,716,1387,724,1331,726,1271,724,1205,712,1129,690,1081,667,1038,638,977,585"/>
+<area shape="rect" id="Node000026" href="$df/d4e/classExactCard.html#a46260730a07104ed743aca230e2e5e8f" title="Convenience helper to get the card&#39;s display name." alt="" coords="1175,749,1330,777"/>
+<area shape="poly" id="edge39_Node000003_Node000026" title=" " alt="" coords="973,580,1036,652,1081,694,1131,729,1170,747,1165,748,1128,733,1077,698,1032,656,973,585"/>
+<area shape="rect" id="Node000027" href="$df/d4e/classExactCard.html#ac1c9bd560d0e96352ae6f6273fb24878" title="Returns the printing information associated with this card." alt="" coords="1170,801,1336,829"/>
+<area shape="poly" id="edge40_Node000003_Node000027" title=" " alt="" coords="970,580,992,623,1027,679,1074,737,1101,764,1131,786,1164,803,1159,803,1128,791,1098,768,1070,741,1022,682,988,625,969,585"/>
+<area shape="rect" id="Node000028" href="$d9/de1/classDeckListModel.html#ae909fddcbb12fdd14688e2fe243ebd24" title=" " alt="" coords="1147,853,1359,881"/>
+<area shape="poly" id="edge43_Node000003_Node000028" title=" " alt="" coords="968,580,987,631,1020,702,1042,739,1068,776,1097,810,1131,838,1147,849,1142,850,1128,843,1094,813,1063,779,1037,742,1015,704,982,633,966,585"/>
+<area shape="poly" id="edge44_Node000003_Node000035" title=" " alt="" coords="966,580,983,640,1013,725,1035,770,1062,815,1094,855,1131,890,1149,903,1143,903,1128,895,1090,859,1057,818,1030,773,1009,727,978,642,965,586"/>
+<area shape="rect" id="Node000043" href="$d9/de1/classDeckListModel.html#a9c45720ad82f9d3c12e98b39a0d748e8" title=" " alt="" coords="1438,1074,1639,1119"/>
+<area shape="poly" id="edge65_Node000003_Node000043" title=" " alt="" coords="966,580,982,647,1011,743,1033,796,1060,849,1093,898,1132,943,1164,970,1200,994,1277,1033,1356,1060,1432,1080,1426,1081,1355,1065,1275,1038,1197,999,1161,974,1128,946,1089,902,1056,851,1028,798,1006,745,977,648,964,586"/>
+<area shape="rect" id="Node000070" href="$d9/de1/classDeckListModel.html#a93fc3adc648030ffc217b06ef4ce5c22" title=" " alt="" coords="1178,1112,1328,1140"/>
+<area shape="poly" id="edge66_Node000003_Node000070" title=" " alt="" coords="965,580,978,661,1005,783,1027,852,1055,922,1089,989,1132,1051,1168,1083,1209,1108,1204,1108,1164,1087,1128,1054,1085,992,1050,924,1022,854,1000,784,973,661,963,585"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="1334,31,1452,53,1447,55,1336,36"/>
+<area shape="rect" id="Node000006" href="$d9/de1/classDeckListModel.html#a40eb591f587892f375f9942f6668519b" title=" " alt="" coords="1714,55,1894,82"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="1618,75,1708,77,1703,79,1620,80"/>
+<area shape="rect" id="Node000007" href="$d9/de1/classDeckListModel.html#abc148eac619b9e6ca14691c0d73f1395" title=" " alt="" coords="1720,107,1888,134"/>
+<area shape="poly" id="edge8_Node000005_Node000007" title=" " alt="" coords="1614,82,1722,104,1717,105,1615,87"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="1711,61,1628,63,1626,58,1716,59"/>
+<area shape="rect" id="Node000008" href="$dc/dd8/classAbstractDecklistNode.html#a0c271fecd144b59d4d9e17de1ca34615" title=" " alt="" coords="2211,124,2373,168"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="1888,122,2205,140,2200,142,1889,127"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="1877,132,1980,154,1975,156,1878,138"/>
+<area shape="poly" id="edge11_Node000009_Node000008" title=" " alt="" coords="2163,157,2205,155,2200,157,2165,162"/>
+<area shape="poly" id="edge13_Node000010_Node000005" title=" " alt="" coords="1334,104,1452,84,1447,87,1336,108"/>
+<area shape="poly" id="edge21_Node000011_Node000007" title=" " alt="" coords="1593,206,1763,137,1759,140,1595,211"/>
+<area shape="poly" id="edge20_Node000011_Node000009" title=" " alt="" coords="1638,218,1907,187,1950,184,1945,186,1908,192,1640,223"/>
+<area shape="rect" id="Node000012" href="$db/da5/namespaceDeckListModelCustomZones.html#a9c327726b0bffe20e636b4a397b285cd" title="Finds a criteria&#45;group child of parent by name, skipping custom zones." alt="" coords="1700,284,1908,328"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="1620,251,1717,280,1711,281,1621,257"/>
+<area shape="rect" id="Node000014" href="$d4/d55/classInnerDecklistNode.html#ac20f2f05e6658d236abccc427f7d848c" title="Construct a new InnerDecklistNode." alt="" coords="1729,385,1879,430"/>
+<area shape="poly" id="edge17_Node000011_Node000014" title=" " alt="" coords="1573,251,1702,338,1763,380,1758,380,1699,343,1573,257"/>
+<area shape="poly" id="edge16_Node000012_Node000012" title=" " alt="" coords="1756,282,1754,273,1762,264,1779,259,1804,257,1839,261,1850,267,1854,276,1849,275,1846,271,1838,267,1804,262,1780,264,1765,269,1759,275,1761,284"/>
+<area shape="poly" id="edge19_Node000014_Node000014" title=" " alt="" coords="1756,383,1754,375,1762,366,1779,360,1804,358,1839,363,1850,368,1854,377,1849,376,1846,372,1838,368,1804,363,1780,365,1765,370,1759,376,1761,385"/>
+<area shape="rect" id="Node000015" href="$dc/dd8/classAbstractDecklistNode.html#a53333a4fadb640b224d34327c06487e1" title="Construct a new AbstractDecklistNode and insert it into its parent." alt="" coords="1974,454,2144,499"/>
+<area shape="poly" id="edge18_Node000014_Node000015" title=" " alt="" coords="1879,425,1969,451,1964,452,1879,430"/>
+<area shape="rect" id="Node000018" href="$d3/de9/classAbstractDecklistCardNode.html#a29cbc47c621c4f110d45a7e5e5d6e6e7" title="Construct a new AbstractDecklistCardNode." alt="" coords="1704,454,1904,499"/>
+<area shape="poly" id="edge24_Node000017_Node000018" title=" " alt="" coords="1624,394,1654,406,1678,423,1702,440,1723,450,1717,451,1699,444,1675,427,1651,411,1625,399"/>
+<area shape="poly" id="edge25_Node000018_Node000015" title=" " alt="" coords="1904,474,1968,476,1963,477,1906,479"/>
+<area shape="poly" id="edge28_Node000019_Node000005" title=" " alt="" coords="1320,332,1349,316,1374,296,1392,272,1400,249,1407,224,1422,195,1469,135,1517,88,1514,92,1473,138,1426,198,1412,226,1405,250,1397,274,1378,300,1352,320,1324,336"/>
+<area shape="poly" id="edge27_Node000019_Node000019" title=" " alt="" coords="1199,333,1197,324,1207,315,1225,309,1253,308,1292,312,1303,318,1309,326,1303,326,1300,322,1291,317,1253,313,1226,315,1209,320,1202,326,1204,334"/>
+<area shape="poly" id="edge30_Node000020_Node000020" title=" " alt="" coords="1493,443,1486,435,1492,425,1509,419,1538,417,1580,423,1590,430,1589,439,1584,437,1585,432,1578,428,1538,423,1510,425,1495,430,1491,435,1498,444"/>
+<area shape="poly" id="edge32_Node000021_Node000015" title=" " alt="" coords="1612,570,1907,509,1969,497,1964,499,1908,514,1614,575"/>
+<area shape="rect" id="Node000022" href="$d4/d55/classInnerDecklistNode.html#acf0e0034a5219efab22463d55e617bb1" title=" " alt="" coords="1729,618,1879,663"/>
+<area shape="poly" id="edge33_Node000021_Node000022" title=" " alt="" coords="1613,599,1724,623,1719,625,1614,605"/>
+<area shape="poly" id="edge35_Node000023_Node000007" title=" " alt="" coords="1633,496,1650,481,1671,453,1681,426,1684,399,1684,372,1681,314,1686,281,1698,246,1716,214,1737,185,1779,142,1783,138,1742,188,1720,217,1703,248,1691,282,1686,314,1689,372,1690,399,1686,427,1676,456,1654,485,1636,500"/>
+<area shape="poly" id="edge37_Node000024_Node000024" title=" " alt="" coords="1199,629,1197,620,1207,611,1225,605,1253,604,1292,608,1303,614,1309,622,1303,621,1300,618,1291,613,1253,609,1226,611,1209,616,1202,622,1204,630"/>
+<area shape="poly" id="edge49_Node000035_Node000014" title=" " alt="" coords="1351,906,1374,891,1390,871,1398,851,1399,810,1400,767,1407,744,1422,721,1450,696,1479,681,1509,674,1538,670,1567,666,1596,659,1623,645,1650,620,1665,597,1672,575,1673,531,1674,486,1682,463,1698,440,1720,427,1724,424,1702,444,1687,466,1679,487,1678,531,1677,576,1670,600,1654,624,1626,649,1597,664,1568,672,1539,675,1510,679,1481,686,1453,700,1426,725,1412,746,1406,767,1405,810,1403,852,1395,874,1378,894,1354,910"/>
+<area shape="poly" id="edge46_Node000035_Node000017" title=" " alt="" coords="1350,908,1374,891,1385,873,1393,851,1402,794,1402,726,1399,652,1395,577,1395,508,1403,449,1411,426,1422,407,1436,398,1440,394,1426,410,1415,428,1408,451,1400,508,1400,577,1404,651,1407,726,1407,795,1398,853,1390,876,1378,894,1353,912"/>
+<area shape="poly" id="edge47_Node000035_Node000020" title=" " alt="" coords="1351,907,1374,891,1393,866,1406,841,1413,815,1415,790,1410,740,1398,689,1385,637,1379,585,1382,559,1389,533,1402,507,1422,481,1433,475,1438,471,1426,485,1407,510,1394,535,1387,560,1385,585,1390,636,1403,687,1416,739,1421,790,1418,816,1411,842,1398,868,1378,894,1354,912"/>
+<area shape="rect" id="Node000036" href="$d4/d55/classInnerDecklistNode.html#a0bb97e7ad6ce56b677f79f137eb21b55" title="Delete all children of this node, recursively." alt="" coords="1464,736,1613,780"/>
+<area shape="poly" id="edge45_Node000035_Node000036" title=" " alt="" coords="1351,904,1374,890,1392,869,1398,846,1405,822,1422,797,1454,780,1458,778,1426,801,1409,824,1403,847,1397,871,1378,895,1353,908"/>
+<area shape="rect" id="Node000037" href="$d8/dbe/classCardDatabaseQuerier.html#aadf83692b2220aedcfb3e9b36070acb7" title="Retrieves a card by its exact name." alt="" coords="1979,934,2140,979"/>
+<area shape="poly" id="edge48_Node000035_Node000037" title=" " alt="" coords="1346,902,1375,890,1389,878,1397,865,1406,852,1423,841,1463,827,1503,817,1587,810,1671,815,1754,830,1832,853,1902,878,2012,930,2007,930,1900,883,1830,858,1753,836,1671,820,1587,815,1504,822,1464,832,1425,846,1410,856,1402,868,1393,882,1377,895,1349,907"/>
+<area shape="rect" id="Node000038" href="$db/da5/namespaceDeckListModelCustomZones.html#a51ce578f4775ca705f44569dd8333015" title="Mirrors the custom zones of a deck board zone into its shadow board node." alt="" coords="1434,880,1642,924"/>
+<area shape="poly" id="edge50_Node000035_Node000038" title=" " alt="" coords="1351,911,1428,908,1423,909,1353,916"/>
+<area shape="poly" id="edge52_Node000035_Node000039" title=" " alt="" coords="1352,926,1522,948,1599,965,1654,985,1698,1017,1735,1056,1766,1096,1789,1133,1784,1131,1762,1099,1731,1059,1694,1021,1651,990,1598,970,1521,954,1352,931"/>
+<area shape="poly" id="edge55_Node000035_Node000043" title=" " alt="" coords="1274,931,1378,1013,1401,1038,1425,1060,1443,1070,1438,1070,1423,1064,1397,1042,1374,1017,1273,936"/>
+<area shape="rect" id="Node000067" href="$d4/d55/classInnerDecklistNode.html#aed5ab0fc9910dc99cd92421679132ece" title="Set the sorting method for this node and all children." alt="" coords="1464,1144,1613,1188"/>
+<area shape="poly" id="edge62_Node000035_Node000067" title=" " alt="" coords="1262,931,1286,971,1322,1024,1369,1081,1396,1106,1425,1129,1458,1147,1453,1147,1423,1133,1393,1111,1365,1084,1318,1028,1282,974,1261,936"/>
+<area shape="rect" id="Node000068" href="$d9/de1/classDeckListModel.html#a15f9ba5a54223b4c3c8b3bfd2e5e976c" title="Sorts a freshly built shadow subtree without emitting model signals." alt="" coords="1424,1023,1652,1050"/>
+<area shape="poly" id="edge63_Node000035_Node000068" title=" " alt="" coords="1289,931,1497,1019,1492,1019,1289,936"/>
+<area shape="poly" id="edge51_Node000038_Node000038" title=" " alt="" coords="1488,878,1486,869,1495,860,1512,855,1538,853,1575,857,1585,863,1590,872,1585,871,1582,867,1573,863,1538,858,1513,860,1498,865,1491,871,1493,880"/>
+<area shape="rect" id="Node000040" href="$dc/db4/classCardDatabaseManager.html#ad3973b040eb93df3be6bd2e790c53d59" title="Returns the singleton CardDatabase instance." alt="" coords="1974,1088,2144,1132"/>
+<area shape="poly" id="edge53_Node000039_Node000040" title=" " alt="" coords="1889,1142,1969,1128,1963,1129,1890,1147"/>
+<area shape="rect" id="Node000041" href="$d5/d45/classCardDatabase.html#affe0baec75387712dc3a93199b56fc08" title="Returns the querier for performing card lookups." alt="" coords="1980,1156,2138,1184"/>
+<area shape="poly" id="edge54_Node000039_Node000041" title=" " alt="" coords="1890,1162,1974,1167,1969,1167,1890,1167"/>
+<area shape="poly" id="edge60_Node000043_Node000022" title=" " alt="" coords="1638,1071,1650,1060,1677,1020,1688,981,1689,943,1684,905,1677,866,1674,824,1680,780,1698,733,1726,696,1758,670,1763,667,1729,699,1703,735,1685,781,1680,824,1683,865,1689,904,1694,943,1693,982,1682,1022,1654,1064,1641,1076"/>
+<area shape="poly" id="edge59_Node000043_Node000025" title=" " alt="" coords="1634,1071,1651,1060,1682,1028,1710,991,1733,952,1752,912,1780,837,1796,783,1800,779,1785,838,1757,914,1738,955,1714,994,1686,1031,1654,1064,1636,1076"/>
+<area shape="poly" id="edge61_Node000043_Node000039" title=" " alt="" coords="1632,1117,1713,1139,1708,1139,1632,1122"/>
+<area shape="rect" id="Node000047" href="$d8/dbe/classCardDatabaseQuerier.html#a86275c7c5712a74100288f48acafd264" title="Converts a CardRef into an ExactCard." alt="" coords="1723,1220,1885,1264"/>
+<area shape="poly" id="edge56_Node000043_Node000047" title=" " alt="" coords="1632,1117,1654,1129,1670,1145,1679,1162,1687,1178,1702,1194,1733,1216,1728,1215,1699,1199,1683,1181,1674,1164,1666,1149,1651,1133,1632,1122"/>
+<area shape="poly" id="edge58_Node000047_Node000037" title=" " alt="" coords="1875,1217,1906,1195,1925,1166,1933,1138,1939,1108,1953,1074,1989,1024,2027,986,2031,983,1994,1027,1958,1076,1944,1110,1938,1139,1930,1168,1910,1198,1878,1221"/>
+<area shape="rect" id="Node000048" href="$df/d4e/classExactCard.html#af46a7ac0b8bf0e9a49727bfdb617730b" title="Constructs an empty ExactCard." alt="" coords="1979,1264,2140,1292"/>
+<area shape="poly" id="edge57_Node000047_Node000048" title=" " alt="" coords="1885,1251,1973,1265,1967,1265,1885,1256"/>
+<area shape="poly" id="edge64_Node000068_Node000068" title=" " alt="" coords="1493,1022,1486,1014,1492,1004,1509,998,1538,996,1580,1002,1590,1009,1589,1018,1585,1015,1585,1011,1578,1007,1538,1001,1510,1003,1495,1008,1491,1013,1498,1023"/>
+<area shape="poly" id="edge67_Node000070_Node000067" title=" " alt="" coords="1328,1134,1458,1154,1453,1155,1329,1139"/>
+<area shape="poly" id="edge69_Node000072_Node000003" title=" " alt="" coords="679,1303,950,590,955,589,683,1306"/>
+<area shape="poly" id="edge74_Node000072_Node000039" title=" " alt="" coords="776,1319,1272,1287,1515,1265,1601,1254,1651,1242,1666,1234,1675,1225,1699,1205,1735,1189,1740,1187,1702,1209,1679,1229,1669,1239,1653,1247,1602,1259,1515,1271,1273,1293,777,1324"/>
+<area shape="poly" id="edge71_Node000072_Node000047" title=" " alt="" coords="776,1332,945,1338,1164,1338,1284,1334,1408,1325,1531,1312,1652,1293,1698,1281,1740,1269,1746,1267,1700,1286,1653,1298,1532,1317,1408,1330,1285,1339,1164,1343,945,1343,777,1337"/>
+<area shape="poly" id="edge70_Node000072_Node000048" title=" " alt="" coords="776,1339,995,1363,1123,1372,1252,1375,1539,1375,1605,1373,1672,1366,1803,1344,1918,1317,2004,1295,2009,1294,1919,1322,1804,1350,1673,1371,1606,1378,1540,1380,1251,1380,1123,1377,995,1368,777,1344"/>
+<area shape="rect" id="Node000073" href="$dd/dd2/classCardInfo.html#a8ea0b0d5a1ed44c1ce62f59e31375771" title="Creates a new instance with only the card name." alt="" coords="878,1439,1045,1466"/>
+<area shape="poly" id="edge72_Node000072_Node000073" title=" " alt="" coords="765,1347,795,1359,819,1376,843,1394,921,1435,916,1435,840,1399,816,1381,792,1364,765,1353"/>
+<area shape="poly" id="edge73_Node000073_Node000073" title=" " alt="" coords="912,1437,904,1430,911,1420,930,1414,962,1412,1007,1418,1017,1425,1017,1434,1012,1431,1013,1427,1005,1423,961,1417,931,1419,914,1424,910,1429,917,1439"/>
+<area shape="rect" id="Node000076" href="$dd/dab/classDeckStateManager.html#aa6c164ba04db772603ab41a92219b17f" title=" " alt="" coords="843,1491,1080,1518"/>
+<area shape="poly" id="edge77_Node000075_Node000076" title=" " alt="" coords="771,1502,838,1504,832,1505,772,1507"/>
+<area shape="rect" id="Node000077" href="$dd/dab/classDeckStateManager.html#acb83f1b33c5e6b4daf99e917b7c46aa9" title=" " alt="" coords="841,1543,1082,1570"/>
+<area shape="poly" id="edge78_Node000075_Node000077" title=" " alt="" coords="772,1520,875,1540,869,1541,771,1525"/>
+<area shape="rect" id="Node000078" href="$dd/dab/classDeckStateManager.html#a2b8582ad1977ed94c3fee0062f890786" title="Sets the new isModified state, emitting a signal if the state changed. This class will automatically ..." alt="" coords="847,1595,1076,1622"/>
+<area shape="poly" id="edge79_Node000075_Node000078" title=" " alt="" coords="768,1525,795,1537,810,1548,819,1559,828,1570,843,1579,867,1592,862,1591,840,1584,825,1574,815,1563,806,1552,792,1541,767,1530"/>
+<area shape="rect" id="Node000082" href="$dc/d3c/classDeckListHistoryManager.html#a01e787adc79e867d294a11cdd64f7908" title=" " alt="" coords="869,1646,1054,1691"/>
+<area shape="poly" id="edge83_Node000081_Node000082" title=" " alt="" coords="761,1594,794,1606,842,1631,869,1643,863,1643,840,1636,792,1611,760,1599"/>
 </map>

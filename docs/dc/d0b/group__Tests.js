@@ -5,6 +5,7 @@ var group__Tests =
     [ "deck_state_manager_test.cpp", "d1/d38/deck__state__manager__test_8cpp.html", null ],
     [ "intent_url_parser_state_test.cpp", "d4/d7c/intent__url__parser__state__test_8cpp.html", null ],
     [ "local_client_lifetime_test.cpp", "d9/d0c/local__client__lifetime__test_8cpp.html", null ],
+    [ "qt_utils_placement_test.cpp", "da/de8/qt__utils__placement__test_8cpp.html", null ],
     [ "reconnect_policy_test.cpp", "d3/d90/reconnect__policy__test_8cpp.html", null ],
     [ "replay_manager_state_test.cpp", "d9/d09/replay__manager__state__test_8cpp.html", null ],
     [ "servatrice_in_memory_database_test.cpp", "d0/da5/servatrice__in__memory__database__test_8cpp.html", null ],

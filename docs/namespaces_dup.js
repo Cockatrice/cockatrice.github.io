@@ -68,6 +68,18 @@ var namespaces_dup =
       [ "formatToApiName", "dc/d95/namespaceArchidektFormats.html#a1a163460305496ade5ce5e6747960017", null ],
       [ "formatToCockatriceName", "dc/d95/namespaceArchidektFormats.html#aaf6f587210cecf39d83ae062cc6970b6", null ]
     ] ],
+    [ "CardActions", "d8/df2/namespaceCardActions.html", [
+      [ "allIds", "d8/df2/namespaceCardActions.html#af0ccc15223360506d058f0d8e07eb055", null ],
+      [ "iconKey", "d8/df2/namespaceCardActions.html#a6ca81dfe765af971a19e27ca31beb50e", null ],
+      [ "isCheckable", "d8/df2/namespaceCardActions.html#a5e6f71caacf1e61687b13ebffbf24ac2", null ],
+      [ "isPanelAction", "d8/df2/namespaceCardActions.html#a96139da8029f1bf9e02507c658429513", null ],
+      [ "opensDialog", "d8/df2/namespaceCardActions.html#aa343f9e9baa178f214f6b7da59f6a765", null ],
+      [ "page", "d8/df2/namespaceCardActions.html#a298c6bd795e41713d1069b0ed67587f4", null ],
+      [ "perform", "d8/df2/namespaceCardActions.html#a63637954072cd067df0479037654f577", null ],
+      [ "section", "d8/df2/namespaceCardActions.html#af35d2f0723a93196a36a6a9ec8b08e7c", null ],
+      [ "tint", "d8/df2/namespaceCardActions.html#a6ebd640c38ee32898ce40f817e33552a", null ],
+      [ "zoneKindForName", "d8/df2/namespaceCardActions.html#aaaee7cee7521e74c8c1f60efa668d59a", null ]
+    ] ],
     [ "CardArtUtils", "d0/d1e/namespaceCardArtUtils.html", [
       [ "cropCardArt", "d0/d1e/namespaceCardArtUtils.html#ab4b56c695e21d4c3eb78ffb4f557613e", null ],
       [ "rotateSidewaysLayoutArt", "d0/d1e/namespaceCardArtUtils.html#a33971cbfa356b66b1a75d78507e471d9", null ]

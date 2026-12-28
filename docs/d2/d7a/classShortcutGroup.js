@@ -18,6 +18,7 @@ var classShortcutGroup =
       [ "Hand", "d2/d7a/classShortcutGroup.html#affdd23aae74fc0e49d8d79f5bc9a2ceca4b763c31745c6ecf72efad51bba0e81b", null ],
       [ "Chat_room", "d2/d7a/classShortcutGroup.html#affdd23aae74fc0e49d8d79f5bc9a2cecab152e88a11f56b83f6b6c154f51afc90", null ],
       [ "Game_window", "d2/d7a/classShortcutGroup.html#affdd23aae74fc0e49d8d79f5bc9a2ceca5921d217d113bfc5b00f151de0a128e8", null ],
+      [ "Hover_Panel", "d2/d7a/classShortcutGroup.html#affdd23aae74fc0e49d8d79f5bc9a2cecadb34e0936f1c1d1a92d914114fcd0114", null ],
       [ "Load_deck", "d2/d7a/classShortcutGroup.html#affdd23aae74fc0e49d8d79f5bc9a2cecae2d8667905e5445ec49249b6bd24785c", null ],
       [ "Replays", "d2/d7a/classShortcutGroup.html#affdd23aae74fc0e49d8d79f5bc9a2ceca7978378127f24e180f6f81e5f3445e86", null ],
       [ "Tabs", "d2/d7a/classShortcutGroup.html#affdd23aae74fc0e49d8d79f5bc9a2ceca043909d959cb2efb4bd078b09e88ce4f", null ]

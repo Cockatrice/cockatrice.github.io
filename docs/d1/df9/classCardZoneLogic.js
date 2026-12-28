@@ -6,6 +6,7 @@ var classCardZoneLogic =
     [ "cardAdded", "d1/df9/classCardZoneLogic.html#a082863f62bc4de5a3d3e83c543a05a8a", null ],
     [ "cardCountChanged", "d1/df9/classCardZoneLogic.html#a26ef07a1384ffdd55bcdd10ac72423b9", null ],
     [ "clearContents", "d1/df9/classCardZoneLogic.html#a6cdc498f0d6fb5d6a9897340d9502881", null ],
+    [ "clearViews", "d1/df9/classCardZoneLogic.html#a0ead50e2fc754db9105f61a1a40cbe78", null ],
     [ "contentsKnown", "d1/df9/classCardZoneLogic.html#a1ed33bb36b0afa2ae8869322ff34ca83", null ],
     [ "createCardRequested", "d1/df9/classCardZoneLogic.html#a80f9b3ec495ad777c74a5ea2b6ff2161", null ],
     [ "getAlwaysRevealTopCard", "d1/df9/classCardZoneLogic.html#a55e5c170efc9e630fff197cd414f17e5", null ],

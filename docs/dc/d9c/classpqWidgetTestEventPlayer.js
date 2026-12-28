@@ -8,7 +8,7 @@ var classpqWidgetTestEventPlayer =
     [ "playDumpTree", "dc/d9c/classpqWidgetTestEventPlayer.html#a09e0b889e4d23595684fd1e3e1721ad6", null ],
     [ "playEvent", "dc/d9c/classpqWidgetTestEventPlayer.html#a1ae4ed8200aafd6aea179c3aaafc6350", null ],
     [ "playResize", "dc/d9c/classpqWidgetTestEventPlayer.html#a25be17c0ec9e72f80a236c830f7f3dcc", null ],
-    [ "playScreenshot", "dc/d9c/classpqWidgetTestEventPlayer.html#ad944d14a87e1ea969f0fff9e8a00eaa1", null ],
+    [ "playScreenshot", "dc/d9c/classpqWidgetTestEventPlayer.html#a5e3b8ba9f1444cabde3ee569674b22cc", null ],
     [ "playSelectRow", "dc/d9c/classpqWidgetTestEventPlayer.html#ae4256a3f36df51abbf9d48a096d3a80b", null ],
     [ "resolveCell", "dc/d9c/classpqWidgetTestEventPlayer.html#a5164f6ca9b87d5ef8273f56a18721160", null ],
     [ "resolveOutputPath", "dc/d9c/classpqWidgetTestEventPlayer.html#ab1c225d478311e15038a978524513c8e", null ]

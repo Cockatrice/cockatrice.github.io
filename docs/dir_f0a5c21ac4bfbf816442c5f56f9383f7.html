@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-21-Development-3.2.0-beta.8</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -187,6 +187,22 @@ Writing a test</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt">cardAction</span>  </td><td class="markdownTableBodyNone"><span class="tt">card,zone,label</span>  </td><td class="markdownTableBodyNone">right-click → first menu entry whose label contains <span class="tt">label</span> (submenus included)  </td></tr>
 <tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">rightClickCard</span>  </td><td class="markdownTableBodyNone"><span class="tt">card,zone</span>  </td><td class="markdownTableBodyNone">right-click the card without expecting a context menu (fires the hover triggers)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">hoverCard</span>  </td><td class="markdownTableBodyNone"><span class="tt">card,zone</span>  </td><td class="markdownTableBodyNone">moves the mouse over the card (no button) to exercise hover motion  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">moveMouse</span>  </td><td class="markdownTableBodyNone"><span class="tt">x,y</span>  </td><td class="markdownTableBodyNone">moves the mouse to a viewport position (no button)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">warpCursor</span>  </td><td class="markdownTableBodyNone"><span class="tt">card,zone</span>  </td><td class="markdownTableBodyNone">warps the real cursor onto the card, then sends the move — for <span class="tt">QCursor::pos()</span> dwell timers  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">warpMouse</span>  </td><td class="markdownTableBodyNone"><span class="tt">x,y</span>  </td><td class="markdownTableBodyNone">warps the real cursor to a viewport position and sends the move (e.g. off the card)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">rightClickWidget</span>  </td><td class="markdownTableBodyNone">—  </td><td class="markdownTableBodyNone">right-clicks the addressed widget at its centre (e.g. the hover panel)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">rememberGeometry</span>  </td><td class="markdownTableBodyNone">—  </td><td class="markdownTableBodyNone">records the widget's geometry for a later <span class="tt">expectAnchoredEdge</span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">expectAnchoredEdge</span>  </td><td class="markdownTableBodyNone"><span class="tt">top</span>, <span class="tt">bottom</span>, <span class="tt">left</span> or <span class="tt">right</span>  </td><td class="markdownTableBodyNone">fails playback unless the remembered edge is unchanged  </td></tr>
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">moveCard</span>  </td><td class="markdownTableBodyNone"><span class="tt">card,srcZone,dstZone</span>  </td><td class="markdownTableBodyNone">drags the card onto the destination zone  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt">drawArrow</span>  </td><td class="markdownTableBodyNone"><span class="tt">srcCard,srcZone,dstCard,dstZone</span>  </td><td class="markdownTableBodyNone">right-drag an arrow between two cards  </td></tr>
@@ -201,14 +217,16 @@ Writing a test</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">screenshot</span>  </td><td class="markdownTableBodyNone"><span class="tt">path</span>  </td><td class="markdownTableBodyNone">saves an image of the addressed widget; <span class="tt">$VAR</span> expands from the environment  </td></tr>
 <tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">screenshotWithPopups</span>  </td><td class="markdownTableBodyNone"><span class="tt">path</span>  </td><td class="markdownTableBodyNone">like <span class="tt">screenshot</span>, plus visible overlay windows descending from it (hover panel)  </td></tr>
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">dumpTree</span>  </td><td class="markdownTableBodyNone"><span class="tt">path</span>  </td><td class="markdownTableBodyNone">writes the addressed widget's subtree with the paths tests address  </td></tr>
-<tr class="markdownTableRowEven">
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt">resize</span>  </td><td class="markdownTableBodyNone"><span class="tt">WIDTHxHEIGHT</span>  </td><td class="markdownTableBodyNone">resizes the addressed widget's window  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">selectRow</span>  </td><td class="markdownTableBodyNone"><span class="tt">row[/row…][,column]</span>  </td><td class="markdownTableBodyNone">selects a row of an item view through its selection model  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt">clickRow</span>  </td><td class="markdownTableBodyNone"><span class="tt">row[/row…][,column]</span>  </td><td class="markdownTableBodyNone">left-clicks a cell, so the view's own handlers run  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">selectRow</span>  </td><td class="markdownTableBodyNone"><span class="tt">row[/row…][,column]</span>  </td><td class="markdownTableBodyNone">selects a row of an item view through its selection model  </td></tr>
 <tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">clickRow</span>  </td><td class="markdownTableBodyNone"><span class="tt">row[/row…][,column]</span>  </td><td class="markdownTableBodyNone">left-clicks a cell, so the view's own handlers run  </td></tr>
+<tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">doubleClickRow</span>  </td><td class="markdownTableBodyNone"><span class="tt">row[/row…][,column]</span>  </td><td class="markdownTableBodyNone">double-clicks a cell  </td></tr>
 </table>
 <p>The card, item and property commands are <span class="tt"><a class="el" href="dc/d5b/classpqCockatriceEventPlayer.html">pqCockatriceEventPlayer</a></span> (<span class="tt"><a class="el" href="de/dea/pq__cockatrice__event__player_8h.html">cockatrice/src/game_graphics/pq_cockatrice_event_player.h</a></span>). They resolve cards by name and zone through the <span class="tt">QGraphicsScene</span> and send real mouse events at the card's current viewport position, so a test does not depend on the window size or screen resolution.</p>

@@ -1,5 +1,10 @@
 var classAbstractCardItem =
 [
+    [ "HoverZoomXAnchor", "d4/db9/classAbstractCardItem.html#a18536f0270cda74b181fb23e9ef6c742", [
+      [ "Center", "d4/db9/classAbstractCardItem.html#a18536f0270cda74b181fb23e9ef6c742a4f1f6016fc9f3f2353c0cc7c67b292bd", null ],
+      [ "Left", "d4/db9/classAbstractCardItem.html#a18536f0270cda74b181fb23e9ef6c742a945d5e233cf7d6240f6b783b36a374ff", null ],
+      [ "Right", "d4/db9/classAbstractCardItem.html#a18536f0270cda74b181fb23e9ef6c742a92b09c7c48c520c3c55e497875da437c", null ]
+    ] ],
     [ "AbstractCardItem", "d4/db9/classAbstractCardItem.html#a6312ea1ad13a1658f975075e0ea5d4c3", null ],
     [ "~AbstractCardItem", "d4/db9/classAbstractCardItem.html#a08d7b303d8050858a7a8ddc231507639", null ],
     [ "animationEvent", "d4/db9/classAbstractCardItem.html#a6f5127715389ccf6c832e9aa35230c34", null ],
@@ -20,6 +25,7 @@ var classAbstractCardItem =
     [ "getCardScale", "d4/db9/classAbstractCardItem.html#a2514c8077f7ae141f68c1f199e82e988", null ],
     [ "getColor", "d4/db9/classAbstractCardItem.html#a82a6681b151dbf8dc006c7fd0c94c427", null ],
     [ "getFaceDown", "d4/db9/classAbstractCardItem.html#a59613b084d526c1adfd5dd4524269629", null ],
+    [ "getHoverZoomOrigin", "d4/db9/classAbstractCardItem.html#ad8d93d5ed8fc1882310915c53eb91a28", null ],
     [ "getId", "d4/db9/classAbstractCardItem.html#af27fc81361437fab8cf50c6fd05b7181", null ],
     [ "getIsHoverZoomed", "d4/db9/classAbstractCardItem.html#a08184b270c2bea54791b3567546b2fa8", null ],
     [ "getName", "d4/db9/classAbstractCardItem.html#aa5991994d37be76d90226cec44488002", null ],
@@ -32,6 +38,7 @@ var classAbstractCardItem =
     [ "hovered", "d4/db9/classAbstractCardItem.html#a6335ae85b261e8d1d8aefb4e88a739d8", null ],
     [ "hoverFootprintChanged", "d4/db9/classAbstractCardItem.html#a5d151c01379c3f617a5d7ca03688ddf5", null ],
     [ "hoverShrinkFinished", "d4/db9/classAbstractCardItem.html#afbe101b9b7ed3e50b67cd8131b5e6d39", null ],
+    [ "hoverZoomInFinished", "d4/db9/classAbstractCardItem.html#a9d4c0b536e993021803ef82295d9a6c1", null ],
     [ "itemChange", "d4/db9/classAbstractCardItem.html#a1ddf7fc3378ac56b26131c76bdc150e3", null ],
     [ "mousePressEvent", "d4/db9/classAbstractCardItem.html#a5d4c254c430bc753d9c96ab75a02e3cf", null ],
     [ "mouseReleaseEvent", "d4/db9/classAbstractCardItem.html#a3d9a36b80fa9c22798a11324ccb4c0dd", null ],
@@ -53,7 +60,8 @@ var classAbstractCardItem =
     [ "setColor", "d4/db9/classAbstractCardItem.html#a9d8e9884e913fb28ae5a8e12f56ecdc7", null ],
     [ "setFaceDown", "d4/db9/classAbstractCardItem.html#a19893fb15956d10964a8abf013c64501", null ],
     [ "setHovered", "d4/db9/classAbstractCardItem.html#af012aaad5250aa2c864e3a852195ca7f", null ],
-    [ "setHoverZoomed", "d4/db9/classAbstractCardItem.html#af39c213ef20fd627c72a029c62abb5f6", null ],
+    [ "setHoverZoomed", "d4/db9/classAbstractCardItem.html#ae2948f35f6c93d979bfcf103a32cf10f", null ],
+    [ "setHoverZoomOrigin", "d4/db9/classAbstractCardItem.html#adf103e51455300b97e2256200e05cbf6", null ],
     [ "setId", "d4/db9/classAbstractCardItem.html#a2639a8b69c5d980c4c491b91364e28f7", null ],
     [ "setRealZValue", "d4/db9/classAbstractCardItem.html#a638c37442fe1542dd4349a4fdf2b4148", null ],
     [ "setTapAngle", "d4/db9/classAbstractCardItem.html#a6e878ee562699694d72e6e7a626a0507", null ],
@@ -67,6 +75,7 @@ var classAbstractCardItem =
     [ "type", "d4/db9/classAbstractCardItem.html#a27a8cbae4e8129f30079a9c44c1a4f67", null ],
     [ "bgColor", "d4/db9/classAbstractCardItem.html#adf25a32445087deb76c8422a85aa79cc", null ],
     [ "hoverZoom", "d4/db9/classAbstractCardItem.html#aee3fee64315939981ab087f788698978", null ],
+    [ "hoverZoomOriginAnim", "d4/db9/classAbstractCardItem.html#a5d83fba0711d16a93fdcf38da521712c", null ],
     [ "isHovered", "d4/db9/classAbstractCardItem.html#aeb90281dc3d536d4b0d6e456c068f551", null ],
     [ "isHoverZoomed", "d4/db9/classAbstractCardItem.html#a456c686c48ab3e08bafb5de2e6779f43", null ],
     [ "opacityAnim", "d4/db9/classAbstractCardItem.html#acbc9dba549057de4612bf4cd1b629841", null ],
@@ -76,5 +85,6 @@ var classAbstractCardItem =
     [ "state", "d4/db9/classAbstractCardItem.html#a45b05cf3bc9332c8aa74d140955989de", null ],
     [ "tapAngle", "d4/db9/classAbstractCardItem.html#af6fab7ea1121d2f47b1a3f7781a401a1", null ],
     [ "cardOpacity", "d4/db9/classAbstractCardItem.html#a2854f647f041d2f17524ec52a92c5e6a", null ],
-    [ "cardScale", "d4/db9/classAbstractCardItem.html#a81af8b44cd6dd980ead06c6c8eb21414", null ]
+    [ "cardScale", "d4/db9/classAbstractCardItem.html#a81af8b44cd6dd980ead06c6c8eb21414", null ],
+    [ "hoverZoomOrigin", "d4/db9/classAbstractCardItem.html#a65c98d852d37f300176a687a0c6b8b51", null ]
 ];

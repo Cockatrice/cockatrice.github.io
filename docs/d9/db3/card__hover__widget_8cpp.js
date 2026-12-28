@@ -8,11 +8,12 @@ var card__hover__widget_8cpp =
       [ "PAGE_COUNTER", "d9/db3/card__hover__widget_8cpp.html#a69db66f44dc30e987d613ec2228f38f3a9b0cb2496c83805530ddb9889033f289", null ],
       [ "PAGE_TOKEN", "d9/db3/card__hover__widget_8cpp.html#a69db66f44dc30e987d613ec2228f38f3a548c3643a6cc4926127ebb8dc8f8c573", null ]
     ] ],
+    [ "actionsForPage", "d9/db3/card__hover__widget_8cpp.html#adb433992c891cf50f0e8dffa0da47914", null ],
     [ "categoryTabIcon", "d9/db3/card__hover__widget_8cpp.html#abd373436ba559b8935986128f3135f0f", null ],
     [ "clampToSpan", "d9/db3/card__hover__widget_8cpp.html#a6a76011f7a27a8fd4f87292d21959107", null ],
+    [ "hoverTriggerMatches", "d9/db3/card__hover__widget_8cpp.html#aff3856e4832c6d70f5f85248ad4eda4a", null ],
     [ "overlayBgStyle", "d9/db3/card__hover__widget_8cpp.html#a72cf86dde9dd4b1c244e464f48442c6f", null ],
     [ "semanticActionIcon", "d9/db3/card__hover__widget_8cpp.html#aeb8c24fcfc7d90fbb725063997fed315", null ],
-    [ "CARD_IMAGE_WIDTH", "d9/db3/card__hover__widget_8cpp.html#aed9553b551fcdde04af7ad927bb300be", null ],
     [ "FADE_DURATION_MS", "d9/db3/card__hover__widget_8cpp.html#a63913166c6d712eb818fb2f6c0e093eb", null ],
     [ "NAV_BUTTON_WIDTH", "d9/db3/card__hover__widget_8cpp.html#a5f5af6912c9075539abd21c7b6508a9f", null ],
     [ "NAV_ICON_SIZE", "d9/db3/card__hover__widget_8cpp.html#a3d73a79b79e3e3d85252c4e1e7f3213a", null ],
@@ -30,6 +31,5 @@ var card__hover__widget_8cpp =
     [ "PT_PILL_TEXT_PADDING", "d9/db3/card__hover__widget_8cpp.html#adaf595609f23d086bada86e4660b8f7f", null ],
     [ "REFRESH_DEBOUNCE_MS", "d9/db3/card__hover__widget_8cpp.html#a5bae98f8114fa64c2bd24f771e2606c7", null ],
     [ "TAB_MAX_WIDTH", "d9/db3/card__hover__widget_8cpp.html#a77bb91769c58d5b2faf4c2a7928f01b7", null ],
-    [ "TAB_MIN_HEIGHT", "d9/db3/card__hover__widget_8cpp.html#a816196311aedd32a937a512835935e00", null ],
     [ "TAB_MIN_WIDTH", "d9/db3/card__hover__widget_8cpp.html#a0de96892711a63a9dc676aa8dbdeb617", null ]
 ];

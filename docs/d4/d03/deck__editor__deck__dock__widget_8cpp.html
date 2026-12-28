@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-21-Development-3.2.0-beta.8</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -193,11 +193,57 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d4/d03/deck__e
 <code>#include &lt;qnamespace.h&gt;</code><br />
 <code>#include &lt;utility&gt;</code><br />
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:CardIdentity" id="r_CardIdentity"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="../../da/d13/structCardIdentity.html">CardIdentity</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What identifies a card row once the model tree around it may be rebuilt.  <a href="../../da/d13/structCardIdentity.html#details">More...</a><br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:af78c0b754955914f2e0108024d98e257" id="r_af78c0b754955914f2e0108024d98e257"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#af78c0b754955914f2e0108024d98e257">findRestoreIndex</a> (const <a class="el" href="../../d1/d66/structCardRef.html">CardRef</a> &amp;wanted, const QComboBox *combo)</td></tr>
+<tr class="memitem:a5e254502ba2689e2e478797b1cf57913" id="r_a5e254502ba2689e2e478797b1cf57913"><td class="memItemLeft">static QString&#160;</td><td class="memItemRight"><a class="el" href="#a5e254502ba2689e2e478797b1cf57913">zoneNameForCardIndex</a> (const QModelIndex &amp;index)</td></tr>
+<tr class="memdesc:a5e254502ba2689e2e478797b1cf57913"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the zone a card row lives in: the nearest custom-zone ancestor, else the nearest top-level zone (board zone or legacy zone).  <br /></td></tr>
+<tr class="memitem:a0bd5e9bdcf519bd7310b54f3635cfeb7" id="r_a0bd5e9bdcf519bd7310b54f3635cfeb7"><td class="memItemLeft">static <a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; <a class="el" href="../../da/d13/structCardIdentity.html">CardIdentity</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0bd5e9bdcf519bd7310b54f3635cfeb7">cardIdentitiesOf</a> (const QModelIndexList &amp;indices)</td></tr>
+<tr class="memdesc:a0bd5e9bdcf519bd7310b54f3635cfeb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Snapshots the identity of every card row in <em class="arg">indices</em>, skipping invalid and non-card rows.  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a0bd5e9bdcf519bd7310b54f3635cfeb7" name="a0bd5e9bdcf519bd7310b54f3635cfeb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bd5e9bdcf519bd7310b54f3635cfeb7">&#9670;&#160;</a></span>cardIdentitiesOf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; <a class="el" href="../../da/d13/structCardIdentity.html">CardIdentity</a> &gt; cardIdentitiesOf </td>
+          <td>(</td>
+          <td class="paramtype">const QModelIndexList &amp;</td>          <td class="paramname"><span class="paramname"><em>indices</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Snapshots the identity of every card row in <em class="arg">indices</em>, skipping invalid and non-card rows. </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d03/deck__editor__deck__dock__widget_8cpp_a0bd5e9bdcf519bd7310b54f3635cfeb7_cgraph.svg" width="362" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d03/deck__editor__deck__dock__widget_8cpp_a0bd5e9bdcf519bd7310b54f3635cfeb7_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="af78c0b754955914f2e0108024d98e257" name="af78c0b754955914f2e0108024d98e257"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af78c0b754955914f2e0108024d98e257">&#9670;&#160;</a></span>findRestoreIndex()</h2>
 
@@ -233,6 +279,43 @@ Here is the call graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d03/deck__editor__deck__dock__widget_8cpp_af78c0b754955914f2e0108024d98e257_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a5e254502ba2689e2e478797b1cf57913" name="a5e254502ba2689e2e478797b1cf57913"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e254502ba2689e2e478797b1cf57913">&#9670;&#160;</a></span>zoneNameForCardIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString zoneNameForCardIndex </td>
+          <td>(</td>
+          <td class="paramtype">const QModelIndex &amp;</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the zone a card row lives in: the nearest custom-zone ancestor, else the nearest top-level zone (board zone or legacy zone). </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d03/deck__editor__deck__dock__widget_8cpp_a5e254502ba2689e2e478797b1cf57913_cgraph.svg" width="188" height="63"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/d03/deck__editor__deck__dock__widget_8cpp_a5e254502ba2689e2e478797b1cf57913_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

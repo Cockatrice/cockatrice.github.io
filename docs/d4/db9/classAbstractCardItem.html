@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-21-Development-3.2.0-beta.8</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -137,6 +137,11 @@ Collaboration diagram for AbstractCardItem:</div>
 Public Types</h2></td></tr>
 <tr class="memitem:aaa471242ff2bc5e6383cb5eba0703ea8" id="r_aaa471242ff2bc5e6383cb5eba0703ea8"><td class="memItemLeft"><a class="el" href="#aaa471242ff2bc5e6383cb5eba0703ea8">enum </a>&#160;</td><td class="memItemRight">{ <a class="el" href="#aaa471242ff2bc5e6383cb5eba0703ea8ae80244bca0fed258c631108e4b03eb9c">Type</a> = typeCard
  }</td></tr>
+<tr class="memitem:a18536f0270cda74b181fb23e9ef6c742" id="r_a18536f0270cda74b181fb23e9ef6c742"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a18536f0270cda74b181fb23e9ef6c742">HoverZoomXAnchor</a> { <a class="el" href="#a18536f0270cda74b181fb23e9ef6c742a4f1f6016fc9f3f2353c0cc7c67b292bd">Center</a>
+, <a class="el" href="#a18536f0270cda74b181fb23e9ef6c742a945d5e233cf7d6240f6b783b36a374ff">Left</a>
+, <a class="el" href="#a18536f0270cda74b181fb23e9ef6c742a92b09c7c48c520c3c55e497875da437c">Right</a>
+ }</td></tr>
+<tr class="memdesc:a18536f0270cda74b181fb23e9ef6c742"><td class="mdescLeft">&#160;</td><td class="mdescRight">Which horizontal edge of the zoomed card stays fixed on its target rect.  <a href="#a18536f0270cda74b181fb23e9ef6c742">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-slots" class="groupheader"><a id="pub-slots" name="pub-slots"></a>
 Public Slots</h2></td></tr>
@@ -156,6 +161,8 @@ Signals</h2></td></tr>
 <tr class="memitem:af0727fc1cce6446fa52811570c5b3e90" id="r_af0727fc1cce6446fa52811570c5b3e90"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af0727fc1cce6446fa52811570c5b3e90">selectionChanged</a> (<a class="el" href="../../d4/db9/classAbstractCardItem.html">AbstractCardItem</a> *card, bool selected)</td></tr>
 <tr class="memitem:a9221cc7e1c82ebc0e5664ece75900255" id="r_a9221cc7e1c82ebc0e5664ece75900255"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9221cc7e1c82ebc0e5664ece75900255">tappedChanged</a> (bool tapped)</td></tr>
 <tr class="memitem:a26dc30a6c039280555b098ea791ec71f" id="r_a26dc30a6c039280555b098ea791ec71f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a26dc30a6c039280555b098ea791ec71f">faceDownChanged</a> (bool faceDown)</td></tr>
+<tr class="memitem:a9d4c0b536e993021803ef82295d9a6c1" id="r_a9d4c0b536e993021803ef82295d9a6c1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9d4c0b536e993021803ef82295d9a6c1">hoverZoomInFinished</a> (<a class="el" href="../../d4/db9/classAbstractCardItem.html">AbstractCardItem</a> *card)</td></tr>
+<tr class="memdesc:a9d4c0b536e993021803ef82295d9a6c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emitted when the hover zoom-in animation settles at its target size.  <br /></td></tr>
 <tr class="memitem:afbe101b9b7ed3e50b67cd8131b5e6d39" id="r_afbe101b9b7ed3e50b67cd8131b5e6d39"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afbe101b9b7ed3e50b67cd8131b5e6d39">hoverShrinkFinished</a> (<a class="el" href="../../d4/db9/classAbstractCardItem.html">AbstractCardItem</a> *card)</td></tr>
 <tr class="memdesc:afbe101b9b7ed3e50b67cd8131b5e6d39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emitted when the hover shrink-out animation runs to completion while unhovered.  <br /></td></tr>
 <tr class="memitem:a5d151c01379c3f617a5d7ca03688ddf5" id="r_a5d151c01379c3f617a5d7ca03688ddf5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5d151c01379c3f617a5d7ca03688ddf5">hoverFootprintChanged</a> (const QRectF &amp;oldFootprint, const QRectF &amp;newFootprint)</td></tr>
@@ -186,7 +193,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a638c37442fe1542dd4349a4fdf2b4148" id="r_a638c37442fe1542dd4349a4fdf2b4148"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a638c37442fe1542dd4349a4fdf2b4148">setRealZValue</a> (qreal _zValue)</td></tr>
 <tr class="memitem:af012aaad5250aa2c864e3a852195ca7f" id="r_af012aaad5250aa2c864e3a852195ca7f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af012aaad5250aa2c864e3a852195ca7f">setHovered</a> (bool _hovered)</td></tr>
 <tr class="memdesc:af012aaad5250aa2c864e3a852195ca7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows the hover outline and stacking lift, plus the historical 1.1x hover scale whenever no zoom trigger is configured.  <br /></td></tr>
-<tr class="memitem:af39c213ef20fd627c72a029c62abb5f6" id="r_af39c213ef20fd627c72a029c62abb5f6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af39c213ef20fd627c72a029c62abb5f6">setHoverZoomed</a> (bool _hoverZoomed)</td></tr>
+<tr class="memitem:ae2948f35f6c93d979bfcf103a32cf10f" id="r_ae2948f35f6c93d979bfcf103a32cf10f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae2948f35f6c93d979bfcf103a32cf10f">setHoverZoomed</a> (bool _hoverZoomed, const QRectF &amp;targetSceneRect=QRectF(), bool anchorBottom=false, <a class="el" href="#a18536f0270cda74b181fb23e9ef6c742">HoverZoomXAnchor</a> xAnchor=<a class="el" href="#a18536f0270cda74b181fb23e9ef6c742a4f1f6016fc9f3f2353c0cc7c67b292bd">HoverZoomXAnchor::Center</a>)</td></tr>
+<tr class="memdesc:ae2948f35f6c93d979bfcf103a32cf10f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zooms the card for the hover panel, or shrinks it back.  <br /></td></tr>
+<tr class="memitem:ad8d93d5ed8fc1882310915c53eb91a28" id="r_ad8d93d5ed8fc1882310915c53eb91a28"><td class="memItemLeft">QPointF&#160;</td><td class="memItemRight"><a class="el" href="#ad8d93d5ed8fc1882310915c53eb91a28">getHoverZoomOrigin</a> () const</td></tr>
+<tr class="memitem:adf103e51455300b97e2256200e05cbf6" id="r_adf103e51455300b97e2256200e05cbf6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adf103e51455300b97e2256200e05cbf6">setHoverZoomOrigin</a> (const QPointF &amp;origin)</td></tr>
 <tr class="memitem:a2514c8077f7ae141f68c1f199e82e988" id="r_a2514c8077f7ae141f68c1f199e82e988"><td class="memItemLeft">qreal&#160;</td><td class="memItemRight"><a class="el" href="#a2514c8077f7ae141f68c1f199e82e988">getCardScale</a> () const</td></tr>
 <tr class="memitem:a82cc6cc7f8bb8b7492b2e490dedd8cb2" id="r_a82cc6cc7f8bb8b7492b2e490dedd8cb2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a82cc6cc7f8bb8b7492b2e490dedd8cb2">setCardScale</a> (qreal scale)</td></tr>
 <tr class="memitem:a906d3e6a07f6f52a8dc58f6c0cf80baf" id="r_a906d3e6a07f6f52a8dc58f6c0cf80baf"><td class="memItemLeft">qreal&#160;</td><td class="memItemRight"><a class="el" href="#a906d3e6a07f6f52a8dc58f6c0cf80baf">getCardOpacity</a> () const</td></tr>
@@ -248,6 +258,7 @@ Protected Attributes</h2></td></tr>
 Properties</h2></td></tr>
 <tr class="memitem:a81af8b44cd6dd980ead06c6c8eb21414" id="r_a81af8b44cd6dd980ead06c6c8eb21414"><td class="memItemLeft">qreal&#160;</td><td class="memItemRight"><a class="el" href="#a81af8b44cd6dd980ead06c6c8eb21414">cardScale</a></td></tr>
 <tr class="memitem:a2854f647f041d2f17524ec52a92c5e6a" id="r_a2854f647f041d2f17524ec52a92c5e6a"><td class="memItemLeft">qreal&#160;</td><td class="memItemRight"><a class="el" href="#a2854f647f041d2f17524ec52a92c5e6a">cardOpacity</a></td></tr>
+<tr class="memitem:a65c98d852d37f300176a687a0c6b8b51" id="r_a65c98d852d37f300176a687a0c6b8b51"><td class="memItemLeft">QPointF&#160;</td><td class="memItemRight"><a class="el" href="#a65c98d852d37f300176a687a0c6b8b51">hoverZoomOrigin</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-slots" class="groupheader"><a id="pri-slots" name="pri-slots"></a>
 Private Slots</h2></td></tr>
@@ -265,6 +276,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a8f879e584e566f97be485daf2a9f87ba" id="r_a8f879e584e566f97be485daf2a9f87ba"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a8f879e584e566f97be485daf2a9f87ba">selectionCollapseGeneration</a> = 0</td></tr>
 <tr class="memdesc:a8f879e584e566f97be485daf2a9f87ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Guards the deferred collapse timer against stale firings.  <br /></td></tr>
 <tr class="memitem:aee3fee64315939981ab087f788698978" id="r_aee3fee64315939981ab087f788698978"><td class="memItemLeft">QPropertyAnimation *&#160;</td><td class="memItemRight"><a class="el" href="#aee3fee64315939981ab087f788698978">hoverZoom</a> = nullptr</td></tr>
+<tr class="memitem:a5d83fba0711d16a93fdcf38da521712c" id="r_a5d83fba0711d16a93fdcf38da521712c"><td class="memItemLeft">QPropertyAnimation *&#160;</td><td class="memItemRight"><a class="el" href="#a5d83fba0711d16a93fdcf38da521712c">hoverZoomOriginAnim</a> = nullptr</td></tr>
 <tr class="memitem:acbc9dba549057de4612bf4cd1b629841" id="r_acbc9dba549057de4612bf4cd1b629841"><td class="memItemLeft">QPropertyAnimation *&#160;</td><td class="memItemRight"><a class="el" href="#acbc9dba549057de4612bf4cd1b629841">opacityAnim</a> = nullptr</td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
@@ -281,6 +293,35 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aaa471242ff2bc5e6383cb5eba0703ea8ae80244bca0fed258c631108e4b03eb9c" name="aaa471242ff2bc5e6383cb5eba0703ea8ae80244bca0fed258c631108e4b03eb9c"></a>Type&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a18536f0270cda74b181fb23e9ef6c742" name="a18536f0270cda74b181fb23e9ef6c742"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18536f0270cda74b181fb23e9ef6c742">&#9670;&#160;</a></span>HoverZoomXAnchor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a18536f0270cda74b181fb23e9ef6c742">AbstractCardItem::HoverZoomXAnchor</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Which horizontal edge of the zoomed card stays fixed on its target rect. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a18536f0270cda74b181fb23e9ef6c742a4f1f6016fc9f3f2353c0cc7c67b292bd" name="a18536f0270cda74b181fb23e9ef6c742a4f1f6016fc9f3f2353c0cc7c67b292bd"></a>Center&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a18536f0270cda74b181fb23e9ef6c742a945d5e233cf7d6240f6b783b36a374ff" name="a18536f0270cda74b181fb23e9ef6c742a945d5e233cf7d6240f6b783b36a374ff"></a>Left&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a18536f0270cda74b181fb23e9ef6c742a92b09c7c48c520c3c55e497875da437c" name="a18536f0270cda74b181fb23e9ef6c742a92b09c7c48c520c3c55e497875da437c"></a>Right&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -894,6 +935,31 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="ad8d93d5ed8fc1882310915c53eb91a28" name="ad8d93d5ed8fc1882310915c53eb91a28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8d93d5ed8fc1882310915c53eb91a28">&#9670;&#160;</a></span>getHoverZoomOrigin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QPointF AbstractCardItem::getHoverZoomOrigin </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="af27fc81361437fab8cf50c6fd05b7181" name="af27fc81361437fab8cf50c6fd05b7181"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af27fc81361437fab8cf50c6fd05b7181">&#9670;&#160;</a></span>getId()</h2>
 
@@ -1286,6 +1352,43 @@ Here is the call graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_afbe101b9b7ed3e50b67cd8131b5e6d39_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a9d4c0b536e993021803ef82295d9a6c1" name="a9d4c0b536e993021803ef82295d9a6c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d4c0b536e993021803ef82295d9a6c1">&#9670;&#160;</a></span>hoverZoomInFinished</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AbstractCardItem::hoverZoomInFinished </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d4/db9/classAbstractCardItem.html">AbstractCardItem</a> *</td>          <td class="paramname"><span class="paramname"><em>card</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel signal">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Emitted when the hover zoom-in animation settles at its target size. </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_a9d4c0b536e993021803ef82295d9a6c1_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_a9d4c0b536e993021803ef82295d9a6c1_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1993,13 +2096,13 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_af012aaad5250aa2c864e3a852195ca7f_icgraph.svg" width="100%" height="366"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_af012aaad5250aa2c864e3a852195ca7f_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
 </div>
-<a id="af39c213ef20fd627c72a029c62abb5f6" name="af39c213ef20fd627c72a029c62abb5f6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af39c213ef20fd627c72a029c62abb5f6">&#9670;&#160;</a></span>setHoverZoomed()</h2>
+<a id="ae2948f35f6c93d979bfcf103a32cf10f" name="ae2948f35f6c93d979bfcf103a32cf10f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2948f35f6c93d979bfcf103a32cf10f">&#9670;&#160;</a></span>setHoverZoomed()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2007,7 +2110,51 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="memname">void AbstractCardItem::setHoverZoomed </td>
           <td>(</td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>_hoverZoomed</em></span></td><td>)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>_hoverZoomed</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QRectF &amp;</td>          <td class="paramname"><span class="paramname"><em>targetSceneRect</em></span><span class="paramdefsep"> = </span><span class="paramdefval">QRectF()</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>anchorBottom</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a18536f0270cda74b181fb23e9ef6c742">HoverZoomXAnchor</a></td>          <td class="paramname"><span class="paramname"><em>xAnchor</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="#a18536f0270cda74b181fb23e9ef6c742a4f1f6016fc9f3f2353c0cc7c67b292bd">HoverZoomXAnchor::Center</a></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Zooms the card for the hover panel, or shrinks it back. </p>
+<p>When <code class="param">targetSceneRect</code> is valid the zoomed card is sized and anchored to fill that scene rectangle (top edge when <code class="param">anchorBottom</code> is false, bottom edge when true; horizontally the edge picked by <code class="param">xAnchor</code>). The transform origin snaps to the matching anchor so the card expands out of that corner with it pinned on every frame, instead of drifting. Without a target the centred zoom around the card's middle is used. </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_ae2948f35f6c93d979bfcf103a32cf10f_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_ae2948f35f6c93d979bfcf103a32cf10f_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="adf103e51455300b97e2256200e05cbf6" name="adf103e51455300b97e2256200e05cbf6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf103e51455300b97e2256200e05cbf6">&#9670;&#160;</a></span>setHoverZoomOrigin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AbstractCardItem::setHoverZoomOrigin </td>
+          <td>(</td>
+          <td class="paramtype">const QPointF &amp;</td>          <td class="paramname"><span class="paramname"><em>origin</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -2015,12 +2162,12 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_af39c213ef20fd627c72a029c62abb5f6_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_adf103e51455300b97e2256200e05cbf6_cgraph.svg" width="500" height="80"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_af39c213ef20fd627c72a029c62abb5f6_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../d4/db9/classAbstractCardItem_adf103e51455300b97e2256200e05cbf6_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -2457,6 +2604,28 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a5d83fba0711d16a93fdcf38da521712c" name="a5d83fba0711d16a93fdcf38da521712c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d83fba0711d16a93fdcf38da521712c">&#9670;&#160;</a></span>hoverZoomOriginAnim</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QPropertyAnimation* AbstractCardItem::hoverZoomOriginAnim = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aeb90281dc3d536d4b0d6e456c068f551" name="aeb90281dc3d536d4b0d6e456c068f551"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aeb90281dc3d536d4b0d6e456c068f551">&#9670;&#160;</a></span>isHovered</h2>
 
@@ -2677,6 +2846,29 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a65c98d852d37f300176a687a0c6b8b51" name="a65c98d852d37f300176a687a0c6b8b51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65c98d852d37f300176a687a0c6b8b51">&#9670;&#160;</a></span>hoverZoomOrigin</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QPointF AbstractCardItem::hoverZoomOrigin</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel read">read</span><span class="mlabel write">write</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Transform origin currently in effect for the hover zoom; animatable so the card grows from/into its resting rect without a jump when the anchor changes. </p>
 
 </div>
 </div>

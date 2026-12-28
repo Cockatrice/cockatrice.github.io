@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-21-Development-3.2.0-beta.8</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -199,6 +199,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5e52ee827e0ff79c697e547ce9d07a9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decrements the number of copies of the card at the given index by 1. No-ops if index is invalid or not a card node. Saves the operation to history if successful.  <br /></td></tr>
 <tr class="memitem:a5051f0477f12ba417287ff915b3f5399" id="r_a5051f0477f12ba417287ff915b3f5399"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5051f0477f12ba417287ff915b3f5399">moveCardToZone</a> (const QModelIndex &amp;idx, const QString &amp;targetZoneName)</td></tr>
 <tr class="memdesc:a5051f0477f12ba417287ff915b3f5399"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves all copies of the card at the given index to the given zone. No-ops if the index is invalid, not a card node, the card is a token, or the card is already in the target zone. Saves the operation to history if successful.  <br /></td></tr>
+<tr class="memitem:a3834abd743a8b7390f62c2c8e886d540" id="r_a3834abd743a8b7390f62c2c8e886d540"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3834abd743a8b7390f62c2c8e886d540">canMoveCardsToZone</a> (const QModelIndexList &amp;indices, const QString &amp;targetZoneName) const</td></tr>
+<tr class="memdesc:a3834abd743a8b7390f62c2c8e886d540"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether at least one of the given indexes can be moved to the target zone. Mirrors the validation used by moveCardsToZone without modifying the deck.  <br /></td></tr>
+<tr class="memitem:a08a76a25766e29f5095b921d5bc867cd" id="r_a08a76a25766e29f5095b921d5bc867cd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a08a76a25766e29f5095b921d5bc867cd">moveCardsToZone</a> (const QModelIndexList &amp;indices, const QString &amp;targetZoneName)</td></tr>
+<tr class="memdesc:a08a76a25766e29f5095b921d5bc867cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves all copies of every movable card in the given indexes to the target zone. Invalid indexes, non-card rows, tokens, and cards already in the target zone are skipped. The whole operation is saved to history as a single step.  <br /></td></tr>
 <tr class="memitem:a7dcbdab61bbac98695697f1d4f13a4a0" id="r_a7dcbdab61bbac98695697f1d4f13a4a0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7dcbdab61bbac98695697f1d4f13a4a0">createCustomZone</a> (const QString &amp;boardZoneName, const QString &amp;zoneName)</td></tr>
 <tr class="memdesc:a7dcbdab61bbac98695697f1d4f13a4a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a new custom zone nested under a board zone. Saves the operation to history if successful.  <br /></td></tr>
 <tr class="memitem:ab5d2c940874c71ead6fcb008a3abf91f" id="r_ab5d2c940874c71ead6fcb008a3abf91f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab5d2c940874c71ead6fcb008a3abf91f">renameCustomZone</a> (const QString &amp;oldZoneName, const QString &amp;newZoneName)</td></tr>
@@ -315,6 +319,50 @@ Here is the call graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dab/classDeckStateManager_a2676714f994e6e30d44d6a13b1529020_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a3834abd743a8b7390f62c2c8e886d540" name="a3834abd743a8b7390f62c2c8e886d540"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3834abd743a8b7390f62c2c8e886d540">&#9670;&#160;</a></span>canMoveCardsToZone()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DeckStateManager::canMoveCardsToZone </td>
+          <td>(</td>
+          <td class="paramtype">const QModelIndexList &amp;</td>          <td class="paramname"><span class="paramname"><em>indices</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>targetZoneName</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks whether at least one of the given indexes can be moved to the target zone. Mirrors the validation used by moveCardsToZone without modifying the deck. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">indices</td><td>The model indexes to check </td></tr>
+    <tr><td class="paramname">targetZoneName</td><td>The zone the cards would be moved to </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether any index holds a card that can be moved there </dd></dl>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dab/classDeckStateManager_a3834abd743a8b7390f62c2c8e886d540_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1172,6 +1220,47 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a08a76a25766e29f5095b921d5bc867cd" name="a08a76a25766e29f5095b921d5bc867cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08a76a25766e29f5095b921d5bc867cd">&#9670;&#160;</a></span>moveCardsToZone()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DeckStateManager::moveCardsToZone </td>
+          <td>(</td>
+          <td class="paramtype">const QModelIndexList &amp;</td>          <td class="paramname"><span class="paramname"><em>indices</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>targetZoneName</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Moves all copies of every movable card in the given indexes to the target zone. Invalid indexes, non-card rows, tokens, and cards already in the target zone are skipped. The whole operation is saved to history as a single step. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">indices</td><td>The model indexes of the cards to move </td></tr>
+    <tr><td class="paramname">targetZoneName</td><td>The zone to move the cards to (board zone or custom zone name) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Whether at least one card was moved </dd></dl>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dab/classDeckStateManager_a08a76a25766e29f5095b921d5bc867cd_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dab/classDeckStateManager_a08a76a25766e29f5095b921d5bc867cd_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="a5051f0477f12ba417287ff915b3f5399" name="a5051f0477f12ba417287ff915b3f5399"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5051f0477f12ba417287ff915b3f5399">&#9670;&#160;</a></span>moveCardToZone()</h2>
 
@@ -1203,12 +1292,7 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dab/classDeckStateManager_a5051f0477f12ba417287ff915b3f5399_cgraph.svg" width="100%" height="546"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
-</div>
-<div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dab/classDeckStateManager_a5051f0477f12ba417287ff915b3f5399_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/dab/classDeckStateManager_a5051f0477f12ba417287ff915b3f5399_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

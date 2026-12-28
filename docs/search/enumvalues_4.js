@@ -16,5 +16,7 @@ var searchData=
   ['excluded_13',['Excluded',['../d8/d6a/deck__preview__tag__display__widget_8h.html#aec9c78c91e600305a61ee817a2c2a93ea122180683375b33fd7171ebba4660f80',1,'deck_preview_tag_display_widget.h']]],
   ['excludes_14',['Excludes',['../df/d53/classVisualDeckStorageSortFilterProxyModel.html#a843034fd7f34865b62fb5adb77d0ffe6a7b300d03afeba71c645290ce350aeaaa',1,'VisualDeckStorageSortFilterProxyModel::Excludes'],['../d0/d81/filter__mode_8h.html#a36bd51b89b9e0e6e4dbbe565b9155083a9c996acd3d07c857bf343151d04f6c00',1,'Excludes:&#160;filter_mode.h']]],
   ['exhausted_15',['Exhausted',['../d4/d97/classConnectionController.html#a3f388e11db1d36a7ab1e2bfc7b6b47cbaa1a698ed9bd0897ab0578ac2114397ff',1,'ConnectionController']]],
-  ['extractpaths_16',['ExtractPaths',['../de/d4e/classUnZip.html#ae76e35ba02ddc4793ddaca60a06e5968a782982587250d19aace8cd3cb7b6d797',1,'UnZip']]]
+  ['expanded_16',['Expanded',['../db/d7a/classCardHoverWidget.html#aee6a3402bcd6d3d5fe1641580eb65c29a63f6baf1d88963b8c8210751c8530e94',1,'CardHoverWidget']]],
+  ['expanding_17',['Expanding',['../db/d7a/classCardHoverWidget.html#aee6a3402bcd6d3d5fe1641580eb65c29a1c9861d5cf1799b46578652b62ce1d49',1,'CardHoverWidget']]],
+  ['extractpaths_18',['ExtractPaths',['../de/d4e/classUnZip.html#ae76e35ba02ddc4793ddaca60a06e5968a782982587250d19aace8cd3cb7b6d797',1,'UnZip']]]
 ];

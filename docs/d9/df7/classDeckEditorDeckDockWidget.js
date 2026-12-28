@@ -8,7 +8,7 @@ var classDeckEditorDeckDockWidget =
     [ "actSwapCard", "d9/df7/classDeckEditorDeckDockWidget.html#adfb689307eebe46c0a599afc3639bdf8", null ],
     [ "actSwapSelection", "d9/df7/classDeckEditorDeckDockWidget.html#a424495629262fb039bfa6d37d58b48de", null ],
     [ "addChangeBoardMenu", "d9/df7/classDeckEditorDeckDockWidget.html#a04783d5f812eba3aea8798e51f39e10a", null ],
-    [ "addMoveToZoneMenu", "d9/df7/classDeckEditorDeckDockWidget.html#ab339f7d082939816223322bb1fdf5844", null ],
+    [ "addMoveToZoneMenu", "d9/df7/classDeckEditorDeckDockWidget.html#a8d9e557423444309e945663d0b7bb5b2", null ],
     [ "addNewZoneAction", "d9/df7/classDeckEditorDeckDockWidget.html#ac0e1c2d81d226ffc97bae7ca7c15d11d", null ],
     [ "applyActiveGroupCriteria", "d9/df7/classDeckEditorDeckDockWidget.html#adfb56dc6dd03726355eb507ca96bcbc6", null ],
     [ "changeSelectedCard", "d9/df7/classDeckEditorDeckDockWidget.html#aefc38cf63bedd73e0a029d67563752eb", null ],

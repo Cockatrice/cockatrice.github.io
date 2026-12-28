@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-21-Development-3.2.0-beta.8</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -151,7 +151,7 @@ Private Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
-<tr class="memitem:ad944d14a87e1ea969f0fff9e8a00eaa1" id="r_ad944d14a87e1ea969f0fff9e8a00eaa1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad944d14a87e1ea969f0fff9e8a00eaa1">playScreenshot</a> (QObject *object, const QString &amp;arguments)</td></tr>
+<tr class="memitem:a5e3b8ba9f1444cabde3ee569674b22cc" id="r_a5e3b8ba9f1444cabde3ee569674b22cc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5e3b8ba9f1444cabde3ee569674b22cc">playScreenshot</a> (QObject *object, const QString &amp;arguments, bool withPopups)</td></tr>
 <tr class="memitem:a09e0b889e4d23595684fd1e3e1721ad6" id="r_a09e0b889e4d23595684fd1e3e1721ad6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a09e0b889e4d23595684fd1e3e1721ad6">playDumpTree</a> (QObject *object, const QString &amp;arguments)</td></tr>
 <tr class="memitem:a25be17c0ec9e72f80a236c830f7f3dcc" id="r_a25be17c0ec9e72f80a236c830f7f3dcc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a25be17c0ec9e72f80a236c830f7f3dcc">playResize</a> (QObject *object, const QString &amp;arguments)</td></tr>
 <tr class="memitem:ae4256a3f36df51abbf9d48a096d3a80b" id="r_ae4256a3f36df51abbf9d48a096d3a80b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae4256a3f36df51abbf9d48a096d3a80b">playSelectRow</a> (QObject *object, const QString &amp;arguments)</td></tr>
@@ -171,7 +171,7 @@ Static Private Member Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Widget-level commands for the UI tests.</p>
 <p><a class="el" href="../../dc/d5b/classpqCockatriceEventPlayer.html">pqCockatriceEventPlayer</a> handles cards and zones inside the game scene. This player covers the rest of the client: capturing a widget as an image, dumping the paths QtTesting addresses widgets by, sizing the window, and driving item views, whose selection QtTesting's own <span class="tt">currentChanged</span> command cannot handle.</p>
-<p>Commands: screenshot "&lt;path&gt;" grabs the addressed widget and saves it as an image. Parent directories are created, and $NAME / ${NAME} in the path expand from the environment, so the runner decides where captures land dumpTree "&lt;path&gt;" writes the addressed widget's subtree with the paths QtTesting addresses it by, for writing a test resize "WIDTHxHEIGHT" resizes the addressed widget's top-level window selectRow "row[/row...][,column]" selects that row of an item view, the whole row, without a mouse event clickRow "row[/row...][,column]" left-clicks the centre of that cell, so the view's own handlers run doubleClickRow "row[/row...][,column]" double-clicks it, for rows that act on double click</p>
+<p>Commands: screenshot "&lt;path&gt;" grabs the addressed widget and saves it as an image. Parent directories are created, and $NAME / ${NAME} in the path expand from the environment, so the runner decides where captures land screenshotWithPopups "&lt;path&gt;" like screenshot, plus every visible top-level window that descends from the addressed widget (the hover panel is a Qt::ToolTip window parented under the game view), composited at its on-screen position, so the capture shows what the user sees dumpTree "&lt;path&gt;" writes the addressed widget's subtree with the paths QtTesting addresses it by, for writing a test resize "WIDTHxHEIGHT" resizes the addressed widget's top-level window selectRow "row[/row...][,column]" selects that row of an item view, the whole row, without a mouse event clickRow "row[/row...][,column]" left-clicks the centre of that cell, so the view's own handlers run doubleClickRow "row[/row...][,column]" double-clicks it, for rows that act on double click</p>
 <p>A tree addresses a row by the path of rows leading to it: "2/0" is the first child of the third top-level row. A click opens a collapsed path first. Rows are model rows of the addressed view, so a filtered or sorted model counts the rows it shows. </p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a8c81dbdfa6f74ff9a97acc643a259ea3" name="a8c81dbdfa6f74ff9a97acc643a259ea3"></a>
@@ -470,8 +470,8 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
-<a id="ad944d14a87e1ea969f0fff9e8a00eaa1" name="ad944d14a87e1ea969f0fff9e8a00eaa1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad944d14a87e1ea969f0fff9e8a00eaa1">&#9670;&#160;</a></span>playScreenshot()</h2>
+<a id="a5e3b8ba9f1444cabde3ee569674b22cc" name="a5e3b8ba9f1444cabde3ee569674b22cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e3b8ba9f1444cabde3ee569674b22cc">&#9670;&#160;</a></span>playScreenshot()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -487,7 +487,12 @@ Here is the caller graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>arguments</em></span>&#160;)</td>
+          <td class="paramtype">const QString &amp;</td>          <td class="paramname"><span class="paramname"><em>arguments</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>withPopups</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -499,12 +504,12 @@ Here is the caller graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dc/d9c/classpqWidgetTestEventPlayer_ad944d14a87e1ea969f0fff9e8a00eaa1_cgraph.svg" width="434" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dc/d9c/classpqWidgetTestEventPlayer_a5e3b8ba9f1444cabde3ee569674b22cc_cgraph.svg" width="434" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dc/d9c/classpqWidgetTestEventPlayer_ad944d14a87e1ea969f0fff9e8a00eaa1_icgraph.svg" width="434" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dc/d9c/classpqWidgetTestEventPlayer_a5e3b8ba9f1444cabde3ee569674b22cc_icgraph.svg" width="434" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>

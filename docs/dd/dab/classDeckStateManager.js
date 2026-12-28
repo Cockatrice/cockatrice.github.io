@@ -2,6 +2,7 @@ var classDeckStateManager =
 [
     [ "DeckStateManager", "dd/dab/classDeckStateManager.html#a5eba41d87f3d5392bde1f68662a9c9c7", null ],
     [ "addCard", "dd/dab/classDeckStateManager.html#a2676714f994e6e30d44d6a13b1529020", null ],
+    [ "canMoveCardsToZone", "dd/dab/classDeckStateManager.html#a3834abd743a8b7390f62c2c8e886d540", null ],
     [ "cardModified", "dd/dab/classDeckStateManager.html#aa6c164ba04db772603ab41a92219b17f", null ],
     [ "clearDeck", "dd/dab/classDeckStateManager.html#a7ffa10f8ea5da6a00cabfa3bc0c8b010", null ],
     [ "createCustomZone", "dd/dab/classDeckStateManager.html#a7dcbdab61bbac98695697f1d4f13a4a0", null ],
@@ -28,6 +29,7 @@ var classDeckStateManager =
     [ "modifyDeck", "dd/dab/classDeckStateManager.html#af9605fa385a46caeb763bfc988eef0c2", null ],
     [ "modifyDeck", "dd/dab/classDeckStateManager.html#afe4131d59ba6b1639de3e5e00970f88f", null ],
     [ "modifyTree", "dd/dab/classDeckStateManager.html#a71dd2d5886fbfd6ca7ff5eb7845bc8ea", null ],
+    [ "moveCardsToZone", "dd/dab/classDeckStateManager.html#a08a76a25766e29f5095b921d5bc867cd", null ],
     [ "moveCardToZone", "dd/dab/classDeckStateManager.html#a5051f0477f12ba417287ff915b3f5399", null ],
     [ "moveCustomZone", "dd/dab/classDeckStateManager.html#a8ddcb26bb5783fa1b83a05bbdf9e352b", null ],
     [ "offsetCountAtIndex", "dd/dab/classDeckStateManager.html#a428aba6cb764ef94947160ce85ed2a67", null ],

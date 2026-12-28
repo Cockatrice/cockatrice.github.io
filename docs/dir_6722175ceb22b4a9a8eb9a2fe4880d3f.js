@@ -9,7 +9,7 @@ var dir_6722175ceb22b4a9a8eb9a2fe4880d3f =
     [ "player_event_handler.cpp", "d9/def/player__event__handler_8cpp.html", null ],
     [ "player_event_handler.h", "d8/df5/player__event__handler_8h.html", "d8/df5/player__event__handler_8h" ],
     [ "player_info.h", "d3/d83/player__info_8h.html", "d3/d83/player__info_8h" ],
-    [ "player_logic.cpp", "df/d89/player__logic_8cpp.html", null ],
+    [ "player_logic.cpp", "df/d89/player__logic_8cpp.html", "df/d89/player__logic_8cpp" ],
     [ "player_logic.h", "d3/df2/player__logic_8h.html", "d3/df2/player__logic_8h" ],
     [ "player_manager.cpp", "d2/d61/player__manager_8cpp.html", null ],
     [ "player_manager.h", "d1/df0/player__manager_8h.html", "d1/df0/player__manager_8h" ],

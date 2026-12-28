@@ -85,7 +85,8 @@ var annotated_dup =
       [ "parser", "da/d7b/classpeg_1_1parser.html", "da/d7b/classpeg_1_1parser" ]
     ] ],
     [ "QtUtils", "dc/d55/namespaceQtUtils.html", [
-      [ "Debouncer", "d0/d58/classQtUtils_1_1Debouncer.html", "d0/d58/classQtUtils_1_1Debouncer" ]
+      [ "Debouncer", "d0/d58/classQtUtils_1_1Debouncer.html", "d0/d58/classQtUtils_1_1Debouncer" ],
+      [ "PopupPlacement", "d8/de4/structQtUtils_1_1PopupPlacement.html", "d8/de4/structQtUtils_1_1PopupPlacement" ]
     ] ],
     [ "RawJson", "d6/d63/namespaceRawJson.html", [
       [ "SetDataRange", "dd/df7/structRawJson_1_1SetDataRange.html", "dd/df7/structRawJson_1_1SetDataRange" ],
@@ -111,6 +112,7 @@ var annotated_dup =
     [ "AbstractSettingsPage", "d0/d4c/classAbstractSettingsPage.html", "d0/d4c/classAbstractSettingsPage" ],
     [ "AbstractTabDeckEditor", "d1/d53/classAbstractTabDeckEditor.html", "d1/d53/classAbstractTabDeckEditor" ],
     [ "AccountSetupPage", "dc/d41/classAccountSetupPage.html", "dc/d41/classAccountSetupPage" ],
+    [ "ActionInfo", "de/dc4/structActionInfo.html", "de/dc4/structActionInfo" ],
     [ "AddAnalyticsPanelDialog", "d3/d15/classAddAnalyticsPanelDialog.html", "d3/d15/classAddAnalyticsPanelDialog" ],
     [ "AddCardAlgorithmTest", "d1/df2/classAddCardAlgorithmTest.html", "d1/df2/classAddCardAlgorithmTest" ],
     [ "AdminCommand", "d5/dca/structAdminCommand.html", "d5/dca/structAdminCommand" ],
@@ -162,6 +164,8 @@ var annotated_dup =
     [ "BracketExplanationSection", "d6/d74/structBracketExplanationSection.html", "d6/d74/structBracketExplanationSection" ],
     [ "ButtonGrid", "dd/d1e/classButtonGrid.html", "dd/d1e/classButtonGrid" ],
     [ "CacheStorageSettings", "d0/d41/classCacheStorageSettings.html", "d0/d41/classCacheStorageSettings" ],
+    [ "CardActionContext", "d9/d6a/structCardActionContext.html", "d9/d6a/structCardActionContext" ],
+    [ "CardActionRef", "d5/dab/structCardActionRef.html", "d5/dab/structCardActionRef" ],
     [ "CardAmountWidget", "dc/d15/classCardAmountWidget.html", "dc/d15/classCardAmountWidget" ],
     [ "CardArtParams", "dd/d52/structCardArtParams.html", "dd/d52/structCardArtParams" ],
     [ "CardArtPreviewWidget", "dd/d2f/classCardArtPreviewWidget.html", "dd/d2f/classCardArtPreviewWidget" ],
@@ -189,6 +193,7 @@ var annotated_dup =
     [ "CardFilter", "d7/dfc/classCardFilter.html", "d7/dfc/classCardFilter" ],
     [ "CardGroupDisplayWidget", "d9/d5d/classCardGroupDisplayWidget.html", "d9/d5d/classCardGroupDisplayWidget" ],
     [ "CardHoverWidget", "db/d7a/classCardHoverWidget.html", "db/d7a/classCardHoverWidget" ],
+    [ "CardIdentity", "da/d13/structCardIdentity.html", "da/d13/structCardIdentity" ],
     [ "CardInDeckRequest", "d1/d23/structCardInDeckRequest.html", "d1/d23/structCardInDeckRequest" ],
     [ "CardInfo", "dd/dd2/classCardInfo.html", "dd/dd2/classCardInfo" ],
     [ "CardInfoComparator", "d8/d3f/classCardInfoComparator.html", "d8/d3f/classCardInfoComparator" ],
@@ -930,6 +935,7 @@ var annotated_dup =
     [ "RecentsSettings", "d3/db5/classRecentsSettings.html", "d3/db5/classRecentsSettings" ],
     [ "ReconnectPolicy", "d1/d13/classReconnectPolicy.html", "d1/d13/classReconnectPolicy" ],
     [ "RecordingClient", "de/de8/classRecordingClient.html", "de/de8/classRecordingClient" ],
+    [ "RelatedCardEntry", "d5/da5/structRelatedCardEntry.html", "d5/da5/structRelatedCardEntry" ],
     [ "Release", "db/d0a/classRelease.html", "db/d0a/classRelease" ],
     [ "ReleaseChannel", "d0/db2/classReleaseChannel.html", "d0/db2/classReleaseChannel" ],
     [ "RemoteClient", "db/d53/classRemoteClient.html", "db/d53/classRemoteClient" ],
@@ -997,6 +1003,7 @@ var annotated_dup =
     [ "Response_WarnList", "d3/de2/structResponse__WarnList.html", "d3/de2/structResponse__WarnList" ],
     [ "ResponseContainer", "db/d74/classResponseContainer.html", "db/d74/classResponseContainer" ],
     [ "Result", "dd/d7e/structResult.html", "dd/d7e/structResult" ],
+    [ "RevealTarget", "d4/df1/structRevealTarget.html", "d4/df1/structRevealTarget" ],
     [ "ReversedCompleterModel", "d1/de3/classReversedCompleterModel.html", "d1/de3/classReversedCompleterModel" ],
     [ "RfgMenu", "dc/db3/classRfgMenu.html", "dc/db3/classRfgMenu" ],
     [ "RNG_Abstract", "de/dba/classRNG__Abstract.html", "de/dba/classRNG__Abstract" ],

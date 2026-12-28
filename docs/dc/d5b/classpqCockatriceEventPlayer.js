@@ -11,12 +11,22 @@ var classpqCockatriceEventPlayer =
     [ "playCreateToken", "dc/d5b/classpqCockatriceEventPlayer.html#aab2c782ccf164ea65657aa855c491f0b", null ],
     [ "playDrawArrow", "dc/d5b/classpqCockatriceEventPlayer.html#a44e9166e3855ead12bd5a3ce07f80c44", null ],
     [ "playEvent", "dc/d5b/classpqCockatriceEventPlayer.html#af36a4479ff388773f80f16278edde5ca", null ],
+    [ "playExpectAnchoredEdge", "dc/d5b/classpqCockatriceEventPlayer.html#a5d07005902979a42212d3e611e45afbe", null ],
     [ "playExpectProperty", "dc/d5b/classpqCockatriceEventPlayer.html#a7a1c5ef33d15a4ac82de00f1e2df92b1", null ],
     [ "playFlipCard", "dc/d5b/classpqCockatriceEventPlayer.html#a68f484af42f6f921fb1f487d0d732e06", null ],
+    [ "playHoverCard", "dc/d5b/classpqCockatriceEventPlayer.html#a2eafa7ead03e1ad05b13197eba86ccf6", null ],
     [ "playMoveCard", "dc/d5b/classpqCockatriceEventPlayer.html#abdadbd2a09c8ab808dcf3ee569c23248", null ],
+    [ "playMoveMouse", "dc/d5b/classpqCockatriceEventPlayer.html#a765bcf322fd15620d80bdfb9d576c3ac", null ],
+    [ "playRememberGeometry", "dc/d5b/classpqCockatriceEventPlayer.html#a07697fc843233a9344fc7a6346402b88", null ],
+    [ "playRightClickCard", "dc/d5b/classpqCockatriceEventPlayer.html#a506803a1de7a9dc045945f85319ea0c5", null ],
+    [ "playRightClickWidget", "dc/d5b/classpqCockatriceEventPlayer.html#aaee9a943101c52c3e46e0f4ad366be16", null ],
     [ "playSelectItem", "dc/d5b/classpqCockatriceEventPlayer.html#a3842386562cfe7e714505dff7b6a532b", null ],
     [ "playTypeText", "dc/d5b/classpqCockatriceEventPlayer.html#ac4327a425789360537c2fa788d6b7c73", null ],
+    [ "playWarpCursor", "dc/d5b/classpqCockatriceEventPlayer.html#aae12edfb806f801e7a2a567db6be0d75", null ],
+    [ "playWarpMouse", "dc/d5b/classpqCockatriceEventPlayer.html#ac0fe899efb21cea091c3d9d00134d869", null ],
     [ "sendMouseEvent", "dc/d5b/classpqCockatriceEventPlayer.html#ad8e2cf06ee318bbdf49816118b4806a5", null ],
     [ "viewportPoint", "dc/d5b/classpqCockatriceEventPlayer.html#a579a50f022ef94383014ed81119afa4a", null ],
-    [ "visiblePopupMenu", "dc/d5b/classpqCockatriceEventPlayer.html#a2455a1fdafcf2e248e872d2dd0c93afd", null ]
+    [ "visiblePopupMenu", "dc/d5b/classpqCockatriceEventPlayer.html#a2455a1fdafcf2e248e872d2dd0c93afd", null ],
+    [ "warpCursorTo", "dc/d5b/classpqCockatriceEventPlayer.html#a1de7e2de539fe7a7d23ac7155e3b9247", null ],
+    [ "rememberedGeometry", "dc/d5b/classpqCockatriceEventPlayer.html#aaa1aa940c1d889e9233e0f87e7a84daf", null ]
 ];

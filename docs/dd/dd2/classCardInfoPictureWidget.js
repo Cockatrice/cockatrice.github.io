@@ -26,6 +26,7 @@ var classCardInfoPictureWidget =
     [ "setHoverToZoomEnabled", "dd/dd2/classCardInfoPictureWidget.html#a99657d182b26033634467bf922f9527c", null ],
     [ "setRaiseOnEnterEnabled", "dd/dd2/classCardInfoPictureWidget.html#a9a3fb3032c76064bcb7c9a729f9ed119", null ],
     [ "setScaleFactor", "dd/dd2/classCardInfoPictureWidget.html#a0c8c6fcb453f4459851cb91222233cd8", null ],
+    [ "setStretchToFill", "dd/dd2/classCardInfoPictureWidget.html#a11408024e80640c0a45599ff4d4f82ea", null ],
     [ "showEnlargedPixmap", "dd/dd2/classCardInfoPictureWidget.html#a2d5c8086c7fe7043298a1efa65b2e7a3", null ],
     [ "sizeForScaleFactor", "dd/dd2/classCardInfoPictureWidget.html#ad038de956f0da3ad74e7fb7826a16a45", null ],
     [ "sizeHint", "dd/dd2/classCardInfoPictureWidget.html#aade095f602086f04c24e5ee469af2003", null ],
@@ -40,5 +41,6 @@ var classCardInfoPictureWidget =
     [ "pixmapDirty", "dd/dd2/classCardInfoPictureWidget.html#a721424202bc4b3094f55ac93b3b2c5c4", null ],
     [ "raiseOnHover", "dd/dd2/classCardInfoPictureWidget.html#ac3cbeb11558bb68ad0452a0c864561bb", null ],
     [ "resizedPixmap", "dd/dd2/classCardInfoPictureWidget.html#a460506d4d960750684d165851fd62876", null ],
-    [ "scaleFactor", "dd/dd2/classCardInfoPictureWidget.html#af55b35e36065b7ff3ac7e3e62ea810f0", null ]
+    [ "scaleFactor", "dd/dd2/classCardInfoPictureWidget.html#af55b35e36065b7ff3ac7e3e62ea810f0", null ],
+    [ "stretchToFill", "dd/dd2/classCardInfoPictureWidget.html#a686d5c9b73980436da7b54dbd4ea8839", null ]
 ];

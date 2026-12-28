@@ -13,7 +13,7 @@ var searchData=
   ['keepserverradio_10',['keepServerRadio',['../d5/d89/classDlgSyncConflict.html#a3c86a5ae3914a7b8bfd4b83ea4cab577',1,'DlgSyncConflict']]],
   ['kempty_11',['kEmpty',['../d8/da2/classpeg_1_1PackratCache.html#a9db98510f330fea32e41bfbe6d329b9a',1,'peg::PackratCache']]],
   ['key_12',['key',['../d9/d8f/structpeg_1_1PackratCache_1_1Slot.html#ad6161f6ad9312b737d3d58a951939531',1,'peg::PackratCache::Slot']]],
-  ['keys_13',['keys',['../d3/d0a/classSequenceEdit.html#a20fb7aca6572907654b698faa8ab9ce8',1,'SequenceEdit']]],
+  ['keys_13',['keys',['../db/dfd/structCardHoverWidget_1_1ShortcutBinding.html#aca4a0735e0c44510ecb71e9ed46432e6',1,'CardHoverWidget::ShortcutBinding::keys'],['../d3/d0a/classSequenceEdit.html#a20fb7aca6572907654b698faa8ab9ce8',1,'SequenceEdit::keys']]],
   ['keywords_14',['keywords',['../db/d43/classEdhrecApiResponseCardContainer.html#a46895f00f585e081ed68b74b9b33d1d8',1,'EdhrecApiResponseCardContainer']]],
   ['kind_15',['kind',['../de/d47/structReplayEventEntry.html#ae93ead6ea446979fcefea344ab028386',1,'ReplayEventEntry']]],
   ['kind_5findex_16',['kind_index',['../d4/d2b/structCommandStats.html#abc4d268e6e9031fb3098b227fd6362ca',1,'CommandStats']]],

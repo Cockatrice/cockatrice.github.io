@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-21-Development-3.2.0-beta.8</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -142,9 +142,19 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a9d5013b6ba06ef08319b06e896dd22e9" id="r_a9d5013b6ba06ef08319b06e896dd22e9"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a9d5013b6ba06ef08319b06e896dd22e9">getArrowDrawAnimation</a> () const =0</td></tr>
 <tr class="memitem:aae82dff8de0b0a2dfcbac916d434fcfc" id="r_aae82dff8de0b0a2dfcbac916d434fcfc"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#aae82dff8de0b0a2dfcbac916d434fcfc">getAutoRotateSidewaysLayoutCards</a> () const =0</td></tr>
 <tr class="memitem:a905b6f734548bd175245d413b641a329" id="r_a905b6f734548bd175245d413b641a329"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a905b6f734548bd175245d413b641a329">getScaleCards</a> () const =0</td></tr>
-<tr class="memitem:ad0ee0b7948ffba0013c380dfc65ba28d" id="r_ad0ee0b7948ffba0013c380dfc65ba28d"><td class="memItemLeft">virtual int&#160;</td><td class="memItemRight"><a class="el" href="#ad0ee0b7948ffba0013c380dfc65ba28d">getHoverPanelTrigger</a> () const =0</td></tr>
-<tr class="memitem:abcea28b4861304c83fa856ff3e16af69" id="r_abcea28b4861304c83fa856ff3e16af69"><td class="memItemLeft">virtual int&#160;</td><td class="memItemRight"><a class="el" href="#abcea28b4861304c83fa856ff3e16af69">getHoverZoomTrigger</a> () const =0</td></tr>
-<tr class="memitem:a0734bbb45a9ef52327a1eb0efb9a9fe6" id="r_a0734bbb45a9ef52327a1eb0efb9a9fe6"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a0734bbb45a9ef52327a1eb0efb9a9fe6">getHoverPanelDoubleConfirm</a> () const =0</td></tr>
+<tr class="memitem:a236457b107e465effe59dc05cb35f636" id="r_a236457b107e465effe59dc05cb35f636"><td class="memItemLeft">virtual int&#160;</td><td class="memItemRight"><a class="el" href="#a236457b107e465effe59dc05cb35f636">getHoverFirstTrigger</a> () const =0</td></tr>
+<tr class="memdesc:a236457b107e465effe59dc05cb35f636"><td class="mdescLeft">&#160;</td><td class="mdescRight">What advances the hover panel/card zoom to its first stage (a HoverPanelTrigger value).  <br /></td></tr>
+<tr class="memitem:afc394df203b57a694c9bebdd4532f62c" id="r_afc394df203b57a694c9bebdd4532f62c"><td class="memItemLeft">virtual int&#160;</td><td class="memItemRight"><a class="el" href="#afc394df203b57a694c9bebdd4532f62c">getHoverSecondTrigger</a> () const =0</td></tr>
+<tr class="memdesc:afc394df203b57a694c9bebdd4532f62c"><td class="mdescLeft">&#160;</td><td class="mdescRight">What opens the full panel (a HoverPanelTrigger value).  <br /></td></tr>
+<tr class="memitem:a9fa17a37c4326d691196c028e5d92591" id="r_a9fa17a37c4326d691196c028e5d92591"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a9fa17a37c4326d691196c028e5d92591">getHoverFirstOpensFlyout</a> () const =0</td></tr>
+<tr class="memdesc:a9fa17a37c4326d691196c028e5d92591"><td class="mdescLeft">&#160;</td><td class="mdescRight">When true, the first trigger opens the compact fly-out; when false it only zooms the card.  <br /></td></tr>
+<tr class="memitem:a09506dd01eea06a7a1d389f798c210a0" id="r_a09506dd01eea06a7a1d389f798c210a0"><td class="memItemLeft">virtual QSize&#160;</td><td class="memItemRight"><a class="el" href="#a09506dd01eea06a7a1d389f798c210a0">getHoverPanelFlyoutSize</a> () const =0</td></tr>
+<tr class="memdesc:a09506dd01eea06a7a1d389f798c210a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remembered size of the compact fly-out beside the card, in pixels.  <br /></td></tr>
+<tr class="memitem:aa17419030317e58f2def3aab85dbe52b" id="r_aa17419030317e58f2def3aab85dbe52b"><td class="memItemLeft">virtual QSize&#160;</td><td class="memItemRight"><a class="el" href="#aa17419030317e58f2def3aab85dbe52b">getHoverZoomPanelSize</a> () const =0</td></tr>
+<tr class="memdesc:aa17419030317e58f2def3aab85dbe52b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remembered size of the expanded panel: picture width and panel background height, in pixels.  <br /></td></tr>
+<tr class="memitem:ad8a02aa6daa32c12c0319e555ebad2c0" id="r_ad8a02aa6daa32c12c0319e555ebad2c0"><td class="memItemLeft">virtual int&#160;</td><td class="memItemRight"><a class="el" href="#ad8a02aa6daa32c12c0319e555ebad2c0">getHoverPanelOpacity</a> () const =0</td></tr>
+<tr class="memdesc:ad8a02aa6daa32c12c0319e555ebad2c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Background opacity of the hover panel, in percent. Content stays fully opaque.  <br /></td></tr>
+<tr class="memitem:a566c09cb62aa4f0c6e1ab6b2dd4690c5" id="r_a566c09cb62aa4f0c6e1ab6b2dd4690c5"><td class="memItemLeft">virtual int&#160;</td><td class="memItemRight"><a class="el" href="#a566c09cb62aa4f0c6e1ab6b2dd4690c5">getHoverPanelButtonOpacityBoost</a> () const =0</td></tr>
 <tr class="memitem:afe08a827647dbe3c88352a1961ffd931" id="r_afe08a827647dbe3c88352a1961ffd931"><td class="memItemLeft">virtual int&#160;</td><td class="memItemRight"><a class="el" href="#afe08a827647dbe3c88352a1961ffd931">getHoverZoomDelayMs</a> () const =0</td></tr>
 <tr class="memitem:aab18e4077cfc5f738afadad82e1428b3" id="r_aab18e4077cfc5f738afadad82e1428b3"><td class="memItemLeft">virtual int&#160;</td><td class="memItemRight"><a class="el" href="#aab18e4077cfc5f738afadad82e1428b3">getHoverPanelDelayMs</a> () const =0</td></tr>
 <tr class="memitem:a0eb26c1534da87859d00f888df6c07ec" id="r_a0eb26c1534da87859d00f888df6c07ec"><td class="memItemLeft">virtual int&#160;</td><td class="memItemRight"><a class="el" href="#a0eb26c1534da87859d00f888df6c07ec">getStackCardOverlapPercent</a> () const =0</td></tr>
@@ -429,6 +439,91 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a9fa17a37c4326d691196c028e5d92591" name="a9fa17a37c4326d691196c028e5d92591"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fa17a37c4326d691196c028e5d92591">&#9670;&#160;</a></span>getHoverFirstOpensFlyout()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool ICardsDisplaySettingsProvider::getHoverFirstOpensFlyout </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>When true, the first trigger opens the compact fly-out; when false it only zooms the card. </p>
+
+<p>Implemented in <a class="el" href="../../d4/d4a/classCardsDisplaySettings.html#a162e640f98de05c18a56c817fba7d073">CardsDisplaySettings</a>.</p>
+
+</div>
+</div>
+<a id="a236457b107e465effe59dc05cb35f636" name="a236457b107e465effe59dc05cb35f636"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a236457b107e465effe59dc05cb35f636">&#9670;&#160;</a></span>getHoverFirstTrigger()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int ICardsDisplaySettingsProvider::getHoverFirstTrigger </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>What advances the hover panel/card zoom to its first stage (a HoverPanelTrigger value). </p>
+
+<p>Implemented in <a class="el" href="../../d4/d4a/classCardsDisplaySettings.html#a4a9e78df2dbf4a9f48d38d3af9e59b1e">CardsDisplaySettings</a>.</p>
+
+</div>
+</div>
+<a id="a566c09cb62aa4f0c6e1ab6b2dd4690c5" name="a566c09cb62aa4f0c6e1ab6b2dd4690c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a566c09cb62aa4f0c6e1ab6b2dd4690c5">&#9670;&#160;</a></span>getHoverPanelButtonOpacityBoost()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int ICardsDisplaySettingsProvider::getHoverPanelButtonOpacityBoost </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implemented in <a class="el" href="../../d4/d4a/classCardsDisplaySettings.html#ac17b2b53c1cb960c4e4fd284bd9b77e5">CardsDisplaySettings</a>.</p>
+
+</div>
+</div>
 <a id="aab18e4077cfc5f738afadad82e1428b3" name="aab18e4077cfc5f738afadad82e1428b3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aab18e4077cfc5f738afadad82e1428b3">&#9670;&#160;</a></span>getHoverPanelDelayMs()</h2>
 
@@ -456,8 +551,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a0734bbb45a9ef52327a1eb0efb9a9fe6" name="a0734bbb45a9ef52327a1eb0efb9a9fe6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0734bbb45a9ef52327a1eb0efb9a9fe6">&#9670;&#160;</a></span>getHoverPanelDoubleConfirm()</h2>
+<a id="a09506dd01eea06a7a1d389f798c210a0" name="a09506dd01eea06a7a1d389f798c210a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09506dd01eea06a7a1d389f798c210a0">&#9670;&#160;</a></span>getHoverPanelFlyoutSize()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -466,7 +561,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual bool ICardsDisplaySettingsProvider::getHoverPanelDoubleConfirm </td>
+          <td class="memname">virtual QSize ICardsDisplaySettingsProvider::getHoverPanelFlyoutSize </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -479,12 +574,14 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Implemented in <a class="el" href="../../d4/d4a/classCardsDisplaySettings.html#ad9bfcdcdc11fd95869d3c20ab8e4ce71">CardsDisplaySettings</a>.</p>
+<p>Remembered size of the compact fly-out beside the card, in pixels. </p>
+
+<p>Implemented in <a class="el" href="../../d4/d4a/classCardsDisplaySettings.html#abe24682fe6b6dd8793942e028d75d4d7">CardsDisplaySettings</a>.</p>
 
 </div>
 </div>
-<a id="ad0ee0b7948ffba0013c380dfc65ba28d" name="ad0ee0b7948ffba0013c380dfc65ba28d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad0ee0b7948ffba0013c380dfc65ba28d">&#9670;&#160;</a></span>getHoverPanelTrigger()</h2>
+<a id="ad8a02aa6daa32c12c0319e555ebad2c0" name="ad8a02aa6daa32c12c0319e555ebad2c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8a02aa6daa32c12c0319e555ebad2c0">&#9670;&#160;</a></span>getHoverPanelOpacity()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -493,7 +590,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual int ICardsDisplaySettingsProvider::getHoverPanelTrigger </td>
+          <td class="memname">virtual int ICardsDisplaySettingsProvider::getHoverPanelOpacity </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -506,7 +603,38 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Implemented in <a class="el" href="../../d4/d4a/classCardsDisplaySettings.html#ad456fc45b4bf12464eed54ebbeaefee7">CardsDisplaySettings</a>.</p>
+<p>Background opacity of the hover panel, in percent. Content stays fully opaque. </p>
+
+<p>Implemented in <a class="el" href="../../d4/d4a/classCardsDisplaySettings.html#a313f4c9a49fa42ca8daa766139675114">CardsDisplaySettings</a>.</p>
+
+</div>
+</div>
+<a id="afc394df203b57a694c9bebdd4532f62c" name="afc394df203b57a694c9bebdd4532f62c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc394df203b57a694c9bebdd4532f62c">&#9670;&#160;</a></span>getHoverSecondTrigger()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int ICardsDisplaySettingsProvider::getHoverSecondTrigger </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>What opens the full panel (a HoverPanelTrigger value). </p>
+
+<p>Implemented in <a class="el" href="../../d4/d4a/classCardsDisplaySettings.html#a6a4f01133146ad99f5f9a6ffa5bd181d">CardsDisplaySettings</a>.</p>
 
 </div>
 </div>
@@ -537,8 +665,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="abcea28b4861304c83fa856ff3e16af69" name="abcea28b4861304c83fa856ff3e16af69"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abcea28b4861304c83fa856ff3e16af69">&#9670;&#160;</a></span>getHoverZoomTrigger()</h2>
+<a id="aa17419030317e58f2def3aab85dbe52b" name="aa17419030317e58f2def3aab85dbe52b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa17419030317e58f2def3aab85dbe52b">&#9670;&#160;</a></span>getHoverZoomPanelSize()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -547,7 +675,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual int ICardsDisplaySettingsProvider::getHoverZoomTrigger </td>
+          <td class="memname">virtual QSize ICardsDisplaySettingsProvider::getHoverZoomPanelSize </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -560,7 +688,9 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Implemented in <a class="el" href="../../d4/d4a/classCardsDisplaySettings.html#af2c0b2b9e2486d79e1fd7cc6fc4e4e8c">CardsDisplaySettings</a>.</p>
+<p>Remembered size of the expanded panel: picture width and panel background height, in pixels. </p>
+
+<p>Implemented in <a class="el" href="../../d4/d4a/classCardsDisplaySettings.html#a47bb7cde73840fef07656ca329f2dec7">CardsDisplaySettings</a>.</p>
 
 </div>
 </div>
