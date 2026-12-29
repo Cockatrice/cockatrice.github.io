@@ -19,7 +19,7 @@ var searchData=
   ['keepserver_16',['KeepServer',['../de/d65/deck__sync__conflict_8h.html#a09a3169111d6dc5623a665f8f034e607a25fe51507e0fb4856b6e37c72e90a80c',1,'deck_sync_conflict.h']]],
   ['keepserverradio_17',['keepServerRadio',['../d5/d89/classDlgSyncConflict.html#a3c86a5ae3914a7b8bfd4b83ea4cab577',1,'DlgSyncConflict']]],
   ['kempty_18',['kEmpty',['../d8/da2/classpeg_1_1PackratCache.html#a9db98510f330fea32e41bfbe6d329b9a',1,'peg::PackratCache']]],
-  ['key_19',['key',['../d9/d8f/structpeg_1_1PackratCache_1_1Slot.html#ad6161f6ad9312b737d3d58a951939531',1,'peg::PackratCache::Slot::key'],['../dc/dff/structDeckSyncProfile.html#a0dc3cd50af3aa52a575e95e3083fe935',1,'DeckSyncProfile::key()']]],
+  ['key_19',['key',['../d7/d4c/structSentryDsn.html#a7fcae25a431c0e96536b141a71032248',1,'SentryDsn::key'],['../d9/d8f/structpeg_1_1PackratCache_1_1Slot.html#ad6161f6ad9312b737d3d58a951939531',1,'peg::PackratCache::Slot::key'],['../dc/dff/structDeckSyncProfile.html#a0dc3cd50af3aa52a575e95e3083fe935',1,'DeckSyncProfile::key()']]],
   ['key_5fsignals_2ecpp_20',['key_signals.cpp',['../d1/d37/key__signals_8cpp.html',1,'']]],
   ['key_5fsignals_2eh_21',['key_signals.h',['../d4/d91/key__signals_8h.html',1,'']]],
   ['keycomparefunctor_22',['KeyCompareFunctor',['../da/d79/classCardSetList_1_1KeyCompareFunctor.html',1,'CardSetList']]],

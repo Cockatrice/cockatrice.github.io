@@ -39,7 +39,7 @@ var searchData=
   ['needswholesecond_36',['needsWholeSecond',['../d8/d7c/structPrivateChatPage.html#a95e78e9aa330129d30435a9893682692',1,'PrivateChatPage']]],
   ['negated_5f_37',['negated_',['../db/de0/classpeg_1_1CharacterClass.html#a0169f1c5d3a0c8cba23dde36605b3cd3',1,'peg::CharacterClass']]],
   ['netman_38',['netMan',['../d0/db2/classReleaseChannel.html#a568d3a2c6bb5b6c2093b13bee8437fb8',1,'ReleaseChannel::netMan'],['../db/df5/classUpdateDownloader.html#aea6544915e47459a19e64b475d78ee45',1,'UpdateDownloader::netMan']]],
-  ['network_39',['network',['../de/d24/classCommanderSpellbookApiAccessor.html#a33363acbe490f36cbfc15b4fde60edf6',1,'CommanderSpellbookApiAccessor']]],
+  ['network_39',['network',['../d2/d5a/classSentryFeedbackSubmitter.html#a9c0ff5022c2faa6b4a6daf65740ce1bd',1,'SentryFeedbackSubmitter::network'],['../de/d24/classCommanderSpellbookApiAccessor.html#a33363acbe490f36cbfc15b4fde60edf6',1,'CommanderSpellbookApiAccessor::network']]],
   ['network_5fcache_5fsize_5fdefault_40',['NETWORK_CACHE_SIZE_DEFAULT',['../da/df1/cache__storage__settings_8h.html#ac9a48ee45d2a52ba8ded856e50a2450f',1,'cache_storage_settings.h']]],
   ['network_5fcache_5fsize_5fmax_41',['NETWORK_CACHE_SIZE_MAX',['../da/df1/cache__storage__settings_8h.html#a38524305f9946ef699b6d29f176403ce',1,'cache_storage_settings.h']]],
   ['network_5fcache_5fsize_5fmin_42',['NETWORK_CACHE_SIZE_MIN',['../da/df1/cache__storage__settings_8h.html#ab7438a143b6e7f97d773ff03863c0fe5',1,'cache_storage_settings.h']]],

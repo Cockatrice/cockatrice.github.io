@@ -131,12 +131,13 @@ var searchData=
   ['writemockreport_128',['writeMockReport',['../d6/d14/classDlgCrashReport.html#ae2ab5fb581f3ce4914f944101425c25e',1,'DlgCrashReport']]],
   ['writename_129',['writeName',['../d9/df7/classDeckEditorDeckDockWidget.html#a249172ea05effe8b63654b2ff209edf2',1,'DeckEditorDeckDockWidget']]],
   ['writer_130',['Writer',['../dd/d4c/structpeg_1_1GrammarBlob_1_1Writer.html',1,'peg::GrammarBlob']]],
-  ['writes_131',['writes',['../d4/da6/structFeatureIntroPlan.html#ad33c4fd21bb1b55343a7cc7ac2be3f79',1,'FeatureIntroPlan']]],
-  ['writetosocket_132',['writeToSocket',['../dd/dea/classAbstractServerSocketInterface.html#a49d340b855e928b79d08d3c364fc7eef',1,'AbstractServerSocketInterface::writeToSocket()'],['../dd/d13/classTcpServerSocketInterface.html#a94937d81a4f9d8fadd981e0e2b2800bc',1,'TcpServerSocketInterface::writeToSocket()'],['../de/db1/classWebsocketServerSocketInterface.html#aeddcd24404a9e2173f39ed44250f6589',1,'WebsocketServerSocketInterface::writeToSocket()']]],
-  ['writetostring_5fnative_133',['writeToString_Native',['../da/d68/classDeckList.html#ab9c8e001af8e43913608384e5c94d31e',1,'DeckList']]],
-  ['writetostring_5fplain_134',['writeToString_Plain',['../da/d68/classDeckList.html#ab8a20fd18e8bec39bd5148a80fca5248',1,'DeckList']]],
-  ['writing_20a_20test_135',['Writing a test',['../dir_f0a5c21ac4bfbf816442c5f56f9383f7.html#writing-a-test',1,'']]],
-  ['written_136',['Written',['../d2/db3/namespaceSpoilerFile.html#a932d2c8e4a1315d00c31086128c78cb0a685710b38fa0c2510fc1079843dec6b9',1,'SpoilerFile']]],
-  ['wrongpassword_137',['WrongPassword',['../de/d4e/classUnZip.html#a4a7180747a7f75ea742d7cbbe3137412a7a93912b20b925eba4854e456de3f340',1,'UnZip']]],
-  ['wsp_138',['wsp',['../dc/db2/namespacepeg.html#a36efa719a391921ca76025dde8a3e6a4',1,'peg']]]
+  ['writereport_131',['writeReport',['../d1/d23/classMockFeedbackSubmitter.html#ac33129fb0c2dce843d38c2edc33c4f3f',1,'MockFeedbackSubmitter']]],
+  ['writes_132',['writes',['../d4/da6/structFeatureIntroPlan.html#ad33c4fd21bb1b55343a7cc7ac2be3f79',1,'FeatureIntroPlan']]],
+  ['writetosocket_133',['writeToSocket',['../dd/dea/classAbstractServerSocketInterface.html#a49d340b855e928b79d08d3c364fc7eef',1,'AbstractServerSocketInterface::writeToSocket()'],['../dd/d13/classTcpServerSocketInterface.html#a94937d81a4f9d8fadd981e0e2b2800bc',1,'TcpServerSocketInterface::writeToSocket()'],['../de/db1/classWebsocketServerSocketInterface.html#aeddcd24404a9e2173f39ed44250f6589',1,'WebsocketServerSocketInterface::writeToSocket()']]],
+  ['writetostring_5fnative_134',['writeToString_Native',['../da/d68/classDeckList.html#ab9c8e001af8e43913608384e5c94d31e',1,'DeckList']]],
+  ['writetostring_5fplain_135',['writeToString_Plain',['../da/d68/classDeckList.html#ab8a20fd18e8bec39bd5148a80fca5248',1,'DeckList']]],
+  ['writing_20a_20test_136',['Writing a test',['../dir_f0a5c21ac4bfbf816442c5f56f9383f7.html#writing-a-test',1,'']]],
+  ['written_137',['Written',['../d2/db3/namespaceSpoilerFile.html#a932d2c8e4a1315d00c31086128c78cb0a685710b38fa0c2510fc1079843dec6b9',1,'SpoilerFile']]],
+  ['wrongpassword_138',['WrongPassword',['../de/d4e/classUnZip.html#a4a7180747a7f75ea742d7cbbe3137412a7a93912b20b925eba4854e456de3f340',1,'UnZip']]],
+  ['wsp_139',['wsp',['../dc/db2/namespacepeg.html#a36efa719a391921ca76025dde8a3e6a4',1,'peg']]]
 ];

@@ -21,6 +21,7 @@ var searchData=
   ['startupcardupdatecheckbehaviorindex_18',['startupCardUpdateCheckBehaviorIndex',['../d5/d3a/general__settings__page_8cpp.html#aabda63228c5ec3c0d54401f86f3c1a96',1,'general_settings_page.cpp']]],
   ['startuptab_19',['StartupTab',['../d3/d49/tabs__settings_8h.html#ae8387ef97f91e913a72de3e99c7e574e',1,'tabs_settings.h']]],
   ['state_20',['State',['../db/df5/classUpdateDownloader.html#af916ddc1c0e4812259ff5acb11126ebe',1,'UpdateDownloader::State'],['../db/d7a/classCardHoverWidget.html#aee6a3402bcd6d3d5fe1641580eb65c29',1,'CardHoverWidget::State'],['../d3/d60/classCardDatabaseSetupPage.html#a0c5c64f3ee6c9d591feb4c76a92bbe89',1,'CardDatabaseSetupPage::State'],['../dd/dad/classUserGamesModel.html#a7362eb8138a54d55b157e72733a271b8',1,'UserGamesModel::State'],['../d3/df3/classGameState.html#a81618e0403319d48e9f25347111f8157',1,'GameState::State'],['../df/d89/classServer__Game.html#a305e95a9f73201a546580764731763a6',1,'Server_Game::State'],['../da/d19/classSocketFrameDecoder.html#a2465ca9120019ec4003505047784cbe8',1,'SocketFrameDecoder::State']]],
-  ['style_21',['Style',['../da/de1/classDeckPreviewDeckBoxWidget.html#a12ee42c0fea0db912be04fb3c38a4ee2',1,'DeckPreviewDeckBoxWidget']]],
-  ['syncstatustype_22',['SyncStatusType',['../d1/dd7/classTabDeckStorage.html#a5ba5b44610155227ab071ca5a9e65a95',1,'TabDeckStorage']]]
+  ['status_21',['Status',['../db/d96/structFeedbackResult.html#ab2995f1c44bf58833925035e1ae3effe',1,'FeedbackResult']]],
+  ['style_22',['Style',['../da/de1/classDeckPreviewDeckBoxWidget.html#a12ee42c0fea0db912be04fb3c38a4ee2',1,'DeckPreviewDeckBoxWidget']]],
+  ['syncstatustype_23',['SyncStatusType',['../d1/dd7/classTabDeckStorage.html#a5ba5b44610155227ab071ca5a9e65a95',1,'TabDeckStorage']]]
 ];

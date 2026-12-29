@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-29-Development-3.2.0-beta.10</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -161,6 +161,8 @@ Public Slots</h2></td></tr>
 <tr class="memitem:a47117a682b1ffa03c2547ac4f10c76a9" id="r_a47117a682b1ffa03c2547ac4f10c76a9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a47117a682b1ffa03c2547ac4f10c76a9">actTabArchidekt</a> (bool checked)</td></tr>
 <tr class="memitem:a7f72ffb352830f222002f68faf8a7b23" id="r_a7f72ffb352830f222002f68faf8a7b23"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7f72ffb352830f222002f68faf8a7b23">actTabReplays</a> (bool checked)</td></tr>
 <tr class="memitem:a8497e4f61413ef2740ffd0ff992587c9" id="r_a8497e4f61413ef2740ffd0ff992587c9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8497e4f61413ef2740ffd0ff992587c9">openTabServer</a> ()</td></tr>
+<tr class="memitem:aea44818a96170c1ae1e2b5e6d9a25e74" id="r_aea44818a96170c1ae1e2b5e6d9a25e74"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aea44818a96170c1ae1e2b5e6d9a25e74">onReconnected</a> (int roomId)</td></tr>
+<tr class="memdesc:aea44818a96170c1ae1e2b5e6d9a25e74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rebuild session-bound tabs after a reconnect and rejoin <code class="param">roomId</code> when it still exists.  <br /></td></tr>
 <tr class="memitem:a7d95cde550dbc6ac07db81547b1e772d" id="r_a7d95cde550dbc6ac07db81547b1e772d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7d95cde550dbc6ac07db81547b1e772d">addRoomTab</a> (const <a class="el" href="../../d8/d0e/structServerInfo__Room.html">ServerInfo_Room</a> &amp;info, bool setCurrent)</td></tr>
 <tr class="memitem:a64ef87068e19249b3fdb907e797badd0" id="r_a64ef87068e19249b3fdb907e797badd0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a64ef87068e19249b3fdb907e797badd0">openTabPublicDecks</a> (const QString &amp;userName)</td></tr>
 </table><table class="memberdecls">
@@ -190,6 +192,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a275669df3300698ddf187910669b8aee" id="r_a275669df3300698ddf187910669b8aee"><td class="memItemLeft"><a class="el" href="../../db/d6d/classUserListManager.html">UserListManager</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a275669df3300698ddf187910669b8aee">getUserListManager</a> () const</td></tr>
 <tr class="memitem:aeb4c335639b1a1655f686429947b36e3" id="r_aeb4c335639b1a1655f686429947b36e3"><td class="memItemLeft"><a class="el" href="../../dc/d05/classTabServer.html">TabServer</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aeb4c335639b1a1655f686429947b36e3">getTabServer</a> () const</td></tr>
 <tr class="memitem:a42328388160aec9fd9d77fa96df5cbb1" id="r_a42328388160aec9fd9d77fa96df5cbb1"><td class="memItemLeft">const <a class="el" href="../../d0/d4c/classQMap.html">QMap</a>&lt; int, <a class="el" href="../../df/d78/classTabRoom.html">TabRoom</a> * &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a42328388160aec9fd9d77fa96df5cbb1">getRoomTabs</a> () const</td></tr>
+<tr class="memitem:a40f665e7536e03afd048b9949b053a9b" id="r_a40f665e7536e03afd048b9949b053a9b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a40f665e7536e03afd048b9949b053a9b">getCurrentRoomId</a> () const</td></tr>
+<tr class="memdesc:a40f665e7536e03afd048b9949b053a9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Room the user is looking at, via its room tab or a game tab; -1 when neither.  <br /></td></tr>
 <tr class="memitem:ab6a6fb0241e8e518fd04bd5d981cf2d4" id="r_ab6a6fb0241e8e518fd04bd5d981cf2d4"><td class="memItemLeft"><a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; <a class="el" href="../../d1/d53/classAbstractTabDeckEditor.html">AbstractTabDeckEditor</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab6a6fb0241e8e518fd04bd5d981cf2d4">getDeckEditorTabs</a> () const</td></tr>
 <tr class="memitem:af80e12014bcce0236073655798d33487" id="r_af80e12014bcce0236073655798d33487"><td class="memItemLeft"><a class="el" href="../../d6/d2c/classFeatureIntroService.html">FeatureIntroService</a> *&#160;</td><td class="memItemRight"><a class="el" href="#af80e12014bcce0236073655798d33487">getFeatureIntroService</a> () const</td></tr>
 <tr class="memdesc:af80e12014bcce0236073655798d33487"><td class="mdescLeft">&#160;</td><td class="mdescRight">Owns the per-launch state of the feature introductions.  <br /></td></tr>
@@ -234,6 +238,8 @@ Private Slots</h2></td></tr>
 <tr class="memitem:ad7ae9e932602258473ab1afd8e4b88a6" id="r_ad7ae9e932602258473ab1afd8e4b88a6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad7ae9e932602258473ab1afd8e4b88a6">localGameJoined</a> (const <a class="el" href="../../d5/da4/structEvent__GameJoined.html">Event_GameJoined</a> &amp;event)</td></tr>
 <tr class="memitem:a3b951ce129061a39d4707707e354e943" id="r_a3b951ce129061a39d4707707e354e943"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3b951ce129061a39d4707707e354e943">gameLeft</a> (<a class="el" href="../../de/d08/classTabGame.html">TabGame</a> *tab)</td></tr>
 <tr class="memitem:a307de9ce654a8fff8bf95e90945cabe1" id="r_a307de9ce654a8fff8bf95e90945cabe1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a307de9ce654a8fff8bf95e90945cabe1">roomLeft</a> (<a class="el" href="../../df/d78/classTabRoom.html">TabRoom</a> *tab)</td></tr>
+<tr class="memitem:ad8d4e4bda20c0681d38dd32308d44f38" id="r_ad8d4e4bda20c0681d38dd32308d44f38"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad8d4e4bda20c0681d38dd32308d44f38">onRoomJoinedAfterReconnect</a> (const <a class="el" href="../../d8/d0e/structServerInfo__Room.html">ServerInfo_Room</a> &amp;info, bool setCurrent)</td></tr>
+<tr class="memitem:a3d281f7816f99ad0ea88148f03eabb9c" id="r_a3d281f7816f99ad0ea88148f03eabb9c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3d281f7816f99ad0ea88148f03eabb9c">onRoomRejoinFailed</a> (int roomId)</td></tr>
 <tr class="memitem:a820e2523a62ca4919a363f475c1fc65f" id="r_a820e2523a62ca4919a363f475c1fc65f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a820e2523a62ca4919a363f475c1fc65f">publicDecksClosed</a> (<a class="el" href="../../da/dbd/classTabPublicDecks.html">TabPublicDecks</a> *tab)</td></tr>
 <tr class="memitem:ab42d442ac4f960784c14ff38f93f39d9" id="r_ab42d442ac4f960784c14ff38f93f39d9"><td class="memItemLeft"><a class="el" href="../../d1/de7/classTabMessage.html">TabMessage</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ab42d442ac4f960784c14ff38f93f39d9">addMessageTab</a> (const QString &amp;userName, bool focus)</td></tr>
 <tr class="memitem:ab262a2fe145ac19d7529a8fdf7c47b93" id="r_ab262a2fe145ac19d7529a8fdf7c47b93"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab262a2fe145ac19d7529a8fdf7c47b93">replayLeft</a> (<a class="el" href="../../de/d08/classTabGame.html">TabGame</a> *tab)</td></tr>
@@ -287,6 +293,8 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a870881e3dbbd5e1d8fd8ec5b3d0aea35" id="r_a870881e3dbbd5e1d8fd8ec5b3d0aea35"><td class="memItemLeft"><a class="el" href="../../d0/d4c/classQMap.html">QMap</a>&lt; int, <a class="el" href="../../df/d78/classTabRoom.html">TabRoom</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a870881e3dbbd5e1d8fd8ec5b3d0aea35">roomTabs</a></td></tr>
 <tr class="memitem:a2c532aa5f391eed16f94b7b7d0e93efc" id="r_a2c532aa5f391eed16f94b7b7d0e93efc"><td class="memItemLeft"><a class="el" href="../../d0/d4c/classQMap.html">QMap</a>&lt; int, <a class="el" href="../../de/d08/classTabGame.html">TabGame</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2c532aa5f391eed16f94b7b7d0e93efc">gameTabs</a></td></tr>
 <tr class="memitem:a087c4748efb23e33677109d2052af19c" id="r_a087c4748efb23e33677109d2052af19c"><td class="memItemLeft"><a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; <a class="el" href="../../de/d08/classTabGame.html">TabGame</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a087c4748efb23e33677109d2052af19c">replayTabs</a></td></tr>
+<tr class="memitem:ac3aa81924840faac91efc1ac537cfd9e" id="r_ac3aa81924840faac91efc1ac537cfd9e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ac3aa81924840faac91efc1ac537cfd9e">pendingRejoinRoomId</a> = -1</td></tr>
+<tr class="memdesc:ac3aa81924840faac91efc1ac537cfd9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Room whose automatic rejoin is in flight after a reconnect, or -1.  <br /></td></tr>
 <tr class="memitem:a41dbd4bd3ac58d0d34eab9853c5e783b" id="r_a41dbd4bd3ac58d0d34eab9853c5e783b"><td class="memItemLeft"><a class="el" href="../../d0/d4c/classQMap.html">QMap</a>&lt; QString, <a class="el" href="../../d1/de7/classTabMessage.html">TabMessage</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a41dbd4bd3ac58d0d34eab9853c5e783b">messageTabs</a></td></tr>
 <tr class="memitem:acb13bce0033ca23d44c2bb2165df757f" id="r_acb13bce0033ca23d44c2bb2165df757f"><td class="memItemLeft"><a class="el" href="../../d0/d4c/classQMap.html">QMap</a>&lt; QString, <a class="el" href="../../da/dbd/classTabPublicDecks.html">TabPublicDecks</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#acb13bce0033ca23d44c2bb2165df757f">publicDecksTabs</a></td></tr>
 <tr class="memitem:aac03fb4cc3ea2c9fdc181880ecda3d1f" id="r_aac03fb4cc3ea2c9fdc181880ecda3d1f"><td class="memItemLeft"><a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; <a class="el" href="../../d1/d53/classAbstractTabDeckEditor.html">AbstractTabDeckEditor</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aac03fb4cc3ea2c9fdc181880ecda3d1f">deckEditorTabs</a></td></tr>
@@ -1606,6 +1614,38 @@ Here is the caller graph for this function:</div>
 
 </div>
 </div>
+<a id="a40f665e7536e03afd048b9949b053a9b" name="a40f665e7536e03afd048b9949b053a9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40f665e7536e03afd048b9949b053a9b">&#9670;&#160;</a></span>getCurrentRoomId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TabSupervisor::getCurrentRoomId </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Room the user is looking at, via its room tab or a game tab; -1 when neither. </p>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/d81/classTabSupervisor_a40f665e7536e03afd048b9949b053a9b_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="ab6a6fb0241e8e518fd04bd5d981cf2d4" name="ab6a6fb0241e8e518fd04bd5d981cf2d4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab6a6fb0241e8e518fd04bd5d981cf2d4">&#9670;&#160;</a></span>getDeckEditorTabs()</h2>
 
@@ -2243,6 +2283,107 @@ Here is the call graph for this function:</div>
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/d81/classTabSupervisor_a921a5a0cadfa211585e1a42b47cd73ff_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aea44818a96170c1ae1e2b5e6d9a25e74" name="aea44818a96170c1ae1e2b5e6d9a25e74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea44818a96170c1ae1e2b5e6d9a25e74">&#9670;&#160;</a></span>onReconnected</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabSupervisor::onReconnected </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>roomId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Rebuild session-bound tabs after a reconnect and rejoin <code class="param">roomId</code> when it still exists. </p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/d81/classTabSupervisor_aea44818a96170c1ae1e2b5e6d9a25e74_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/d81/classTabSupervisor_aea44818a96170c1ae1e2b5e6d9a25e74_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ad8d4e4bda20c0681d38dd32308d44f38" name="ad8d4e4bda20c0681d38dd32308d44f38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8d4e4bda20c0681d38dd32308d44f38">&#9670;&#160;</a></span>onRoomJoinedAfterReconnect</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabSupervisor::onRoomJoinedAfterReconnect </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d8/d0e/structServerInfo__Room.html">ServerInfo_Room</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>info</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>setCurrent</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/d81/classTabSupervisor_ad8d4e4bda20c0681d38dd32308d44f38_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a3d281f7816f99ad0ea88148f03eabb9c" name="a3d281f7816f99ad0ea88148f03eabb9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d281f7816f99ad0ea88148f03eabb9c">&#9670;&#160;</a></span>onRoomRejoinFailed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TabSupervisor::onRoomRejoinFailed </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>roomId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel slot">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dd/d81/classTabSupervisor_a3d281f7816f99ad0ea88148f03eabb9c_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -4250,6 +4391,30 @@ Here is the caller graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac3aa81924840faac91efc1ac537cfd9e" name="ac3aa81924840faac91efc1ac537cfd9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3aa81924840faac91efc1ac537cfd9e">&#9670;&#160;</a></span>pendingRejoinRoomId</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int TabSupervisor::pendingRejoinRoomId = -1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Room whose automatic rejoin is in flight after a reconnect, or -1. </p>
 
 </div>
 </div>

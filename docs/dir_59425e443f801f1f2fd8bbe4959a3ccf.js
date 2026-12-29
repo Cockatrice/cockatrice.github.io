@@ -6,6 +6,7 @@ var dir_59425e443f801f1f2fd8bbe4959a3ccf =
     [ "deck_list_model", "dir_79922911da8e915023df66acf621875b.html", "dir_79922911da8e915023df66acf621875b" ],
     [ "deck_list_zones", "dir_94bd5120ba5beb3774cb9524c9d59d31.html", "dir_94bd5120ba5beb3774cb9524c9d59d31" ],
     [ "features", "dir_d69cf91cb85f4b596dfa65b8e340beec.html", "dir_d69cf91cb85f4b596dfa65b8e340beec" ],
+    [ "feedback", "dir_30f8eba8c7ae66fcddd732aa23ca6fc4.html", "dir_30f8eba8c7ae66fcddd732aa23ca6fc4" ],
     [ "game", "dir_f44962b761715432249638186ca10df3.html", "dir_f44962b761715432249638186ca10df3" ],
     [ "icon_assets", "dir_f24641f6a1cd955a48b19c6ecb8a75a9.html", "dir_f24641f6a1cd955a48b19c6ecb8a75a9" ],
     [ "loading_from_clipboard", "dir_49a5d6cd8e873f8b8495355f4c6e645e.html", "dir_49a5d6cd8e873f8b8495355f4c6e645e" ],

@@ -21,9 +21,10 @@ var searchData=
   ['brawl_18',['Brawl',['../dc/d95/namespaceArchidektFormats.html#a8c344e7135e0a6a5f4b980aaeee6dec2af4b79351a643c016aad8a1626702af3c',1,'ArchidektFormats']]],
   ['buddy_19',['Buddy',['../da/d3b/classUserListWidget.html#a3b2e7175927009772d371d7d1ddeafb7a8fb645e200b5986d7cdfb4a5d2542a7f',1,'UserListWidget']]],
   ['buddylist_20',['BuddyList',['../da/d3b/classUserListWidget.html#abf013e42f0196e76737d014e9403552cacc741b6ab2f2e01f265bd1a9a7e67716',1,'UserListWidget']]],
-  ['button_21',['Button',['../dc/de8/card__action__ref_8h.html#a3d57b06ff7f030b07a1cd9241d203a70a87b7760f14fbff78d8819291f36ab9a0',1,'card_action_ref.h']]],
-  ['bylastloaded_22',['ByLastLoaded',['../df/d53/classVisualDeckStorageSortFilterProxyModel.html#a34c0f4823347abf0d21080564d67916ea1e53c85a2aca2b7b3b4119b569c1c009',1,'VisualDeckStorageSortFilterProxyModel']]],
-  ['bylastmodified_23',['ByLastModified',['../df/d53/classVisualDeckStorageSortFilterProxyModel.html#a34c0f4823347abf0d21080564d67916ea7e5d20e98e5638a5e9a849b029990f70',1,'VisualDeckStorageSortFilterProxyModel']]],
-  ['byname_24',['ByName',['../df/d53/classVisualDeckStorageSortFilterProxyModel.html#a34c0f4823347abf0d21080564d67916ea6055c1a7d4d170553fe88efaed9e8f24',1,'VisualDeckStorageSortFilterProxyModel::ByName'],['../d8/d7d/abstract__deck__list__node_8h.html#ga8ea3802f8561f16be908a83a08a796ceacd701b91fcc9e93950ad71fa8f7eb47a',1,'ByName:&#160;abstract_deck_list_node.h']]],
-  ['bynumber_25',['ByNumber',['../d8/d7d/abstract__deck__list__node_8h.html#ga8ea3802f8561f16be908a83a08a796cea73c7b90bd5bfdaa976a06eb630fe4aae',1,'abstract_deck_list_node.h']]]
+  ['bug_21',['Bug',['../d1/df4/feedback__report_8h.html#a0a612161028a84de16138623e5d6a79bac83640c604dd5e0eacbf3de0a1181101',1,'feedback_report.h']]],
+  ['button_22',['Button',['../dc/de8/card__action__ref_8h.html#a3d57b06ff7f030b07a1cd9241d203a70a87b7760f14fbff78d8819291f36ab9a0',1,'card_action_ref.h']]],
+  ['bylastloaded_23',['ByLastLoaded',['../df/d53/classVisualDeckStorageSortFilterProxyModel.html#a34c0f4823347abf0d21080564d67916ea1e53c85a2aca2b7b3b4119b569c1c009',1,'VisualDeckStorageSortFilterProxyModel']]],
+  ['bylastmodified_24',['ByLastModified',['../df/d53/classVisualDeckStorageSortFilterProxyModel.html#a34c0f4823347abf0d21080564d67916ea7e5d20e98e5638a5e9a849b029990f70',1,'VisualDeckStorageSortFilterProxyModel']]],
+  ['byname_25',['ByName',['../df/d53/classVisualDeckStorageSortFilterProxyModel.html#a34c0f4823347abf0d21080564d67916ea6055c1a7d4d170553fe88efaed9e8f24',1,'VisualDeckStorageSortFilterProxyModel::ByName'],['../d8/d7d/abstract__deck__list__node_8h.html#ga8ea3802f8561f16be908a83a08a796ceacd701b91fcc9e93950ad71fa8f7eb47a',1,'ByName:&#160;abstract_deck_list_node.h']]],
+  ['bynumber_26',['ByNumber',['../d8/d7d/abstract__deck__list__node_8h.html#ga8ea3802f8561f16be908a83a08a796cea73c7b90bd5bfdaa976a06eb630fe4aae',1,'abstract_deck_list_node.h']]]
 ];

@@ -176,7 +176,8 @@ var namespaces_dup =
     [ "DeckShareUtils", "de/d57/namespaceDeckShareUtils.html", "de/d57/namespaceDeckShareUtils" ],
     [ "FeatureIntroIds", "db/d69/namespaceFeatureIntroIds.html", [
       [ "DeckBoxStyle", "db/d69/namespaceFeatureIntroIds.html#aca0e47ff6df1c1fe54b18a99602223cc", null ],
-      [ "HoverCardPanel", "db/d69/namespaceFeatureIntroIds.html#ab9a16438b6f2dd96f4283be2b5746a5b", null ]
+      [ "HoverCardPanel", "db/d69/namespaceFeatureIntroIds.html#ab9a16438b6f2dd96f4283be2b5746a5b", null ],
+      [ "SendFeedback", "db/d69/namespaceFeatureIntroIds.html#a91f658bb9f36486f4156077034147af5", null ]
     ] ],
     [ "google", "df/d40/namespacegoogle.html", "df/d40/namespacegoogle" ],
     [ "HomeTabButtonColor", "d4/dc8/namespaceHomeTabButtonColor.html", "d4/dc8/namespaceHomeTabButtonColor" ],

@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-29-Development-3.2.0-beta.10</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -146,17 +146,17 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a60da0b23aed9e2f95b195cdba77a23cf" id="r_a60da0b23aed9e2f95b195cdba77a23cf"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a60da0b23aed9e2f95b195cdba77a23cf">body</a></td></tr>
 <tr class="memdesc:a60da0b23aed9e2f95b195cdba77a23cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">A user-facing explanation of the feature. Plain text, no HTML.  <br /></td></tr>
 <tr class="memitem:a227fbb987ace7fde3d02265c94adb17e" id="r_a227fbb987ace7fde3d02265c94adb17e"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a227fbb987ace7fde3d02265c94adb17e">acceptLabel</a></td></tr>
-<tr class="memdesc:a227fbb987ace7fde3d02265c94adb17e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keeps the new behavior (<span class="tt">Rework</span>) or turns it on (<span class="tt">OptIn</span>).  <br /></td></tr>
+<tr class="memdesc:a227fbb987ace7fde3d02265c94adb17e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keeps the new behavior (<span class="tt">Rework</span>), turns it on (<span class="tt">OptIn</span>), or acknowledges the notice (<span class="tt">Announcement</span>).  <br /></td></tr>
 <tr class="memitem:adff237ed4d87b73d38c3274409fef504" id="r_adff237ed4d87b73d38c3274409fef504"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#adff237ed4d87b73d38c3274409fef504">declineLabel</a></td></tr>
-<tr class="memdesc:adff237ed4d87b73d38c3274409fef504"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keeps the classic behavior (<span class="tt">Rework</span>) or leaves the feature off (<span class="tt">OptIn</span>).  <br /></td></tr>
+<tr class="memdesc:adff237ed4d87b73d38c3274409fef504"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keeps the classic behavior (<span class="tt">Rework</span>) or leaves the feature off (<span class="tt">OptIn</span>). Empty for <span class="tt">Announcement</span>, which has nothing to decline.  <br /></td></tr>
 <tr class="memitem:a0027dbb2b4544a6d9983cf8894a36994" id="r_a0027dbb2b4544a6d9983cf8894a36994"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a0027dbb2b4544a6d9983cf8894a36994">declinedOutcome</a></td></tr>
-<tr class="memdesc:a0027dbb2b4544a6d9983cf8894a36994"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shown in place of the invitation once the user switched to the classic behavior, above the undo. Empty for shapes whose decline changes nothing.  <br /></td></tr>
+<tr class="memdesc:a0027dbb2b4544a6d9983cf8894a36994"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shown in place of the invitation once the user switched to the classic behavior, above the undo. Set for <span class="tt">Rework</span> only.  <br /></td></tr>
 <tr class="memitem:a02a6a2dd99a2fc68e1c47b2f422d2713" id="r_a02a6a2dd99a2fc68e1c47b2f422d2713"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a02a6a2dd99a2fc68e1c47b2f422d2713">badgeTooltip</a></td></tr>
-<tr class="memdesc:a02a6a2dd99a2fc68e1c47b2f422d2713"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shown on the "New" badge that marks the owning settings group.  <br /></td></tr>
+<tr class="memdesc:a02a6a2dd99a2fc68e1c47b2f422d2713"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shown on the "New" badge that marks the owning settings group. Empty for <span class="tt">Announcement</span>.  <br /></td></tr>
 <tr class="memitem:a0b5885bec6399881bd11503f81eb174c" id="r_a0b5885bec6399881bd11503f81eb174c"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a0b5885bec6399881bd11503f81eb174c">settingsPage</a></td></tr>
-<tr class="memdesc:a0b5885bec6399881bd11503f81eb174c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stable key of the settings page holding the feature's controls, e.g. <span class="tt">user-interface</span>. <span class="tt"><a class="el" href="../../db/d5f/classDlgSettings.html#a99f61a484d2511fd624726c62bd8937e" title="Opens the page named by pageKey with query in the search field.">DlgSettings::openSetting</a></span> maps it to the page.  <br /></td></tr>
+<tr class="memdesc:a0b5885bec6399881bd11503f81eb174c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stable key of the settings page holding the feature's controls, e.g. <span class="tt">user-interface</span>. <span class="tt"><a class="el" href="../../db/d5f/classDlgSettings.html#a99f61a484d2511fd624726c62bd8937e" title="Opens the page named by pageKey with query in the search field.">DlgSettings::openSetting</a></span> maps it to the page. Empty for <span class="tt">Announcement</span>.  <br /></td></tr>
 <tr class="memitem:a5ed84e5e8ba1b74e37159d1dfd4f4a13" id="r_a5ed84e5e8ba1b74e37159d1dfd4f4a13"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a5ed84e5e8ba1b74e37159d1dfd4f4a13">settingsQuery</a></td></tr>
-<tr class="memdesc:a5ed84e5e8ba1b74e37159d1dfd4f4a13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Search query that lands on the feature's settings group, translated in the context that owns the group title so both lookups agree.  <br /></td></tr>
+<tr class="memdesc:a5ed84e5e8ba1b74e37159d1dfd4f4a13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Search query that lands on the feature's settings group, translated in the context that owns the group title so both lookups agree. Empty for <span class="tt">Announcement</span>.  <br /></td></tr>
 <tr class="memitem:afec2519cbbc730f6ce81bba611f7f32b" id="r_afec2519cbbc730f6ce81bba611f7f32b"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#afec2519cbbc730f6ce81bba611f7f32b">settingsGroup</a></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
@@ -242,7 +242,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Keeps the new behavior (<span class="tt">Rework</span>) or turns it on (<span class="tt">OptIn</span>). </p>
+<p>Keeps the new behavior (<span class="tt">Rework</span>), turns it on (<span class="tt">OptIn</span>), or acknowledges the notice (<span class="tt">Announcement</span>). </p>
 
 </div>
 </div>
@@ -258,7 +258,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Shown on the "New" badge that marks the owning settings group. </p>
+<p>Shown on the "New" badge that marks the owning settings group. Empty for <span class="tt">Announcement</span>. </p>
 
 </div>
 </div>
@@ -290,7 +290,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Shown in place of the invitation once the user switched to the classic behavior, above the undo. Empty for shapes whose decline changes nothing. </p>
+<p>Shown in place of the invitation once the user switched to the classic behavior, above the undo. Set for <span class="tt">Rework</span> only. </p>
 
 </div>
 </div>
@@ -306,7 +306,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Keeps the classic behavior (<span class="tt">Rework</span>) or leaves the feature off (<span class="tt">OptIn</span>). </p>
+<p>Keeps the classic behavior (<span class="tt">Rework</span>) or leaves the feature off (<span class="tt">OptIn</span>). Empty for <span class="tt">Announcement</span>, which has nothing to decline. </p>
 
 </div>
 </div>
@@ -369,7 +369,7 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Object name of the settings group that hosts the "New" badge, or empty when the entry has no badge. The group must live on <span class="tt"><a class="el" href="#a0b5885bec6399881bd11503f81eb174c" title="Stable key of the settings page holding the feature&#39;s controls, e.g. user-interface....">settingsPage</a></span> and use a grid layout: the settings dialog finds it by this name and adds the badge itself. </p>
+<p>Object name of the settings group that hosts the "New" badge, or empty when the entry has no badge (every <span class="tt">Announcement</span> entry has none). The group must live on <span class="tt"><a class="el" href="#a0b5885bec6399881bd11503f81eb174c" title="Stable key of the settings page holding the feature&#39;s controls, e.g. user-interface....">settingsPage</a></span> and use a grid layout: the settings dialog finds it by this name and adds the badge itself. </p>
 
 </div>
 </div>
@@ -385,7 +385,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Stable key of the settings page holding the feature's controls, e.g. <span class="tt">user-interface</span>. <span class="tt"><a class="el" href="../../db/d5f/classDlgSettings.html#a99f61a484d2511fd624726c62bd8937e" title="Opens the page named by pageKey with query in the search field.">DlgSettings::openSetting</a></span> maps it to the page. </p>
+<p>Stable key of the settings page holding the feature's controls, e.g. <span class="tt">user-interface</span>. <span class="tt"><a class="el" href="../../db/d5f/classDlgSettings.html#a99f61a484d2511fd624726c62bd8937e" title="Opens the page named by pageKey with query in the search field.">DlgSettings::openSetting</a></span> maps it to the page. Empty for <span class="tt">Announcement</span>. </p>
 
 </div>
 </div>
@@ -401,7 +401,7 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Search query that lands on the feature's settings group, translated in the context that owns the group title so both lookups agree. </p>
+<p>Search query that lands on the feature's settings group, translated in the context that owns the group title so both lookups agree. Empty for <span class="tt">Announcement</span>. </p>
 
 </div>
 </div>

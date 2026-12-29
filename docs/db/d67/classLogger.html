@@ -33,7 +33,7 @@
                 <tr id="projectrow">
                     <td id="projectlogo"><img  alt="Logo" src="../../cockatrice.png"/></td>
                     <td id="projectalign">
-                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-28-Development-3.2.0-beta.9</span>
+                        <div id="projectname">Cockatrice<span id="projectnumber">&#160;2026-12-29-Development-3.2.0-beta.10</span>
                         </div>
                         <div id="projectbrief">A virtual tabletop for multiplayer card games</div>
                     </td>
@@ -146,6 +146,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6aa0432bffbc2abff42ba31de9b7fba4" id="r_a6aa0432bffbc2abff42ba31de9b7fba4"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a6aa0432bffbc2abff42ba31de9b7fba4">getSystemArchitecture</a> ()</td></tr>
 <tr class="memitem:aed940a5ab00fdb60a5d6bee83db04524" id="r_aed940a5ab00fdb60a5d6bee83db04524"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#aed940a5ab00fdb60a5d6bee83db04524">getSystemLocale</a> ()</td></tr>
 <tr class="memitem:a43ffb2434b9a620beb8935fa78d648a1" id="r_a43ffb2434b9a620beb8935fa78d648a1"><td class="memItemLeft">QString&#160;</td><td class="memItemRight"><a class="el" href="#a43ffb2434b9a620beb8935fa78d648a1">getClientInstallInfo</a> ()</td></tr>
+<tr class="memdesc:a43ffb2434b9a620beb8935fa78d648a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the install mode (portable or standard) as a log-ready line.  <br /></td></tr>
 <tr class="memitem:acfa7b3fb8d0550befb8bcd5308d7675a" id="r_acfa7b3fb8d0550befb8bcd5308d7675a"><td class="memItemLeft"><a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; QString &gt;&#160;</td><td class="memItemRight"><a class="el" href="#acfa7b3fb8d0550befb8bcd5308d7675a">getLogBuffer</a> ()</td></tr>
 <tr class="memitem:a29da04ece29c67541a1b88d098394d89" id="r_a29da04ece29c67541a1b88d098394d89"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a29da04ece29c67541a1b88d098394d89">setPersistentLogPath</a> (const QString &amp;path)</td></tr>
 <tr class="memitem:a37c9f9207d62b1db605c9fb19f1011b1" id="r_a37c9f9207d62b1db605c9fb19f1011b1"><td class="memItemLeft"><a class="el" href="../../d1/d4a/classQList.html">QList</a>&lt; QString &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a37c9f9207d62b1db605c9fb19f1011b1">getPreviousSessionTail</a> (int maxLines=60) const</td></tr>
@@ -391,6 +392,9 @@ Here is the caller graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Returns the install mode (portable or standard) as a log-ready line. </p>
+<p>Probes portable.dat beside the executable rather than asking <a class="el" href="../../d5/d88/classSettingsCache.html">SettingsCache</a>, because the logger is constructed before settings are available. </p>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">

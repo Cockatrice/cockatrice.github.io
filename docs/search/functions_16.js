@@ -47,8 +47,9 @@ var searchData=
   ['writeentry_44',['writeEntry',['../df/daf/classZipPrivate.html#a17d067c2ccc1358b032e90e1b84c1547',1,'ZipPrivate']]],
   ['writemockreport_45',['writeMockReport',['../d6/d14/classDlgCrashReport.html#ae2ab5fb581f3ce4914f944101425c25e',1,'DlgCrashReport']]],
   ['writename_46',['writeName',['../d9/df7/classDeckEditorDeckDockWidget.html#a249172ea05effe8b63654b2ff209edf2',1,'DeckEditorDeckDockWidget']]],
-  ['writetosocket_47',['writeToSocket',['../dd/dea/classAbstractServerSocketInterface.html#a49d340b855e928b79d08d3c364fc7eef',1,'AbstractServerSocketInterface::writeToSocket()'],['../dd/d13/classTcpServerSocketInterface.html#a94937d81a4f9d8fadd981e0e2b2800bc',1,'TcpServerSocketInterface::writeToSocket()'],['../de/db1/classWebsocketServerSocketInterface.html#aeddcd24404a9e2173f39ed44250f6589',1,'WebsocketServerSocketInterface::writeToSocket()']]],
-  ['writetostring_5fnative_48',['writeToString_Native',['../da/d68/classDeckList.html#ab9c8e001af8e43913608384e5c94d31e',1,'DeckList']]],
-  ['writetostring_5fplain_49',['writeToString_Plain',['../da/d68/classDeckList.html#ab8a20fd18e8bec39bd5148a80fca5248',1,'DeckList']]],
-  ['wsp_50',['wsp',['../dc/db2/namespacepeg.html#a36efa719a391921ca76025dde8a3e6a4',1,'peg']]]
+  ['writereport_47',['writeReport',['../d1/d23/classMockFeedbackSubmitter.html#ac33129fb0c2dce843d38c2edc33c4f3f',1,'MockFeedbackSubmitter']]],
+  ['writetosocket_48',['writeToSocket',['../dd/dea/classAbstractServerSocketInterface.html#a49d340b855e928b79d08d3c364fc7eef',1,'AbstractServerSocketInterface::writeToSocket()'],['../dd/d13/classTcpServerSocketInterface.html#a94937d81a4f9d8fadd981e0e2b2800bc',1,'TcpServerSocketInterface::writeToSocket()'],['../de/db1/classWebsocketServerSocketInterface.html#aeddcd24404a9e2173f39ed44250f6589',1,'WebsocketServerSocketInterface::writeToSocket()']]],
+  ['writetostring_5fnative_49',['writeToString_Native',['../da/d68/classDeckList.html#ab9c8e001af8e43913608384e5c94d31e',1,'DeckList']]],
+  ['writetostring_5fplain_50',['writeToString_Plain',['../da/d68/classDeckList.html#ab8a20fd18e8bec39bd5148a80fca5248',1,'DeckList']]],
+  ['wsp_51',['wsp',['../dc/db2/namespacepeg.html#a36efa719a391921ca76025dde8a3e6a4',1,'peg']]]
 ];

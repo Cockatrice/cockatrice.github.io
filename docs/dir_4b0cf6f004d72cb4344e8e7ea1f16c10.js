@@ -20,6 +20,8 @@ var dir_4b0cf6f004d72cb4344e8e7ea1f16c10 =
     [ "dlg_edit_tokens.h", "dd/d7d/dlg__edit__tokens_8h.html", "dd/d7d/dlg__edit__tokens_8h" ],
     [ "dlg_edit_user.cpp", "d7/d03/dlg__edit__user_8cpp.html", null ],
     [ "dlg_edit_user.h", "d5/d54/dlg__edit__user_8h.html", "d5/d54/dlg__edit__user_8h" ],
+    [ "dlg_feedback_report.cpp", "df/d2d/dlg__feedback__report_8cpp.html", null ],
+    [ "dlg_feedback_report.h", "d3/d3c/dlg__feedback__report_8h.html", "d3/d3c/dlg__feedback__report_8h" ],
     [ "dlg_filter_games.cpp", "d8/d78/dlg__filter__games_8cpp.html", null ],
     [ "dlg_filter_games.h", "da/de1/dlg__filter__games_8h.html", "da/de1/dlg__filter__games_8h" ],
     [ "dlg_forgot_password_challenge.cpp", "da/d5f/dlg__forgot__password__challenge_8cpp.html", null ],

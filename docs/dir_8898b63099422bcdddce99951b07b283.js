@@ -24,6 +24,8 @@ var dir_8898b63099422bcdddce99951b07b283 =
     [ "download_settings.h", "d0/de1/download__settings_8h.html", "d0/de1/download__settings_8h" ],
     [ "feature_intro_settings.cpp", "dd/df4/feature__intro__settings_8cpp.html", null ],
     [ "feature_intro_settings.h", "df/ddb/feature__intro__settings_8h.html", "df/ddb/feature__intro__settings_8h" ],
+    [ "feedback_settings.cpp", "d2/de6/feedback__settings_8cpp.html", null ],
+    [ "feedback_settings.h", "d9/dde/feedback__settings_8h.html", "d9/dde/feedback__settings_8h" ],
     [ "game_filters_settings.cpp", "d8/d0b/game__filters__settings_8cpp.html", "d8/d0b/game__filters__settings_8cpp" ],
     [ "game_filters_settings.h", "d9/dfd/game__filters__settings_8h.html", "d9/dfd/game__filters__settings_8h" ],
     [ "game_settings.cpp", "d5/d28/game__settings_8cpp.html", null ],

@@ -61,7 +61,7 @@ var searchData=
   ['negativesoft_58',['NegativeSoft',['../d0/d1a/namespaceAppColor.html#a9f948c49b7279a43a6afadaa1748ce90ab73fa682cffe2ec06ab026ae2049f11f',1,'AppColor']]],
   ['negativestrong_59',['NegativeStrong',['../d0/d1a/namespaceAppColor.html#a9f948c49b7279a43a6afadaa1748ce90ad0b7667af28e6ab466de396821d645ad',1,'AppColor']]],
   ['netman_60',['netMan',['../d0/db2/classReleaseChannel.html#a568d3a2c6bb5b6c2093b13bee8437fb8',1,'ReleaseChannel::netMan'],['../db/df5/classUpdateDownloader.html#aea6544915e47459a19e64b475d78ee45',1,'UpdateDownloader::netMan']]],
-  ['network_61',['network',['../de/d24/classCommanderSpellbookApiAccessor.html#a33363acbe490f36cbfc15b4fde60edf6',1,'CommanderSpellbookApiAccessor::network'],['../d5/d88/classSettingsCache.html#a9cb16165179dc03dcb231d055dd5ce0a',1,'SettingsCache::network()']]],
+  ['network_61',['network',['../d2/d5a/classSentryFeedbackSubmitter.html#a9c0ff5022c2faa6b4a6daf65740ce1bd',1,'SentryFeedbackSubmitter::network'],['../de/d24/classCommanderSpellbookApiAccessor.html#a33363acbe490f36cbfc15b4fde60edf6',1,'CommanderSpellbookApiAccessor::network'],['../d5/d88/classSettingsCache.html#a9cb16165179dc03dcb231d055dd5ce0a',1,'SettingsCache::network()']]],
   ['network_20overview_62',['Network (Overview)',['../d1/d47/developer_reference_network_overview.html',1,'developer_reference']]],
   ['network_20settings_63',['Network Settings',['../d8/d00/group__NetworkSettings.html',1,'']]],
   ['network_5fcache_64',['NETWORK_CACHE',['../dd/d38/namespaceCardPictureLoaderCacheMethod.html#a0656baaade621f00198e394dac3989c2a6d229e1f7c33bf443a6b08bd121d4247',1,'CardPictureLoaderCacheMethod']]],
